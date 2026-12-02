@@ -4,6 +4,18 @@
   "sourceSha256": "164fe3a559be9fef3225d4d1f7059907fd50bf584f42d691ccf4fbed470efc23",
   "collections": [
     {
+      "id": "ciclo-2026-11",
+      "title": "Novembro de 2026",
+      "year": "2026",
+      "entries": [
+        {
+          "title": "Serviço Templário Online para toda a Comunidade - 15/11/2026 - 10h00",
+          "url": "https://youtube.com/live/y1dxGVZu7lk",
+          "duration": ""
+        }
+      ]
+    },
+    {
       "id": "ciclo-2026-10",
       "title": "Outubro de 2026",
       "year": "2026",
@@ -11,6 +23,21 @@
         {
           "title": "Serviço Templário Online para toda a Comunidade - 04/10/2026 - 10h00",
           "url": "https://youtube.com/live/MTxELeMdUn4",
+          "duration": ""
+        },
+        {
+          "title": "1º Serviço da Conferência para toda a Comunidade - Outubro de 2026",
+          "url": "https://youtu.be/qBXy_SerOfk",
+          "duration": ""
+        },
+        {
+          "title": "2º Serviço da Conferência para toda a Comunidade - Outubro de 2026",
+          "url": "https://youtu.be/TtYwELsZw0I",
+          "duration": ""
+        },
+        {
+          "title": "3º Serviço da Conferência para toda a Comunidade - Outubro de 2026",
+          "url": "https://youtu.be/eO6ZVT9tre4",
           "duration": ""
         }
       ]
@@ -1682,9 +1709,10 @@
     }
   ],
   "editorialUpdate": {
-    "date": "2026-10-19",
+    "date": "2026-12-02",
     "source": "Links fornecidos pela equipe",
     "collectionIds": [
+      "ciclo-2026-11",
       "ciclo-2026-10",
       "ciclo-2026-09",
       "ciclo-2026-08"

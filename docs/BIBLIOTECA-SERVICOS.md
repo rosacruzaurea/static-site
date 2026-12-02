@@ -1,5 +1,9 @@
 # Biblioteca de Serviços e Conferências
 
+## Atualização de 02/12/2026
+
+Adicionados três serviços da Conferência de Outubro/2026 e o serviço online de 15/11/2026. São 261 registros em 57 coleções; os 257 registros anteriores foram preservados. Títulos corroborados pelo YouTube; durações não informadas permanecem vazias. Não se afirma reprodução integral nem completude dos meses.
+
 ## Atualização do acervo em 19/10/2026
 
 Acrescentados 13 links enviados pela equipe: agosto/2026 (8), setembro/2026 (4) e outubro/2026 (1). Total atual: 56 coleções e 257 registros. Ver [atualização e evidências](ATUALIZACAO-SERVICOS-2026.md). Os números e a fonte de importação das seções abaixo descrevem a entrega original, preservada como histórico.
