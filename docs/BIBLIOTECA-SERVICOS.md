@@ -1,6 +1,10 @@
 # Biblioteca de Serviços e Conferências
 
-## Atualização de 02/12/2026
+## Atualização de 04/12/2026
+
+Adicionados os quatro serviços da Conferência de Novembro/2026: 1º, 2º, 3º e Introspecção. Total: 265 registros em 57 coleções; os 261 anteriores preservados. Novembro reúne cinco entradas, incluindo o serviço online de 15/11 já existente. Links completos preservados e títulos corroborados pelo YouTube. Durações não informadas permanecem vazias; reprodução integral não verificada. Sem mudanças de rotas ou navegação.
+
+## Histórico: atualização de 02/12/2026
 
 Adicionados três serviços da Conferência de Outubro/2026 e o serviço online de 15/11/2026. São 261 registros em 57 coleções; os 257 registros anteriores foram preservados. Títulos corroborados pelo YouTube; durações não informadas permanecem vazias. Não se afirma reprodução integral nem completude dos meses.
 
