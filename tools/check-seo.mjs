@@ -17,6 +17,24 @@ assert(!paths.has(oldDirectory));
 const redirect=load('localizador-enderecos/index.html');
 assert(redirect.includes('http-equiv="refresh" content="0;url=../enderecos/"'));
 assert(redirect.includes('href="../enderecos/"')&&!redirect.includes('<article'));
+const rules=JSON.parse(load('../docs/redirects-addresses.json'));
+assert.equal(rules.length,25);
+const addresses=load('enderecos/index.html');
+for(const [old,unit] of Object.entries(data.units)){
+ const target='/enderecos/#'+unit.id;
+ const html=load(old.slice(1)+'index.html');
+ assert(!paths.has(old)&&!sitemap.includes(base+old));
+ assert(rules.some(r=>r.from===old&&r.to===target&&r.status===301));
+ assert(html.includes('http-equiv="refresh" content="0;url=../..'+target+'"'));
+ assert(html.includes('href="../..'+target+'"')&&!html.includes('<article'));
+ assert(html.includes('rel="canonical" href="'+base+'/enderecos/"'));
+ assert.equal(html.includes('noindex'),!release);
+ const location=data.locations.find(item=>item.path===old);
+ const details=addresses.split('<article id="'+unit.id+'"')[1]?.split('</article>')[0];
+ assert(details && details.includes('href="#'+unit.id+'"'));
+ for(const hour of location.groups.find(g=>g.heading==='Horário de Funcionamento').lines)assert(details.includes(hour),old);
+ assert(addresses.includes('<article id="'+unit.id+'" class="rc-unit"'));
+}
 const titles=new Set(), descriptions=new Set(), targets=new Set();
 const orgID=base+'/#organization';
 const institution='Lectorium Rosicrucianum';
@@ -25,6 +43,7 @@ const sections=new Map(),legacy=new Map();
 const credited=new Set();
 for(const {path,file} of routes){
  const html=load(file),canonical=primary(path);
+ assert(!/<a [^>]*href="[^"]*enderecos\/[a-z0-9-]+\//.test(html),path+': link directly to the section, not a legacy URL');
  assert(!html.includes('localizador-enderecos/'),path+': no navigation to retired directory');
  if(/^\/(enderecos|estados|categoria_endereco)\/[^/]+\/$/.test(path)){
    const returns=[...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>[\s\S]*?<\/a>/g)]
@@ -47,6 +66,10 @@ for(const {path,file} of routes){
  }
  const graph=JSON.parse(get(/<script type="application\/ld\+json">([^<]*)<\/script>/g))['@graph'];
  assert.equal(graph[0].url,base+canonical);
+ if(path==='/enderecos/'){
+   const items=graph[0].mainEntity.itemListElement;
+   assert.deepEqual(items.map(v=>v.item.url),Object.values(data.units).map(u=>base+'/enderecos/#'+u.id));
+ }
  const org=graph.filter(z=>z['@type']==='Organization');
  assert.equal(org.length,1,path);
  assert.equal(org[0]['@id'],orgID);

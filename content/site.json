@@ -573,7 +573,8 @@
             "Domingo: FECHADO"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=SHIN%20EQL%206%2F8%20Trecho%20C%20-%20Lago%20Norte%2C%20Bras%C3%ADlia%20-%20DF%2C%2071520-150&t=m&z=15"
     },
     {
       "title": "Centro de Conferências Aurora | Marília",
@@ -606,7 +607,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Al.%20Rosacruz%20%C3%81urea%2C%2096%20Jardim%20Europa%2017514-411%2C%20Marilia%20SP%2C%20BR&t=m&z=15"
     },
     {
       "title": "Centro de Conferências Fênix | Lagoa Santa",
@@ -639,7 +641,8 @@
             "Domingo: FECHADO"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Oricuris%2C%20515%20Recanto%20do%20Poeta%2033400-000%2C%20Lagoa%20Santa%20MG%2C%20BR&t=m&z=15"
     },
     {
       "title": "Centro de Conferências Nova Luz | Fortaleza",
@@ -672,7 +675,8 @@
             "Domingo: FECHADO"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20dos%20Maias%2C%2090%20Jardim%20das%20Oliveiras%2060821-805%2C%20Fortaleza%20CE%2C%20BR&t=m&z=15"
     },
     {
       "title": "Centro de Conferências O Novo Sol | Rio Bonito",
@@ -689,7 +693,6 @@
         {
           "heading": "Contato",
           "lines": [
-            "---",
             "riodejaneiro@rosacruzaurea.org.br"
           ]
         },
@@ -705,7 +708,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=22%C2%B042%2754.4%22S%2042%C2%B038%2733.9%22W&t=m&z=15"
     },
     {
       "title": "São Paulo – Sede Central",
@@ -738,7 +742,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Sebasti%C3%A3o%20Carneiro%2C%20215%20Aclima%C3%A7%C3%A3o%2001543-020%2C%20S%C3%A3o%20Paulo%20SP%2C%20BR&t=m&z=15"
     },
     {
       "title": "São José dos Campos – SP",
@@ -771,7 +776,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Pra%C3%A7a%20Chu%C3%AD%2C%2035%20-%20Atende%20em%20Conecta%20Espa%C3%A7o%20de%20Coworking%20-%20Vila%20Ema%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012243-380&t=m&z=15"
     },
     {
       "title": "Bauru – SP",
@@ -804,7 +810,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Monsenhor%20Claro%2C%2013%20-%2017%20Vila%20Mesquita%2017014-360%2C%20Bauru%20SP%2C%20BR&t=m&z=15"
     },
     {
       "title": "Belém – PA",
@@ -837,7 +844,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Travessa%20Piraj%C3%A1%2C%202037%20Bairro%20do%20Marco%2066095-632%2C%20Bel%C3%A9m%20PA%2C%20BR&t=m&z=15"
     },
     {
       "title": "Cuiabá – MT",
@@ -870,7 +878,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Rui%20Barbosa%2C%20555%20-%20Goiabeiras%2C%20Cuiab%C3%A1%20-%20MT%2C%2078005-545&t=m&z=15"
     },
     {
       "title": "Goiania – GO",
@@ -903,7 +912,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Ed.%20Business%20Center%2C%20Rua%2018%2C%20N%C2%BA%20110%2C%20Sala%20201%20-%20Setor%20Oeste%2C%20Goi%C3%A2nia%20-%20GO%2C%2074120-080&t=m&z=15"
     },
     {
       "title": "Juazeiro do Norte – CE",
@@ -926,13 +936,10 @@
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": [
-            "Juazeiro do Norte – CE Home > Endereços > Juazeiro do Norte – CE Juazeiro do Norte – CE Voltar para todas as regiões Endereço Rua São José, 570 – Centro 63010-032, Juazeiro do Norte – CE, BR Contato",
-            "(85) 3278-1076",
-            "fortaleza@rosacruzaurea.org.br Horário de Funcionamento"
-          ]
+          "lines": []
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20S%C3%A3o%20Jos%C3%A9%2C%20570%20-%20Centro%2063010-032%2C%20Juazeiro%20do%20Norte%20-%20CE%2C%20BR&t=m&z=15"
     },
     {
       "title": "Manaus – AM",
@@ -965,7 +972,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Av.%20Djalma%20Batista%2C%2049%20-%20S%C3%A3o%20Geraldo%2C%20Manaus%20-%20AM%2C%2069025-010&t=m&z=15"
     },
     {
       "title": "Natal – RN",
@@ -982,17 +990,16 @@
         {
           "heading": "Contato",
           "lines": [
+            "",
             "fortaleza@rosacruzaurea.org.br"
           ]
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": [
-            "Natal – RN Home > Endereços > Natal – RN Natal – RN Voltar para todas as regiões Endereço Rua Almeida Castro, 1016 – Tirol 59015-060, Natal – RN, BR Contato",
-            "fortaleza@rosacruzaurea.org.br Horário de Funcionamento"
-          ]
+          "lines": []
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Almeida%20Castro%2C%201016%20-%20Tirol%2059015-060%2C%20Natal%20-%20RN%2C%20BR&t=m&z=15"
     },
     {
       "title": "Porto Alegre – RS",
@@ -1025,7 +1032,8 @@
             "Domingo: FECHADO"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Luzitana%2C%2064%20Bairro%20Higien%C3%B3polis%2090520-080%2C%20Porto%20Alegre%20Rio%20Grande%20do%20Sul%2C%20BR&t=m&z=15"
     },
     {
       "title": "Rio de Janeiro – RJ",
@@ -1058,7 +1066,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Marian%C3%B3polis%2C%20600%20Graja%C3%BA%2020561-170%2C%20Rio%20de%20Janeiro%20RJ%2C%20BR&t=m&z=15"
     },
     {
       "title": "Santos – SP",
@@ -1091,7 +1100,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=The%20Blue%20Office%20Mall%20-%20Av.%20Senador%20Feij%C3%B3%2C%20686%2C%209%C2%BA%20andar%2C%20sala%20919%20Vila%20Mathias%2011015-504%2C%20Santos%20SP%2C%20BR&t=m&z=15"
     },
     {
       "title": "Vitória – ES",
@@ -1124,7 +1134,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Doutor%20Jos%C3%A9%20Francisco%20Monjardim%2C%20156%20Santa%20Cec%C3%ADlia%2029043-221%2C%20Vit%C3%B3ria%20ES%2C%20BR&t=m&z=15"
     },
     {
       "title": "Florianópolis – SC",
@@ -1148,11 +1159,11 @@
         {
           "heading": "Horário de Funcionamento",
           "lines": [
-            "Mais informações sobre atendimento no telefone:",
-            "(48) 99141-0562"
+            "Mais informações sobre atendimento no telefone: (48) 99141-0562"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Dr.%20Carlos%20Correa%2C%20141%2C%20Sala%20405%20-%20Agron%C3%B4mica%2C%20Florian%C3%B3polis%20-%20SC%2C%2088025-250&t=m&z=15"
     },
     {
       "title": "Ribeirão Preto – SP",
@@ -1185,7 +1196,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=R.%20Cerqueira%20C%C3%A9sar%2C%202022%20-%20Jardim%20Sumare%2C%20Ribeir%C3%A3o%20Preto%20-%20SP%2C%2014025-120&t=m&z=15"
     },
     {
       "title": "Campinas – SP",
@@ -1208,13 +1220,10 @@
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": [
-            "Campinas – SP Home > Endereços > Campinas – SP Campinas – SP Voltar para todas as regiões Endereço Av. José Ademar Etter, 80 – Vila Marieta, Campinas – SP, 13043-220 Contato",
-            "(19) 99728-2758",
-            "campinas@lr.org.br Horário de Funcionamento"
-          ]
+          "lines": []
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Av.%20Jos%C3%A9%20Ademar%20Etter%2C%2080%20-%20Vila%20Marieta%2C%20Campinas%20-%20SP%2C%2013043-220&t=m&z=15"
     },
     {
       "title": "Sorocaba – SP",
@@ -1237,13 +1246,10 @@
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": [
-            "Sorocaba – SP Home > Endereços > Sorocaba – SP Sorocaba – SP Voltar para todas as regiões Endereço Rua Dr. Américo Figueiredo, 328, Sala 8 – Jardim Simus, Sorocaba – SP, 18055-131 Contato",
-            "(15) 98128-8071",
-            "sorocaba@rosacruzaurea.org.br Horário de Funcionamento"
-          ]
+          "lines": []
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Rua%20Dr.%20Am%C3%A9rico%20Figueiredo%2C%20328%2C%20Sala%208%20-%20Jardim%20Simus%2C%20Sorocaba%20-%20SP%2C%2018055-131&t=m&z=15"
     },
     {
       "title": "Centro de Conferências Graal | Patos de Minas",
@@ -1276,7 +1282,8 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Av.%20Jos%C3%A9%20L%C3%B4bo%20Vasconcelos%2C%20324%20-%20Planalto%2C%20Patos%20de%20Minas%20-%20MG%2C%2038706-315&t=m&z=15"
     },
     {
       "title": "Centro de Conferências Pedra Angular | Jarinu",
@@ -1309,7 +1316,8 @@
             "Domingo: FECHADO"
           ]
         }
-      ]
+      ],
+      "mapUrl": "https://maps.google.com/maps?q=Av.%20Vereador%20Jo%C3%A3o%20Pedro%20Ferraz%2C%20605%20Bom%20Retiro%2013240-000%2C%20Jarinu%20SP%2C%20BR&t=m&z=15"
     }
   ],
   "about": "<h2>Sobre a Rosacruz Áurea</h2>\n<p>A Rosacruz Áurea é uma Escola iniciática contemporânea, em que todos os seus alunos se esforçam para transformar sua consciência mediante suas vidas.<br>A Rosacruz simboliza a união do Ser real latente no imo do coração humano, a Rosa, à sua própria vida, a Cruz.<br>A Escola é uma manifestação atual da tradição Rosacruz, cujas origens históricas remontam ao século XVII.<br>A fonte de seu conhecimento é a própria Sabedoria Universal, manifestada em todos os tempos, culturas e povos.</p>\n<p>A Rosacruz Áurea dirige-se ao ser humano buscador, oferecendo-lhe elementos para que ele encontre em si mesmo suas respostas e as converta em seu próprio caminho de transformação.</p>\n<h2>Proposta de Trabalho</h2>\n<p>A proposta de trabalho da Escola encontra-se resumida em seu símbolo.</p>\n<p>O ponto representa a consciência universal, o Ser real, a verdadeira identidade do ser humano. Esse Ser , transcende todo o egocentrismo. Esse Ser recebeu inúmeras denominações ao longo da História e das diferentes tradições: Atman, Noûs, Flor de Lótus, Cristo Interno, Centelha do Espírito, Botão de Rosa. Os Guaranis chamaram-no de Colibri. Ele é a única base possível para a manifestação de uma nova consciência.</p>\n<p>O triângulo equilátero simboliza a nova consciência, que é formada pelo equilíbrio de três novas capacidades: um novo pensar, um novo sentir e um novo agir.</p>\n<p>O quadrado indica a transformação de toda a vida mediante a nova consciência. Seus quatro lados indicam a transmutação dos veículos da personalidade humana, desde o corpo físico até os aspectos energéticos mais sutis.</p>\n<p>O círculo aponta para a reintegração consciente e perfeita do ser individual no plano universal, a realização do grande objetivo da existência humana.</p>\n<h2>O Caminho Iniciático na Prática</h2>\n<p>A consciência humana é prisioneira do egocentrismo.<br>Esse estado de consciência jamais será a base do processo iniciático.<br>Aquele que quer trilhar o caminho iniciático deve vencer a si mesmo. Pois aquele que vence a si mesmo é capaz de amar e servir realmente a seu próximo, a humanidade e o mundo.<br>O caminho iniciático possui diferentes aspectos:</p>\n<p><strong>Autoconhecimento</strong> – tornar-se consciente de seu próprio egocentrismo;<br><strong>Conexão</strong> – estabelecer a ligação inicial e consciente com o Ser real;<br><strong>Nova Consciência</strong> – mediante essa ligação inicial, transformar o pensar o sentir e o agir, o que possibilita o surgimento de uma nova consciência;<br><strong>Consciência Espiritual</strong> – por meio de um trabalho contínuo, a nova consciência se desenvolve e amadurece, unificando-se totalmente ao Ser real;<br><strong>Transmutação</strong> – A consciência espiritual desencadeia uma transformação energética dos veículos da personalidade, concentrando-se nos seus aspectos mais sutis;<br><strong>Nova vitalidade</strong> – A transformação energética avança para uma transformação orgânica, da qual resulta uma energia vital totalmente nova,<br><strong>Reintegração</strong> – Reintegrado ao universo, o novo ser humano torna-se um servidor do mundo e da humanidade.</p> ",
@@ -1377,7 +1385,8 @@
       "point": [
         -15.7414212,
         -47.8668577
-      ]
+      ],
+      "id": "brasilia"
     },
     "/enderecos/centro-de-conferencias-aurora-marilia/": {
       "city": "Marília",
@@ -1394,7 +1403,8 @@
       "point": [
         -22.1930212,
         -49.9364291
-      ]
+      ],
+      "id": "marilia"
     },
     "/enderecos/centro-de-conferencias-fenix-lagoa-santa/": {
       "city": "Lagoa Santa",
@@ -1411,7 +1421,8 @@
       "point": [
         -19.6498643,
         -43.9170978
-      ]
+      ],
+      "id": "lagoa-santa"
     },
     "/enderecos/centro-de-conferencias-graal-patos-de-minas/": {
       "city": "Patos de Minas",
@@ -1428,7 +1439,8 @@
       "point": [
         -18.6372186,
         -46.495149
-      ]
+      ],
+      "id": "patos-de-minas"
     },
     "/enderecos/centro-de-conferencias-nova-luz-fortaleza/": {
       "city": "Fortaleza",
@@ -1445,7 +1457,8 @@
       "point": [
         -3.7847707,
         -38.493561
-      ]
+      ],
+      "id": "fortaleza"
     },
     "/enderecos/centro-de-conferencias-pedra-angular-jarinu/": {
       "city": "Jarinu",
@@ -1476,7 +1489,8 @@
           "phone": "(11) 94016-2439",
           "email": "jarinu@lr.org.br"
         }
-      ]
+      ],
+      "id": "jarinu"
     },
     "/enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/": {
       "city": "Rio Bonito",
@@ -1493,7 +1507,8 @@
       "point": [
         -22.7104206,
         -42.6072925
-      ]
+      ],
+      "id": "rio-bonito"
     },
     "/enderecos/sao-paulo-sede-central/": {
       "city": "São Paulo",
@@ -1511,7 +1526,8 @@
       "point": [
         -23.5749189,
         -46.6268202
-      ]
+      ],
+      "id": "sao-paulo"
     },
     "/enderecos/bauru/": {
       "city": "Bauru",
@@ -1529,7 +1545,8 @@
       "point": [
         -22.3344678,
         -49.074891
-      ]
+      ],
+      "id": "bauru"
     },
     "/enderecos/belem/": {
       "city": "Belém",
@@ -1547,7 +1564,8 @@
       "point": [
         -1.4316238,
         -48.4531493
-      ]
+      ],
+      "id": "belem"
     },
     "/enderecos/campinas/": {
       "city": "Campinas",
@@ -1565,7 +1583,8 @@
       "point": [
         -22.9288951,
         -47.0531988
-      ]
+      ],
+      "id": "campinas"
     },
     "/enderecos/cuiaba/": {
       "city": "Cuiabá",
@@ -1583,7 +1602,8 @@
       "point": [
         -15.5993292,
         -56.1066476
-      ]
+      ],
+      "id": "cuiaba"
     },
     "/enderecos/florianopolis/": {
       "city": "Florianópolis",
@@ -1600,7 +1620,8 @@
       "point": [
         -27.5761331,
         -48.527592
-      ]
+      ],
+      "id": "florianopolis"
     },
     "/enderecos/goias-goiania/": {
       "city": "Goiânia",
@@ -1617,7 +1638,8 @@
       "point": [
         -16.6865592,
         -49.26099
-      ]
+      ],
+      "id": "goiania"
     },
     "/enderecos/juazeiro-do-norte/": {
       "city": "Juazeiro do Norte",
@@ -1634,7 +1656,8 @@
       "point": [
         -7.2026227,
         -39.3195441
-      ]
+      ],
+      "id": "juazeiro-do-norte"
     },
     "/enderecos/manaus/": {
       "city": "Manaus",
@@ -1652,7 +1675,8 @@
       "point": [
         -3.115347,
         -60.0238241
-      ]
+      ],
+      "id": "manaus"
     },
     "/enderecos/natal/": {
       "city": "Natal",
@@ -1669,7 +1693,8 @@
       "point": [
         -5.7994034,
         -35.1979767
-      ]
+      ],
+      "id": "natal"
     },
     "/enderecos/porto-alegre/": {
       "city": "Porto Alegre",
@@ -1686,7 +1711,8 @@
       "point": [
         -30.0087898,
         -51.1841077
-      ]
+      ],
+      "id": "porto-alegre"
     },
     "/enderecos/ribeirao-preto/": {
       "city": "Ribeirão Preto",
@@ -1704,7 +1730,8 @@
       "point": [
         -21.1885023,
         -47.8166493
-      ]
+      ],
+      "id": "ribeirao-preto"
     },
     "/enderecos/rio-de-janeiro/": {
       "city": "Rio de Janeiro",
@@ -1722,7 +1749,8 @@
       "point": [
         -22.9292118,
         -43.2677297
-      ]
+      ],
+      "id": "rio-de-janeiro"
     },
     "/enderecos/santos/": {
       "city": "Santos",
@@ -1740,7 +1768,8 @@
       "point": [
         -23.9525442,
         -46.3277754
-      ]
+      ],
+      "id": "santos"
     },
     "/enderecos/sao-jose-dos-campos-sp/": {
       "city": "São José dos Campos",
@@ -1757,7 +1786,8 @@
       "point": [
         -23.2073518,
         -45.8977675
-      ]
+      ],
+      "id": "sao-jose-dos-campos"
     },
     "/enderecos/sorocaba-sp/": {
       "city": "Sorocaba",
@@ -1774,7 +1804,8 @@
       "point": [
         -23.5022314,
         -47.5093774
-      ]
+      ],
+      "id": "sorocaba"
     },
     "/enderecos/vitoria/": {
       "city": "Vitória",
@@ -1792,7 +1823,8 @@
       "point": [
         -20.3053679,
         -40.3206701
-      ]
+      ],
+      "id": "vitoria"
     }
   }
 }

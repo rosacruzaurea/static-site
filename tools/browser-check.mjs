@@ -28,7 +28,7 @@ await context.route('**/*',fulfill);
 const page=await context.newPage();page.on('pageerror',error=>consoleErrors.push(error.message));page.on('console',message=>{if(message.type()==='error')consoleErrors.push(message.text());});
 const check=(value,description)=>{results.push({description,passed:Boolean(value)});if(!value)failures.push(description);};
 try{
- const representatives=['/','/sobre/','/enderecos/','/biblioteca-de-palestras/','/carta-aberta-aos-buscadores-da-verdade/','/politica-de-privacidade/',data.articles[0].path,data.locations[5].path];
+ const representatives=['/','/sobre/','/enderecos/','/biblioteca-de-palestras/','/carta-aberta-aos-buscadores-da-verdade/','/politica-de-privacidade/',data.articles[0].path,'/enderecos/#campinas'];
  for(const width of [1365,390,320]){
   await page.setViewportSize({width,height:900});
   for(const route of representatives){
@@ -125,7 +125,7 @@ try{
           width+'px: regional scale and city label for '+unit.city);
     const href=await card.locator('.rc-detail').getAttribute('href');
     const route=await card.locator('.rc-route').getAttribute('href');
-    check(await pins.count()===1 && title===unit.name && new URL(href,page.url()).pathname===path &&
+    check(await pins.count()===1 && title===unit.name && href==='#'+unit.id && await card.getAttribute('id')===unit.id &&
           new URL(route).searchParams.get('destination')===unit.point.join(','),width+'px: '+path+' marker, record and directions');
   }
   await page.locator('#rc-city').selectOption('Jarinu');

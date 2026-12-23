@@ -46,19 +46,33 @@ function archive(route, data, e){
 }
 function directory(data,e,relative,path){
  const tel=number=>'<a href="tel:'+e(number.replace(/[^+0-9]/g,''))+'">'+e(number)+'</a>';
- const email=(addr,label=addr)=>'<a href="mailto:'+e(addr)+'">'+e(label)+'</a>';
+ const email=(addr,label=addr)=>addr.endsWith('@rosacruzurea.org.br')?e(addr):'<a href="mailto:'+e(addr)+'">'+e(label)+'</a>';
  const grouped=Object.entries(data.units).map(([pathKey,u])=>{
-  const link=relative(path,pathKey);
+  const record=data.locations.find(l=>l.path===pathKey);
+  const lines=key=>record.groups.find(g=>g.heading===key).lines;
+  const address=lines('Endereço').join(' ');
+  const hours=lines('Horário de Funcionamento');
+  const phone=lines('Contato').find(v=>!v.includes('@'));
+  const otherPhone=phone&&phone.replace(/\D/g,'')!==u.phone.replace(/\D/g,'');
   const target='https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(u.point.join(','));
-  const search=[u.name,u.city,u.uf,u.address,u.district,u.cep].join(' ');
-  const contacts=u.contacts?u.contacts.map(c=>'<p><strong>'+e(c.label)+'</strong><br>'+tel(c.phone)+'<br>'+email(c.email)+'</p>').join(''):
-    (u.phone && /[0-9]/.test(u.phone)?'<p>'+tel(u.phone)+'</p>':'');
-  return '<article class="rc-unit" data-point="'+e(u.point.join(','))+'" data-search="'+e(search)+'" data-filter="'+e(u.uf)+'" data-city="'+e(u.city)+'" data-kind="'+e(u.types.join('|'))+'">'+
-   '<span class="rc-kind">'+e(u.types.join(' · '))+'</span><h3>'+e(u.city+' · '+u.uf)+'</h3>'+
-   '<p><strong><a class="rc-detail" href="'+link+'">'+e(u.name)+'</a></strong><br><span class="rc-address">'+e(u.address)+'</span></p>'+
-   contacts+'<p class="rc-distance" hidden></p><div class="rc-actions"><button type="button" class="rc-locate" hidden>Ver no mapa</button>'+
-   '<a class="rc-route" target="_blank" rel="noopener noreferrer" href="'+target+'">Obter rotas</a>'+
-   (!u.contacts&&u.email?email(u.email,'E-mail'):'')+'</div></article>';
+  const search=[u.name,u.city,u.uf,u.address,u.district,u.cep,address].join(' ');
+  const contact=(label,number,addr)=>'<p>'+(label?'<strong>'+e(label)+'</strong><br>':'')+
+    (number?tel(number)+'<br>':'')+email(addr)+'</p>';
+  const contacts=u.contacts?u.contacts.map(c=>contact(c.label,c.phone,c.email)).join(''):
+    otherPhone?'<p>Telefone do localizador: '+tel(u.phone)+'<br>Telefone da ficha: '+tel(phone)+'<br>'+email(u.email)+'</p>':
+    contact('',phone||u.phone,u.email);
+  const short=u.name===u.city+' – '+u.uf;
+  const extra=address===u.address?'':address.includes('°')?'<p>Coordenadas: '+e(address)+'</p>':
+   '<p class="rc-note">Na ficha da unidade: '+e(address)+'</p>';
+  const schedule=hours.length?'<details class="rc-hours"><summary>Horário de funcionamento</summary>'+
+    hours.map(line=>'<div>'+e(line)+'</div>').join('')+'</details>':'<p class="rc-note">Consulte a unidade para saber os horários.</p>';
+  if(!record.mapUrl.startsWith('https://maps.google.com/maps?'))throw Error('Invalid map URL');
+  return '<article id="'+e(u.id)+'" class="rc-unit" data-point="'+e(u.point.join(','))+'" data-search="'+e(search)+'" data-filter="'+e(u.uf)+'" data-city="'+e(u.city)+'" data-kind="'+e(u.types.join('|'))+'">'+
+   '<span class="rc-kind">'+e(u.types.join(' · '))+'</span><h3><a class="rc-city-link'+(short?' rc-detail':'')+'" href="#'+e(u.id)+'" title="Link direto para esta unidade">'+e(short?u.name:u.city+' · '+u.uf)+'</a></h3>'+
+   '<p>'+(short?'':'<strong><a class="rc-detail" href="#'+e(u.id)+'">'+e(u.name)+'</a></strong><br>')+'<span class="rc-address">'+e(u.address)+'</span></p>'+
+   extra+contacts+schedule+'<p class="rc-distance" hidden></p><div class="rc-actions"><button type="button" class="rc-locate" hidden>Ver no mapa</button>'+
+   '<a class="rc-route" target="_blank" rel="noopener noreferrer" href="'+target+'">Obter rotas</a></div>'+
+   '<a class="rc-google" target="_blank" rel="noopener noreferrer" href="'+e(record.mapUrl)+'">Abrir mapa no Google Maps ↗</a><a class="rc-back" href="#rc-localizador-teste">Voltar à busca ↑</a></article>';
  });
  return grouped.join('')+'<p data-empty hidden>Nenhuma unidade encontrada.</p>';
 }
@@ -112,6 +126,8 @@ export function render(route,{data,e,relative,filterForm,categoryLabel,categorie
  const prefix=relative(route,'/assets/');
  let markup=('<div id="outer-wrap" class="site clr"><div id="wrap" class="clr">'+header+main+footer+'</div></div>')
  .replaceAll('@assets/',prefix)
+ .replace(/href="https:\/\/rosacruzaurea\.org\.br(\/enderecos\/[a-z0-9-]+\/)"/g,(all,key)=>
+   data.units[key]?'href="'+relative(route,'/enderecos/')+'#'+data.units[key].id+'"':all)
  .replaceAll('href="https://rosacruzaurea.org.br"','href="'+relative(route,'/')+'"')
  .replace(/href="https:\/\/rosacruzaurea\.org\.br(\/[^"#?]*)"/g,(all,target)=>known.has(primary(target))?'href="'+relative(route,primary(target))+'"':all)
  .replaceAll('href="https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"','href="'+relative(route,'/autoconhecimento-e-espiritualidade/')+'"');

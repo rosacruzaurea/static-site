@@ -12,7 +12,6 @@ const organization = {
 };
 export function metadata(path, title, description, data, canonical, indexable) {
  const article = data.articles.find(a => primary(a.path)===canonical);
- const unit = data.locations.find(l => l.path===canonical);
  const home = canonical==='/';
  const name = plain(title);
  const full = home ? 'Rosacruz Áurea | Lectorium Rosicrucianum' : name.endsWith(brand) ? name : name+' | '+brand;
@@ -21,9 +20,9 @@ export function metadata(path, title, description, data, canonical, indexable) {
  const uploads='https://s.criacaostatic.cc/rosacruzaureas405hqj4/uploads/';
  const image = article ? article.imageSource : uploads+'2020/10/desperte-slider.jpg';
  const parent = article ? ['/biblioteca-de-palestras/','Biblioteca de Palestras'] :
-  unit || /^\/(estados|categoria_endereco)\//.test(path) ? ['/enderecos/','Endereços'] :
+  /^\/(estados|categoria_endereco)\//.test(path) ? ['/enderecos/','Endereços'] :
   /^\/(category|tag|author)\//.test(path) ? ['/biblioteca-de-palestras/','Biblioteca de Palestras'] : null;
- const kind = home ? 'WebPage' : path==='/sobre/' ? 'AboutPage' : unit ? 'ContactPage' :
+ const kind = home ? 'WebPage' : path==='/sobre/' ? 'AboutPage' :
    (/^\/(category|tag|author|biblioteca-de-palestras|estados|categoria_endereco|enderecos)\//.test(path) ? 'CollectionPage' : 'WebPage');
  const page = {'@type':kind,'@id':link+'#page',url:link,name:full,description:desc,inLanguage:'pt-BR',isPartOf:id('site'),author:id('organization'),publisher:id('organization')};
  if(kind==='AboutPage'){
@@ -44,7 +43,14 @@ export function metadata(path, title, description, data, canonical, indexable) {
   graph.push({'@type':'Article','@id':link+'#article',mainEntityOfPage:{'@id':page['@id']},headline:plain(article.title),description:desc,image:[image],inLanguage:'pt-BR',author:organization,publisher:id('organization'),
    ...(article.publishedAt?{datePublished:article.publishedAt}:{}),...(article.modifiedAt?{dateModified:article.modifiedAt}:{})});
  }
- if(unit) page.mainEntity={'@type':'Place',name:unit.title,address:unit.groups.find(g=>g.heading==='Endereço').lines.join(', ')};
+ if(path==='/enderecos/'){
+  const places=Object.values(data.units).map(u=>({
+   '@type':'Place','@id':link+'#'+u.id,url:link+'#'+u.id,name:u.name,address:u.address,
+   geo:{'@type':'GeoCoordinates',latitude:u.point[0],longitude:u.point[1]}
+  }));
+  page.mainEntity={'@type':'ItemList',numberOfItems:places.length,
+   itemListElement:places.map((item,index)=>({'@type':'ListItem',position:index+1,item}))};
+ }
  const json=JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c').replaceAll('>','\\u003e').replaceAll('&','\\u0026');
  const tags={'og:locale':'pt_BR','og:site_name':brand,'og:type':article?'article':'website','og:title':full,'og:description':desc,'og:url':link,'og:image':image,'og:image:alt':article?name:brand};
  return '<meta name="author" content="'+esc(institution)+'">\n<title>'+esc(full)+'</title>\n<meta name="description" content="'+esc(desc)+'">\n<link rel="canonical" href="'+esc(link)+'">\n'+

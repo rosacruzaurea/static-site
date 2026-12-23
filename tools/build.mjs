@@ -16,7 +16,7 @@ const data = JSON.parse(fs.readFileSync(path.join(root, 'content/site.json'), 'u
 const services = JSON.parse(fs.readFileSync(path.join(root, 'content/services.json'), 'utf8'));
 const e = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const states = {'amazonas':'Amazonas','bahia':'Bahia','ceara':'Ceará','distrito-federal':'Distrito Federal','espirito-santo':'Espírito Santo','goias':'Goiás','mato-grosso':'Mato Grosso','minas-gerais':'Minas Gerais','para':'Pará','parana':'Paraná','rio-de-janeiro':'Rio de Janeiro','rio-grande-do-norte':'Rio Grande do Norte','rio-grande-do-sul':'Rio Grande do Sul','santa-catarina':'Santa Catarina','sao-paulo':'São Paulo'};
-const routes = new Set(['/', '/sobre/', '/enderecos/', '/biblioteca-de-palestras/', '/carta-aberta-aos-buscadores-da-verdade/', '/politica-de-privacidade/', '/palestras-ao-vivo/', '/autoconhecimento-e-espiritualidade/', ...data.articles.map(a => a.path), ...data.locations.map(a => a.path)]);
+const routes = new Set(['/', '/sobre/', '/enderecos/', '/biblioteca-de-palestras/', '/carta-aberta-aos-buscadores-da-verdade/', '/politica-de-privacidade/', '/palestras-ao-vivo/', '/autoconhecimento-e-espiritualidade/', ...data.articles.map(a => a.path)]);
 const categories = [...new Set(data.articles.flatMap(a=>a.categories))].sort();
 for (const category of categories) routes.add(`/category/${category}/`);
 for (const state of new Set(data.locations.map(l=>l.state))) if(state) routes.add(`/estados/${state}/`);
@@ -107,13 +107,9 @@ function locationCard(r,location,filter=false) {
  const r='/enderecos/';
  const locations=[...data.locations].sort((a,b)=>a.title.localeCompare(b.title,'pt-BR'));
  const options=[...new Set(locations.map(l=>l.state))].filter(Boolean).sort((a,b)=>(states[a]||a).localeCompare(states[b]||b,'pt-BR')).map(s=>[s,states[s]||s]);
- page(r,'Endereços','Encontre núcleos e centros de conferências da Rosacruz Áurea no Brasil.',heading(r,'Endereços','Encontre a Rosacruz Áurea perto de você.')+`<section class="section"><div class="wrap"><div class="directory-intro"><p>Conheça nossas unidades e encontre informações para sua visita. Confirme os horários diretamente com a unidade.</p></div>${filterForm('unidades','unidades','Estado',options)}<p class="results-count" data-results-count aria-live="polite">${locations.length} unidades</p><div class="cards" id="unidades">${locations.map(l=>locationCard(r,l,true)).join('')}<div class="empty-state" data-empty hidden><h2>Nenhuma unidade encontrada</h2><p>Tente outro nome de cidade ou selecione todos os estados.</p></div></div></div></section>`);
+ page(r,'Endereços','Consulte endereços, contatos e horários das unidades da Rosacruz Áurea no Brasil. Busque por cidade ou estado e veja como chegar.',heading(r,'Endereços','Encontre a Rosacruz Áurea perto de você.')+`<section class="section"><div class="wrap"><div class="directory-intro"><p>Conheça nossas unidades e encontre informações para sua visita. Confirme os horários diretamente com a unidade.</p></div>${filterForm('unidades','unidades','Estado',options)}<p class="results-count" data-results-count aria-live="polite">${locations.length} unidades</p><div class="cards" id="unidades">${locations.map(l=>locationCard(r,l,true)).join('')}<div class="empty-state" data-empty hidden><h2>Nenhuma unidade encontrada</h2><p>Tente outro nome de cidade ou selecione todos os estados.</p></div></div></div></section>`);
 }
-for (const l of data.locations) {
- const r=l.path;const address=l.groups.find(g=>g.heading==='Endereço')?.lines.join(' ');
- const line=value=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)?`<a href="mailto:${e(value)}">${e(value)}</a>`:e(value);
- page(r,l.title,'Endereço, contato e horário de funcionamento de '+l.title,heading(r,l.title,states[l.state]||'',['/enderecos/','Endereços'])+`<section class="section"><div class="wrap"><div class="location-grid">${l.groups.map(g=>`<section class="location-details"><h2>${e(g.heading)}</h2><ul>${g.lines.map(v=>`<li>${line(v)}</li>`).join('')}</ul></section>`).join('')}${address?`<section class="location-details"><h2>Planeje sua visita</h2><p>Consulte a localização e o trajeto no mapa.</p>${button(r,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(address),'Abrir no Google Maps ↗','button-outline')}</section>`:''}</div><p class="source-note">Informações consultadas em 23/12/2026. Confirme os horários antes de visitar. <a href="${e(l.url)}">Consultar a página oficial ↗</a></p><div class="back-link">${button(r,'/enderecos/','Todas as unidades','button-outline')}</div></div></section>`);
-}
+
 {
  const r='/carta-aberta-aos-buscadores-da-verdade/';page(r,'Carta Aberta aos Buscadores da Verdade',data.letter.subtitle,`<section class="section"><article class="wrap prose letter"><header class="letter-head"><img src="${asset(r,'logo.png')}" alt="Símbolo da Escola" width="100" height="100"><p class="eyebrow">Lectorium Rosicrucianum<br>Direção Espiritual Internacional</p><p class="date">${e(data.letter.date)}</p><h1>Carta Aberta</h1><p class="subtitle">${e(data.letter.subtitle)}</p></header>${localize(data.letter.body,r)}<div class="section-action">${button(r,data.letter.pdf,'Baixar carta em PDF ↗','button-outline')}</div></article></section>`);
 }
@@ -144,18 +140,29 @@ for(const r of extraRoutes){
  const description=item?.excerpt||(kind==='conferencias'?'Conferência da Rosacruz Áurea: '+v.title+'.':name+'. Consulte o acervo da Rosacruz Áurea.');
  page(r,name,description,'',false);
 }
-// Bookmarks only: no duplicate directory, visitor script or sitemap entry.
-const legacyDirectory=path.join(output,'localizador-enderecos');
-fs.mkdirSync(legacyDirectory,{recursive:true});
-fs.writeFileSync(path.join(legacyDirectory,'index.html'),`<!doctype html>
+// The static host has no server-side rules. Keep old bookmarks usable even without JS.
+const redirects={'/localizador-enderecos/':'/enderecos/'};
+for(const [old,unit] of Object.entries(data.units)){
+  if(!/^\/enderecos\/[a-z0-9-]+\/$/.test(old)||!(/^[a-z][a-z0-9-]+$/.test(unit.id)))throw Error('Invalid unit path');
+  redirects[old]='/enderecos/#'+unit.id;
+}
+for(const [old,target] of Object.entries(redirects)){
+  if(routes.has(old))throw Error('Redirect conflicts with page: '+old);
+  const folder=path.join(output,old.slice(1));
+  const dest=relative(old,target);
+  fs.mkdirSync(folder,{recursive:true});
+  fs.writeFileSync(path.join(folder,'index.html'),`<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,${release?"follow":"nofollow"}">
-<meta http-equiv="refresh" content="0;url=../enderecos/">
+${release?'':'<meta name="robots" content="noindex,nofollow">'}
+<meta http-equiv="refresh" content="0;url=${e(dest)}">
 <link rel="canonical" href="https://rosacruzaurea.org.br/enderecos/">
-<title>Endereços | Rosacruz Áurea</title></head>
-<body><a href="../enderecos/">Abrir o mapa de Endereços</a></body></html>
+<title>${e(data.units[old]?.name||'Endereços')} | Rosacruz Áurea</title></head>
+<body><a href="${e(dest)}">${e(data.units[old]?.name||'Abrir o mapa de Endereços')}</a></body></html>
 `);
+}
+if(!release)fs.writeFileSync(path.join(root,'docs/redirects-addresses.json'),JSON.stringify(
+  Object.entries(redirects).map(([from,to])=>({from,to,status:301})),null,2)+'\n');
 fs.writeFileSync(path.join(output,'sitemap.xml'),sitemap(publicPaths));
 fs.writeFileSync(path.join(output,'robots.txt'),release?'User-agent: *\nAllow: /\nSitemap: https://rosacruzaurea.org.br/sitemap.xml\n':'User-agent: *\nDisallow: /\n');
 fs.writeFileSync(path.join(output,'_headers'),`/*\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n${release?"":"  X-Robots-Tag: noindex, nofollow\n"}`);
