@@ -1,5 +1,11 @@
 # Biblioteca de Serviços e Conferências
 
+## Atualização de 23/12/2026
+
+Conferência Especial de Dezembro de 2026: abertura, três serviços e encerramento, na ordem de 18 a 20/12, horários de Brasília. Cinco links e títulos conferidos com o canal oficial via oEmbed, sem inventar durações ou verificar a reprodução integral. Os 265 registros anteriores foram preservados. Total: 270 registros em 58 coleções. Acesso por URL direta, sem inclusão no menu.
+
+## Histórico anterior
+
 ## Atualização de 04/12/2026
 
 Adicionados os quatro serviços da Conferência de Novembro/2026: 1º, 2º, 3º e Introspecção. Total: 265 registros em 57 coleções; os 261 anteriores preservados. Novembro reúne cinco entradas, incluindo o serviço online de 15/11 já existente. Links completos preservados e títulos corroborados pelo YouTube. Durações não informadas permanecem vazias; reprodução integral não verificada. Sem mudanças de rotas ou navegação.

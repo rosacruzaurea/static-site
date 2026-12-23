@@ -4,6 +4,38 @@
   "sourceSha256": "164fe3a559be9fef3225d4d1f7059907fd50bf584f42d691ccf4fbed470efc23",
   "collections": [
     {
+      "id": "ciclo-2026-12-especial",
+      "title": "Conferência Especial de Dezembro de 2026",
+      "year": "2026",
+      "entries": [
+        {
+          "title": "Serviço Especial - Abertura da Conferência para toda a Comunidade - 18/12/2026 - 20h30",
+          "url": "https://youtube.com/live/9Ica_WS7MDg",
+          "duration": ""
+        },
+        {
+          "title": "1º Serviço da Conferência para toda a Comunidade - 19/12/2026 - 17h00",
+          "url": "https://youtube.com/live/VEngMgbTMdw",
+          "duration": ""
+        },
+        {
+          "title": "2º Serviço da Conferência para toda a Comunidade - 19/12/2026 - 20h30",
+          "url": "https://youtube.com/live/623_i17x0Wc",
+          "duration": ""
+        },
+        {
+          "title": "3º Serviço da Conferência para toda a Comunidade - 20/12/2026 - 09h30",
+          "url": "https://youtube.com/live/sIwBSZufw_c",
+          "duration": ""
+        },
+        {
+          "title": "Serviço de Encerramento da Conferência para toda a Comunidade - 20/12/2026 - 11h30",
+          "url": "https://youtube.com/live/6MJMm8GYP8w",
+          "duration": ""
+        }
+      ]
+    },
+    {
       "id": "ciclo-2026-11",
       "title": "Novembro de 2026",
       "year": "2026",
@@ -1729,9 +1761,10 @@
     }
   ],
   "editorialUpdate": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "source": "Links fornecidos pela equipe",
     "collectionIds": [
+      "ciclo-2026-12-especial",
       "ciclo-2026-11",
       "ciclo-2026-10",
       "ciclo-2026-09",
