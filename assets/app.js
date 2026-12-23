@@ -92,16 +92,6 @@ for (const form of document.querySelectorAll('[data-filter-form]')) {
   window.addEventListener('pageshow', () => filter(false));
   filter(false);
 }
-// The current program is a dated source snapshot; past meetings are clearly marked.
-for (const event of document.querySelectorAll('[data-event-end]')) {
-  if (Date.now() > Date.parse(event.dataset.eventEnd)) {
-    const status = event.querySelector('[data-event-status]');
-    if (status) status.textContent = 'Encontro realizado';
-    const link = event.querySelector('.button');
-    if (link) link.textContent = 'Consultar programação';
-  }
-}
-
 const directory=document.querySelector('#rc-localizador-teste');
 if(directory){
   const input=directory.querySelector('#rc-query');
