@@ -50,6 +50,7 @@ html:not(.js) #rc-localizador-teste :is(.rc-search-area,.rc-controls,.rc-filter-
 #main .elementor-swiper-button{color:#fff}
 @media(max-width:767px){.swiper .swiper-slide-inner{padding-inline:12px}}
 .elementor-posts-container .elementor-post__thumbnail img{position:absolute;inset:0!important;width:100%!important;height:100%!important;object-fit:cover;transform:none!important}
+#rc-localizador-teste #rc-map .leaflet-tooltip{font:14px/1.4 Arial,sans-serif;color:#25261d;width:max-content;max-width:195px;white-space:normal;overflow-wrap:normal;text-align:center}
 #rc-localizador-teste #rc-map .leaflet-popup-content{font:14px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
 #rc-localizador-teste #rc-map .leaflet-popup-content .rc-route{font-size:14px;margin-top:8px}
 #rc-map .leaflet-popup-close-button{font-size:20px}

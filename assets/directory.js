@@ -10,7 +10,11 @@
     city:card.dataset.city,uf:card.dataset.filter,types:card.dataset.kind.split('|'),
     name:card.querySelector('.rc-detail').textContent,search:normalize(card.dataset.search)
   }));
-  let visible=rows,map,markers,roads,outline,revision=0;
+  let visible=rows,map,markers,roads,outline,revision=0,selected=null;
+  // Keep state boundaries in view on the regional map, even for a single result.
+  function regionalZoom(){
+    return Math.max(4,Math.min(5.75,map.getBoundsZoom([[-7,-7],[7,7]])));
+  }
   function options(select,values){
     select.length=1;
     for(const item of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'pt-BR')))select.add(new Option(item,item));
@@ -19,8 +23,10 @@
   function cities(){options(city,rows.filter(r=>!uf.value||r.uf===uf.value).map(r=>r.city));}
   function select(r,fromMarker=false){
     if(!map)return;
+    map.closePopup();
     for(const row of rows)row.card.classList.toggle('rc-selected',row===r);
-    map.closePopup().setView(r.point,16,{animate:false});
+    selected=r;
+    map.setView(r.point,map.hasLayer(roads)?16:regionalZoom(),{animate:false});
     const box=document.createElement('div');
     for(const sel of ['.rc-detail','.rc-address','.rc-route']){
       box.append(r.card.querySelector(sel).cloneNode(true),document.createElement('br'));
@@ -44,9 +50,14 @@
         html:many?'<div class="rc-map-cluster">'+group.length+'</div>':'<div class="rc-map-dot"></div>'});
       const marker=L.marker(first.point,{icon,title:label,keyboard:true}).addTo(markers);
       marker.getElement().setAttribute('aria-label',label);
+      if(visible.length===1 && !map.hasLayer(roads)){
+        const caption=document.createElement('strong');
+        caption.textContent=first.city+' · '+first.uf;
+        marker.bindTooltip(caption,{permanent:true,direction:'top',offset:[0,-11]});
+      }
       marker.on('click',()=>{
         if(!many)return select(first,true);
-        if(map.getZoom()>=17||group.every(r=>r.point.join()===first.point.join())){
+        if(map.getZoom()>=Math.min(17,map.getMaxZoom())||group.every(r=>r.point.join()===first.point.join())){
           const menu=document.createElement('div');
           for(const r of group)menu.append(r.card.querySelector('.rc-detail').cloneNode(true),document.createElement('br'));
           L.popup({maxWidth:Math.min(300,map.getSize().x-76)}).setLatLng(first.point).setContent(menu).openOn(map);
@@ -62,6 +73,7 @@
     plot();
   }
   function render(){
+    selected=null;
     const terms=normalize(query.value.slice(0,160)).split(/\s+/);
     visible=rows.filter(r=>{
       const match=(!uf.value||uf.value===r.uf)&&(!city.value||city.value===r.city)&&
@@ -89,11 +101,18 @@
   function useRoads(on){
     if(on){
       outline.remove();
+      map.setMaxZoom(19);
+      if(selected)map.setView(selected.point,16,{animate:false});
+      else fit();
       roads.addTo(map);
     }else{
       roads.remove();
       outline.addTo(map);
+      map.setMaxZoom(regionalZoom());
+      if(!selected)fit();
     }
+    if(selected)select(selected,true);
+    plot();
     streets.setAttribute('aria-pressed',String(on));
     streets.textContent=on?'Voltar ao mapa do Brasil':'Ativar mapa de ruas · OpenStreetMap';
     status.textContent='';
@@ -102,9 +121,14 @@
     const L=window.L;
     if(!L)return;
     root.querySelector('.rc-map-column').hidden=false;
-    map=L.map(el('map'),{minZoom:2,zoomSnap:0.25,maxZoom:19,scrollWheelZoom:true}).setView([-14.3,-51.9],4);
+    map=L.map(el('map'),{fadeAnimation:false,minZoom:2,zoomSnap:0.25,maxZoom:19,scrollWheelZoom:true}).setView([-14.3,-51.9],4);
     const moveZoom=()=>map.zoomControl.setPosition(map.getSize().x<460?'bottomleft':'topleft');
-    moveZoom();map.on('resize',moveZoom);
+    moveZoom();
+    map.setMaxZoom(regionalZoom());
+    map.on('resize',()=>{
+      moveZoom();
+      if(!map.hasLayer(roads))map.setMaxZoom(regionalZoom());
+    });
     outline=L.imageOverlay(new URL('brasil.svg',document.querySelector('script[src$="/directory.js"]').src).href,
       [[-35,-76],[7,-27]],{attribution:'Malha: IBGE'}).addTo(map);
     markers=L.layerGroup().addTo(map);
@@ -116,6 +140,10 @@
     });
     streets.onclick=()=>useRoads(!map.hasLayer(roads));
     map.on('moveend zoomend',plot);
+    map.on('popupclose',()=>{
+      if(selected)selected.card.classList.remove('rc-selected');
+      selected=null;
+    });
     new ResizeObserver(()=>{if(root.offsetWidth)map.invalidateSize();}).observe(el('map'));
     for(const row of rows){
       const button=row.card.querySelector('.rc-locate');
