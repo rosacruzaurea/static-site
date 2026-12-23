@@ -12,6 +12,11 @@ const data=JSON.parse(load('../content/site.json'));
 const paths=new Set(routes.map(r=>r.path));
 const sitemap=[...load('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 assert.deepEqual(sitemap,[...paths].filter(discoverable).sort().map(p=>base+p));
+const oldDirectory='/localizador-enderecos/';
+assert(!paths.has(oldDirectory));
+const redirect=load('localizador-enderecos/index.html');
+assert(redirect.includes('http-equiv="refresh" content="0;url=../enderecos/"'));
+assert(redirect.includes('href="../enderecos/"')&&!redirect.includes('<article'));
 const titles=new Set(), descriptions=new Set(), targets=new Set();
 const orgID=base+'/#organization';
 const institution='Lectorium Rosicrucianum';
@@ -20,6 +25,13 @@ const sections=new Map(),legacy=new Map();
 const credited=new Set();
 for(const {path,file} of routes){
  const html=load(file),canonical=primary(path);
+ assert(!html.includes('localizador-enderecos/'),path+': no navigation to retired directory');
+ if(/^\/(enderecos|estados|categoria_endereco)\/[^/]+\/$/.test(path)){
+   const returns=[...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>[\s\S]*?<\/a>/g)]
+     .filter(([tag])=>tag.includes('Voltar para todas as regiões'));
+   assert.equal(returns.length,2,path);
+   for(const [,href] of returns)assert.equal(new URL(href,base+'/static-site'+path).href,base+'/static-site/enderecos/',path);
+ }
  const get=re=>{const m=[...html.matchAll(re)];assert.equal(m.length,1,path+' '+re);return m[0][1]};
  assert(paths.has(canonical));
  assert.equal(get(/<link rel="canonical" href="(.*?)"/g),base+canonical);

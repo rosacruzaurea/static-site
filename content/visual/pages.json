@@ -348,12 +348,6 @@
       "css": "layout-2d9fe3fdc469.css",
       "template": "harmonia__do-caos-a-harmonia-espiritual.html"
     },
-    "/localizador-enderecos/": {
-      "title": "Endereços",
-      "class": "wp-singular page-template-default page page-id-251 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint content-full-screen has-topbar has-breadcrumbs elementor-default elementor-kit-4 elementor-page elementor-page-251",
-      "css": "layout-4a1867e5dd00.css",
-      "template": "localizador-enderecos.html"
-    },
     "/sobre/": {
       "title": "Sobre",
       "class": "wp-singular page-template-default page page-id-69 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint content-full-screen has-topbar has-breadcrumbs elementor-default elementor-kit-4 elementor-page elementor-page-69",
@@ -459,7 +453,6 @@
     "/estados/santa-catarina/",
     "/estados/sao-paulo/",
     "/harmonia/do-caos-a-harmonia-espiritual/",
-    "/localizador-enderecos/",
     "/politica-de-privacidade/",
     "/servico-templario/ciclo-de-abril-2024/",
     "/servico-templario/ciclo-de-junho-2024/",

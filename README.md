@@ -2,7 +2,7 @@
 
 ## Revisão visual e SEO · 23/12/2026
 
-[Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). 207 páginas de revisão, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
+[Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). 206 páginas de revisão, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
 
 Versão de revisão do site institucional em **HTML, CSS e JavaScript puros**. Sem WordPress, framework, banco, instalação de pacotes ou serviço de terceiros carregado automaticamente.
 
@@ -24,7 +24,7 @@ Abra `http://127.0.0.1:4173/`. O servidor escuta exclusivamente em loopback. Enc
 - Sobre, Carta Aberta, palestras ao vivo, introdução ao minicurso e privacidade da versão de revisão.
 - Biblioteca com **17 artigos completos**, imagens locais, links aos vídeos originais e busca por texto/tema.
 - Diretório com **24 unidades**, páginas de endereço/contato/horário e filtros por cidade/estado.
-- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **207 páginas HTML**.
+- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **206 páginas HTML**.
 - Menu móvel, carrossel manual, navegação por teclado, busca sem distinção de acentos e estados vazios.
 
 A coleta inicial foi feita em **19/10/2026**; as imagens de abertura foram recuperadas da auditoria de 18/10/2026. A lista de origem e hashes está em [docs/source-manifest.json](docs/source-manifest.json), e as rotas em [docs/routes.json](docs/routes.json).

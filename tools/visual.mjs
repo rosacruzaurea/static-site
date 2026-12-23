@@ -9,7 +9,7 @@ const header=read('header.html'), footer=read('footer.html');
 export const extraRoutes=routes;
 export const primary=path=>aliases[path]||path;
 export function discoverable(path){
- return path!=='/estados/parana/' && primary(path)===path && !/^\/(tag|author|servico-templario|biblioteca-de-servicos-e-conferencias|localizador-enderecos|autoconhecimento-e-espiritualidade)\//.test(path)
+ return path!=='/estados/parana/' && primary(path)===path && !/^\/(tag|author|servico-templario|biblioteca-de-servicos-e-conferencias|autoconhecimento-e-espiritualidade)\//.test(path)
 }
 const label=s=>s.replaceAll('-',' ').replace(/^./,c=>c.toUpperCase());
 const group=path=>path.split('/')[1];
@@ -22,8 +22,8 @@ function archive(route, data, e){
  const library=tags?'/tag/alma/':units?'/estados/sao-paulo/':'/category/autoconhecimento/';
  const ref=pages[library];
  const title=labels[route]||label(key);
- const recordSet=tags?'/author/rosacruz-aurea/':units?'/localizador-enderecos/':'/biblioteca-de-palestras/';
- const source=read(pages[recordSet].template);
+ const recordSet=tags?'/author/rosacruz-aurea/':'/biblioteca-de-palestras/';
+ const source=read(units?'unit-cards.html':pages[recordSet].template);
  const pattern=tags?/<article class="blog-entry [\s\S]*?<\/article>/g:cards;
  const entries=(source.match(pattern)||[]).filter(block=>{
    if(!units&&!tags&&!block.includes('elementor-post__card'))return false;
