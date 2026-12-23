@@ -33,7 +33,15 @@ for(const route of routes){
 }
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/site.json'),'utf8'));
 assert(data.articles.every(a=>a.body.length>100&&a.videos.length>0),'article body/video migration');
-assert(data.events.length===2&&data.events.every(x=>x.date.includes('/12')),'December source program has two events');
+assert(data.events.length===2 && new Set(data.events.map(e=>e.day)).size===2,'December source: two distinct events');
+for(const file of ['index.html','palestras-ao-vivo/index.html','biblioteca-de-palestras/index.html']){
+ const html=fs.readFileSync(path.join(site,file),'utf8');
+ assert(!/@@EVENT|>Participe|data-event-end/.test(html),file+': no expired invitation or placeholder');
+ for(const event of data.events){
+  const part=file.startsWith('biblioteca')?html.split('class="container rc-recordings"')[1]?.split('</section>')[0]:html.split('data-event-date="'+event.day+'"')[1]?.split('</a>')[0];
+  assert(part?.includes('datetime="'+event.day+'"') && part.includes(event.title) && part.includes('href="'+event.recording+'"'),file+': event title/date/video '+event.day);
+ }
+}
 assert(data.locations.every(l=>l.groups.some(g=>g.heading==='Endereço'&&g.lines.length)),'address presence');
 const report={pages:routes.length,localReferences:references,articles:data.articles.length,locations:data.locations.length,failures};
 console.log(JSON.stringify(report,null,2));

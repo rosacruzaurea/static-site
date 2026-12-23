@@ -1383,14 +1383,20 @@
   },
   "events": [
     {
-      "date": "08/12 às 20h \"A transição aquariana: adaptação ou uma nova realidade?\"",
       "body": "A atmosfera aquariana nos leva a rever a ideia de que a instabilidade é apenas uma passagem rumo à antiga segurança. Entre adaptação exterior e transformação interior, a autoiniciação aponta para uma consciência capaz de viver no fluxo, reconhecer suas próprias forças e manter viva a ligação com o Espírito em meio à mudança.",
-      "url": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"
+      "title": "A transição aquariana: adaptação ou uma nova realidade?",
+      "day": "2026-12-08",
+      "time": "20h",
+      "status": "realizado",
+      "recording": "https://www.youtube.com/watch?v=tOYxLZr-d9M"
     },
     {
-      "date": "15/12 às 20h \"Pioneirismo espiritual: um novo dia para a humanidade\"",
       "body": "O pioneirismo espiritual começa quando cada pessoa assume a transformação da própria consciência e encontra, no Corpo Vivo da Escola, um campo de trabalho compartilhado. Essa prática pode abrir espaço para um despertar coletivo em ondas: uma humanidade que transforma a experiência em autoconhecimento e vive sua relação com o Espírito de modo mais consciente.",
-      "url": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"
+      "title": "Pioneirismo espiritual: um novo dia para a humanidade",
+      "day": "2026-12-15",
+      "time": "20h",
+      "status": "realizado",
+      "recording": "https://www.youtube.com/watch?v=MEUDBcVjK-k"
     }
   ],
   "social": [

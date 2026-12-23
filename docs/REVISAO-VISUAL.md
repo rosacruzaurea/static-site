@@ -18,3 +18,7 @@ Fonte visual e editorial: páginas públicas de https://rosacruzaurea.org.br/. O
 ## Diferenças deliberadas
 
 Sem cadastro, analytics, embeds automáticos ou geolocalização. Vídeos e áudio por ação do visitante, inscrição no canal oficial; horários e contatos sujeitos a revisão. A política institucional aparece acompanhada de aviso da prévia. Filtros são locais e o carrossel é manual. As listagens por assunto e estado usam modelos comuns; não foram inspecionadas visualmente uma a uma. As páginas auxiliares exclusivas do projeto preservam a interface própria. As evidências iniciais de outubro são históricas.
+
+## Revisão da agenda e das palestras
+
+Os encontros de 8 e 15/12/2026 passaram a apontar para as gravações na home, em palestras-ao-vivo e na biblioteca. O acervo de 17 textos permanece separado; a busca local só filtra textos. A lista de gravações destaca o ciclo de dezembro, sem pretensão de catalogar todo o canal. Fonte: agenda da Escola e aba de transmissões do canal oficial. Ao atualizar o ciclo, conferir estado e gravações em content/site.json e as posições dos slides em content/visual/home.html. O modelo atual serve encontros realizados com vídeo verificado, não infere realização ou gravação a partir da data.

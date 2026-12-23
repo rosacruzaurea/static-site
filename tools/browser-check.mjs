@@ -50,11 +50,17 @@ try{
  check(await menu.evaluate(el=>el===document.activeElement),'Menu focus restored');
  await menu.click();await page.getByRole('navigation',{name:'Navegação principal'}).getByRole('link',{name:'Biblioteca',exact:true}).click();
  check(new URL(page.url()).pathname==='/biblioteca-de-palestras/','Mobile menu navigation');
+ for(const item of data.events){
+  const recording=page.locator('.rc-recordings a[href="'+item.recording+'"]');
+  check(await recording.isVisible()&&(await recording.innerText()).includes(item.title),'Library recording '+item.day);
+ }
  const search=page.getByRole('searchbox');await search.fill('monada');
  check(await page.locator('[data-search]:visible').count()===1,'Library search ignores accents');
  await search.fill('<img src=x onerror=alert(1)>');
  check(await page.locator('[data-search]:visible').count()===0,'Library empty state on unmatched input');
  check(await page.locator('[data-empty]').isVisible(),'Library empty-state message visible');
+ check(await page.getByRole('searchbox',{name:'Buscar nos textos'}).isVisible(),'Search is explicitly limited to texts');
+ check(await page.locator('.rc-recordings a:visible').count()===3,'Video links remain accessible with no text matches');
  check(await page.locator('img[src="x"]').count()===0,'Search input is not interpreted as HTML');
  await page.getByRole('button',{name:'Limpar filtros'}).click();
  check(await page.locator('[data-search]:visible').count()===data.articles.length,'Clear restores complete library');
@@ -73,7 +79,7 @@ try{
  await page.getByRole('button',{name:'Mostrar Transforme'}).click();
  check(await page.locator('[data-slide]:visible h2').textContent()==='Transforme','Carousel direct navigation');
  await page.keyboard.press('ArrowRight');check(await page.locator('[data-slide]:visible h2').textContent()==='Desperte','Carousel keyboard wrap');
- check(await page.locator('[data-event-end]').count()===data.events.length,'Home includes the entire current program');
+ check(await page.locator('[data-event-date]').count()===data.events.length,'Home includes the full cycle');
  await page.getByRole('link',{name:'Comece a sua jornada'}).click();
  check(new URL(page.url()).pathname==='/autoconhecimento-e-espiritualidade/','Primary call to action navigation');
  check(await page.getByRole('link',{name:'Quero meu acesso gratuito'}).getAttribute('href')===data.signupUrl,'Signup uses official destination');

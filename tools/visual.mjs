@@ -53,19 +53,41 @@ function directory(data,e,relative,path){
  });
  return grouped.join('')+'<p data-empty hidden>Nenhuma unidade encontrada.</p>';
 }
+export function eventInfo(event){
+ const {day,time,status,recording}=event;
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(day) || status!=='realizado' ||
+    !/^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(recording))
+   throw Error('Verifique a data, o estado e a gravação do encontro: '+day);
+ return {date:day.split('-').reverse().join('/')+' às '+time,action:'Assistir à gravação',status:'Encontro realizado'};
+}
+function eventSlide(event,e){
+ const info=eventInfo(event);
+ return `<div class="elementor-slide-heading"><time datetime="${event.day}">${e(info.date)}</time> · ${e(event.title)}</div><div class="elementor-slide-description">${e(event.body)}</div><a class="elementor-button elementor-slide-button elementor-size-sm" href="${e(event.recording)}">${info.action}</a>`;
+}
+function recentRecordings(events,e){
+ const links=[...events].sort((a,b)=>b.day.localeCompare(a.day)).map(event=>{
+  const {date}=eventInfo(event);
+  return `<a href="${e(event.recording)}"><time datetime="${event.day}">${e(date.split(' ')[0])}</time> ${e(event.title)}</a>`;
+ });
+ return `<section class="container rc-recordings" aria-labelledby="videos-recentes"><h2 id="videos-recentes">Palestras em vídeo</h2>${links.join('')}<a class="rc-channel" href="https://www.youtube.com/@rosacruzaurea/streams">Ver mais palestras no YouTube ↗</a></section><h2 class="container rc-reading">Palestras em texto</h2>`;
+}
 export function render(route,{data,e,relative,filterForm,categoryLabel,categories,known}){
  const path=primary(route);
  const page=pages[path]||(['category','estados','categoria_endereco','tag','author'].includes(group(path))?archive(path,data,e):null);
  if(!page)return null;
  let main=page.html||read(page.template);
+ if(path==='/'){
+  main=main.replace(/@@EVENT:([0-9-]+)@@/g,(_,day)=>eventSlide(data.events.find(event=>event.day===day),e));
+ }
  if(path==='/biblioteca-de-palestras/'){
-  main=main.replace('@@SEARCH@@',filterForm('main','palestras','Tema',categories.map(k=>[k,categoryLabel(k)]))+'<span data-results-count aria-live="polite"></span>')
+  main=main.replace('</header>','</header>'+recentRecordings(data.events,e));
+  main=main.replace('@@SEARCH@@',filterForm('main','textos','Tema',categories.map(k=>[k,categoryLabel(k)]))+'<span data-results-count aria-live="polite"></span>')
    .replace(cards,block=>{
     if(!block.includes('elementor-post__card'))return block;
     const item=data.articles.find(a=>primary(a.path)===primary(href(block)));
     if(!item)throw Error('Missing article: '+href(block));
     return block.replace('<article ','<article data-search="'+e([item.title,item.excerpt,...item.tags,item.category].join(' '))+'" data-filter="'+e(item.categories.join('|'))+'" ');
-   }).replace('</main>','<p data-empty hidden>Nenhuma palestra encontrada.</p></main>');
+   }).replace('</main>','<p data-empty hidden>Nenhum texto encontrado.</p></main>');
  }
  if(path==='/enderecos/'){
   main=main.replace('@@UNITS@@',directory(data,e,relative,route)).replace('@@MAP@@','<div class="rc-overview"><img width="490" height="420" src="@assets/brasil.svg" alt="Mapa do Brasil por estado"><div class="rc-pins"></div></div><div class="rc-choices" aria-live="polite"></div><p>Malha: IBGE · <a href="https://rosacruzaurea.org.br/enderecos/#rc-map">Mapa de ruas no site oficial ↗</a></p>');
