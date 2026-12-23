@@ -5,15 +5,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 const modulePath=process.env.PLAYWRIGHT_MODULE;
-if(!modulePath||!process.env.CDP_URL)throw new Error('Set PLAYWRIGHT_MODULE and CDP_URL to existing authorized tooling.');
+if(!modulePath||!(process.env.CDP_URL || process.env.BROWSER_EXECUTABLE))throw new Error('Set PLAYWRIGHT_MODULE and CDP_URL to existing authorized tooling.');
 const {chromium}=await import(pathToFileURL(modulePath));
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const site=path.join(root,'site');const evidence=path.join(root,'evidence');fs.mkdirSync(evidence,{recursive:true});
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/site.json'),'utf8'));
-const browser=await chromium.connectOverCDP(process.env.CDP_URL,{timeout:20000});
+const browser=process.env.BROWSER_EXECUTABLE?await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE,chromiumSandbox:true}):await chromium.connectOverCDP(process.env.CDP_URL,{timeout:20000});
 const context=await browser.newContext({viewport:{width:1365,height:900},locale:'pt-BR',timezoneId:'America/Sao_Paulo'});
+context.setDefaultTimeout(5000);
 const base='https://static-site.test';const failures=[];const blocked=[];const consoleErrors=[];const results=[];
-const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg'};
+const types={'.svg':'image/svg+xml','.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.woff2':'font/woff2','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg'};
 const fulfill=async route=>{
  const u=new URL(route.request().url());
  if(u.origin!==base){blocked.push(u.origin);await route.abort();return;}
@@ -62,17 +63,17 @@ try{
  await page.reload();check(await page.getByLabel('Tema',{exact:true}).inputValue()==='harmonia','Filter persists in URL on reload');
  await page.goto(base+'/enderecos/');await page.getByRole('searchbox').fill('sao paulo');
  check(await page.locator('[data-search]:visible').count()>=1,'Directory search ignores accents');
- await page.getByRole('button',{name:'Limpar filtros'}).click();await page.getByLabel('Estado',{exact:true}).selectOption('ceara');
+ await page.getByRole('button',{name:'Limpar filtros'}).click();await page.getByLabel('Filtrar por estado',{exact:true}).selectOption('ceara');
  check(await page.locator('[data-search]:visible').count()===3,'Directory state filter');
  await page.getByRole('searchbox').fill('zzzzxx');check(await page.locator('[data-empty]').isVisible(),'Directory empty state');
- await page.goto(base+'/');await page.getByRole('button',{name:'Próximo destaque'}).click();
+ await page.goto(base+'/');await page.getByRole('button',{name:'Próximo destaque',exact:true}).click();
  check(await page.locator('[data-slide]:visible h2').textContent()==='Compreenda','Carousel next');
- await page.getByRole('button',{name:'Destaque anterior'}).click();
+ await page.getByRole('button',{name:'Destaque anterior',exact:true}).click();
  check(await page.locator('[data-slide]:visible h2').textContent()==='Desperte','Carousel previous');
  await page.getByRole('button',{name:'Mostrar Transforme'}).click();
  check(await page.locator('[data-slide]:visible h2').textContent()==='Transforme','Carousel direct navigation');
  await page.keyboard.press('ArrowRight');check(await page.locator('[data-slide]:visible h2').textContent()==='Desperte','Carousel keyboard wrap');
- check(await page.locator('[data-event-end]').count()===3,'Home includes three real events');
+ check(await page.locator('[data-event-end]').count()===data.events.length,'Home includes the entire current program');
  await page.getByRole('link',{name:'Comece a sua jornada'}).click();
  check(new URL(page.url()).pathname==='/autoconhecimento-e-espiritualidade/','Primary call to action navigation');
  check(await page.getByRole('link',{name:'Quero meu acesso gratuito'}).getAttribute('href')===data.signupUrl,'Signup uses official destination');
@@ -80,6 +81,24 @@ try{
  await page.goto(base+data.articles[0].path);
  check((await page.getByRole('link',{name:'Assistir à palestra no YouTube'}).getAttribute('href')).includes(data.articles[0].videos[0]),'Video destination preserved');
  check(await page.locator('iframe').count()===0,'No implicit video embed');
+ for(const width of [390,1365]){
+  await page.setViewportSize({width,height:850});
+  await page.goto(base+'/enderecos/');
+  const pins=page.locator('.rc-pins button');
+  await pins.first().waitFor();
+  const all=new Set();
+  for(const pin of await pins.all()){
+    await pin.click();
+    for(const href of await page.locator('.rc-choices a').evaluateAll(as=>as.map(a=>new URL(a.href).pathname)))all.add(href);
+  }
+  check(all.size===24&&Object.keys(data.units).every(u=>all.has(u)),width+'px: all map groups open their correct local records');
+  await page.locator('#rc-city').selectOption('Jarinu');
+  check(await pins.count()===1 && (await pins.first().getAttribute('aria-label')).includes('Jarinu'),'Map and city filter agree');
+  await page.locator('#rc-query').fill('zzzzz');
+  check(await pins.count()===0,'Map has no stale results');
+  await page.locator('#rc-clear').click();
+  check(await pins.count()>1,'Map restored on reset');
+ }
  check(blocked.length===0,'No third-party automatic requests');
  check(consoleErrors.length===0,'No JavaScript or console errors');
  await context.setOffline(true);await page.goto(base+'/biblioteca-de-palestras/');
@@ -91,13 +110,13 @@ try{
   check(await fallback.locator('[data-search]:visible').count()===data.articles.length,'No JavaScript: entire library readable');
   check(await fallback.getByRole('navigation',{name:'Navegação principal'}).isVisible(),'No JavaScript: mobile navigation visible');
   check(await fallback.locator('[data-filter-form]:visible').count()===0,'No JavaScript: inactive filters are not shown');
-  await fallback.getByRole('link',{name:'Endereços',exact:true}).click();
+  await fallback.locator('#site-navigation').getByRole('link',{name:'Endereços',exact:true}).click();
   check(await fallback.locator('[data-search]:visible').count()===data.locations.length,'No JavaScript: directory accessible');
  }finally{await noJS.close();}
 }catch(error){failures.push('Runner: '+error.message);
 }finally{
  await context.close();await browser.close();
- fs.writeFileSync(path.join(evidence,'browser-results.json'),JSON.stringify({fixture:'Offline HTML/CSS/JS served in-memory; not a deployed site',browser:'Installed Google Chrome via authorized CDP; new isolated context',results,failures,consoleErrors,blocked},null,2)+'\n');
+ fs.writeFileSync(path.join(evidence,'browser-results.json'),JSON.stringify({fixture:'Offline HTML/CSS/JS served in-memory; not a deployed site',browser:'Installed Google Chrome; isolated context',results,failures,consoleErrors,blocked},null,2)+'\n');
  console.log(JSON.stringify({checks:results.length,passed:results.filter(x=>x.passed).length,failures,consoleErrors,blocked},null,2));
 }
 if(failures.length)process.exitCode=1;

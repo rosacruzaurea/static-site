@@ -12,7 +12,8 @@ for(const route of routes){
  assert(html.includes('<html lang="pt-BR">'),route.path+': language');
  assert(html.includes('name="robots" content="noindex,nofollow"'),route.path+': review-only indexing');
  assert(!/<(?:iframe|object|embed)\b/i.test(html),route.path+': no automatic embeds');
- assert(!/\son\w+\s*=|javascript:|<script(?![^>]*src=)/i.test(html),route.path+': no inline executable content');
+ const inert=html.replace(/<script type="application\/ld\+json">([^<]*)<\/script>/g,(_,json)=>{JSON.parse(json);return "";});
+ assert(!/\son\w+\s*=|javascript:|<script(?![^>]*src=)/i.test(inert),route.path+': no inline executable content');
  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
  assert(ids.length===new Set(ids).size,route.path+': duplicate IDs');
  for(const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)){
@@ -32,8 +33,10 @@ for(const route of routes){
 }
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/site.json'),'utf8'));
 assert(data.articles.every(a=>a.body.length>100&&a.videos.length>0),'article body/video migration');
-assert(data.events.length===3,'October source program has three events');
+assert(data.events.length===2&&data.events.every(x=>x.date.includes('/12')),'December source program has two events');
 assert(data.locations.every(l=>l.groups.some(g=>g.heading==='Endereço'&&g.lines.length)),'address presence');
 const report={pages:routes.length,localReferences:references,articles:data.articles.length,locations:data.locations.length,failures};
 console.log(JSON.stringify(report,null,2));
 if(failures.length)process.exitCode=1;
+
+if(!failures.length) await import('./check-seo.mjs');

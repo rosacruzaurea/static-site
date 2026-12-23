@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-10-19",
+  "collectedAt": "2026-12-23",
   "origin": "https://rosacruzaurea.org.br",
   "articles": [
     {
@@ -61,7 +61,8 @@
         "União Divina"
       ],
       "publishedAt": "2023-11-07T23:00:00+00:00",
-      "image": "assets/palestra-2.jpg"
+      "image": "assets/palestra-2.jpg",
+      "modifiedAt": "2023-11-08T22:40:40+00:00"
     },
     {
       "title": "Chakras — Portais para a Transformação Interior",
@@ -91,7 +92,8 @@
         "Transformação pessoal"
       ],
       "publishedAt": "2023-10-24T23:00:00+00:00",
-      "image": "assets/palestra-3.jpg"
+      "image": "assets/palestra-3.jpg",
+      "modifiedAt": "2023-10-25T22:40:53+00:00"
     },
     {
       "title": "A Mônada — Mistérios do Ser Transcendental",
@@ -122,7 +124,8 @@
         "Teosofia"
       ],
       "publishedAt": "2023-10-17T23:00:00+00:00",
-      "image": "assets/palestra-4.jpg"
+      "image": "assets/palestra-4.jpg",
+      "modifiedAt": "2023-10-24T23:47:10+00:00"
     },
     {
       "title": "Kundalini – A Energia Espiritual Mais Interior",
@@ -152,7 +155,8 @@
         "Práticas Espirituais"
       ],
       "publishedAt": "2023-10-10T23:00:00+00:00",
-      "image": "assets/palestra-5.jpg"
+      "image": "assets/palestra-5.jpg",
+      "modifiedAt": "2023-10-24T23:01:42+00:00"
     },
     {
       "title": "Qual o método?",
@@ -185,7 +189,8 @@
         "Transformação Espiritual"
       ],
       "publishedAt": "2023-09-19T23:00:00+00:00",
-      "image": "assets/palestra-6.jpg"
+      "image": "assets/palestra-6.jpg",
+      "modifiedAt": "2023-09-21T23:26:11+00:00"
     },
     {
       "title": "Qual nosso objetivo?",
@@ -220,7 +225,8 @@
         "Transformação"
       ],
       "publishedAt": "2023-09-12T23:00:00+00:00",
-      "image": "assets/palestra-7.jpg"
+      "image": "assets/palestra-7.jpg",
+      "modifiedAt": "2023-09-13T21:05:17+00:00"
     },
     {
       "title": "Quem somos?",
@@ -249,7 +255,8 @@
         "Transcendência"
       ],
       "publishedAt": "2023-09-05T23:00:00+00:00",
-      "image": "assets/palestra-8.jpg"
+      "image": "assets/palestra-8.jpg",
+      "modifiedAt": "2023-09-12T00:28:15+00:00"
     },
     {
       "title": "A transcendência do eu",
@@ -279,7 +286,8 @@
         "Unidade com o Universo"
       ],
       "publishedAt": "2023-08-15T23:00:00+00:00",
-      "image": "assets/palestra-9.jpg"
+      "image": "assets/palestra-9.jpg",
+      "modifiedAt": "2023-08-16T20:04:18+00:00"
     },
     {
       "title": "Como entender e viver o despertar espiritual?",
@@ -308,7 +316,8 @@
         "Transformação de consciência"
       ],
       "publishedAt": "2023-08-08T23:00:00+00:00",
-      "image": "assets/palestra-10.jpg"
+      "image": "assets/palestra-10.jpg",
+      "modifiedAt": "2023-08-09T11:24:05+00:00"
     },
     {
       "title": "Vida após a morte",
@@ -337,7 +346,9 @@
         "Vida após a morte"
       ],
       "publishedAt": "2023-08-01T23:00:00+00:00",
-      "image": "assets/palestra-11.jpg"
+      "image": "assets/palestra-11.jpg",
+      "modifiedAt": "2023-08-09T11:59:49+00:00",
+      "start": 4
     },
     {
       "title": "Consciência – O sagrado e o profano dentro de mim mesmo",
@@ -366,7 +377,8 @@
         "Transcendência"
       ],
       "publishedAt": "2023-06-07T23:00:00+00:00",
-      "image": "assets/palestra-12.jpg"
+      "image": "assets/palestra-12.jpg",
+      "modifiedAt": "2023-08-16T19:57:01+00:00"
     },
     {
       "title": "Espiritualidade, Religiosidade, Esoterismo.",
@@ -395,7 +407,8 @@
         "Transcendência"
       ],
       "publishedAt": "2023-05-29T23:00:00+00:00",
-      "image": "assets/palestra-13.jpg"
+      "image": "assets/palestra-13.jpg",
+      "modifiedAt": "2023-08-02T13:33:15+00:00"
     },
     {
       "title": "O mundo é uma ponte: atravesse-a!",
@@ -428,7 +441,9 @@
         "Transformação pessoal"
       ],
       "publishedAt": "2023-04-03T23:00:00+00:00",
-      "image": "assets/palestra-14.jpg"
+      "image": "assets/palestra-14.jpg",
+      "modifiedAt": "2023-08-09T12:00:40+00:00",
+      "start": 107
     },
     {
       "title": "Kundalini, Chacras e Despertar Espiritual",
@@ -458,7 +473,9 @@
         "Transformação de consciência"
       ],
       "publishedAt": "2023-03-06T23:00:00+00:00",
-      "image": "assets/palestra-15.jpg"
+      "image": "assets/palestra-15.jpg",
+      "modifiedAt": "2023-08-09T12:00:13+00:00",
+      "start": 91
     },
     {
       "title": "O nascimento de uma nova consciência",
@@ -488,7 +505,9 @@
         "Transformação pessoal"
       ],
       "publishedAt": "2022-11-28T23:00:00+00:00",
-      "image": "assets/palestra-16.jpg"
+      "image": "assets/palestra-16.jpg",
+      "modifiedAt": "2023-08-09T12:49:34+00:00",
+      "start": 33
     },
     {
       "title": "Quem somos nós? Quem é o peregrino que busca a verdade?",
@@ -518,7 +537,8 @@
         "Transformação pessoal"
       ],
       "publishedAt": "2022-11-07T23:00:00+00:00",
-      "image": "assets/palestra-17.jpg"
+      "image": "assets/palestra-17.jpg",
+      "modifiedAt": "2023-08-09T16:53:51+00:00"
     }
   ],
   "locations": [
@@ -531,13 +551,13 @@
         {
           "heading": "Endereço",
           "lines": [
-            "744X+CM Lago Norte, Brasília – DF"
+            "SHIN EQL 6/8 Trecho C – Lago Norte, Brasília – DF, 71520-150"
           ]
         },
         {
           "heading": "Contato",
           "lines": [
-            "(61) 99251-9905",
+            "(61) 99516-0467",
             "brasilia@rosacruzaurea.org.br"
           ]
         },
@@ -603,7 +623,7 @@
         {
           "heading": "Contato",
           "lines": [
-            "(31) 3687-0891",
+            "(31) 99196-6969",
             "lagoasanta@rosacruzaurea.org.br"
           ]
         },
@@ -702,7 +722,7 @@
         {
           "heading": "Contato",
           "lines": [
-            "(11) 3208-8682",
+            "(11) 94552-9739",
             "saopaulo@rosacruzaurea.org.br"
           ]
         },
@@ -729,7 +749,7 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Rua Jose Antônio Romeno Neme, 92, Sala 75 Jd. São Dimas 12245-400, São José dos Campos SP, BR"
+            "Praça Chuí, 35 – Atende em Conecta Espaço de Coworking – Vila Ema, São José dos Campos – SP, 12243-380"
           ]
         },
         {
@@ -802,7 +822,7 @@
           "heading": "Contato",
           "lines": [
             "(91) 98043-7002",
-            "belem@rosacruzaurea.org.b"
+            "belem@rosacruzaurea.org.br"
           ]
         },
         {
@@ -861,13 +881,13 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Rua Padre Rolim, 940 – Jardim Independencia 78031-045, Cuiabá MT, BR"
+            "Rua Rui Barbosa, 555 – Goiabeiras, Cuiabá – MT, 78005-545"
           ]
         },
         {
           "heading": "Contato",
           "lines": [
-            "(62) 9267-1269",
+            "(65) 99619-6246",
             "cuiaba@rosacruzaurea.org.br"
           ]
         },
@@ -894,13 +914,13 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Rua 18, 110 – Setor Oeste 74120-080, Goiânia GO, BR"
+            "Ed. Business Center, Rua 18, Nº 110, Sala 201 – Setor Oeste, Goiânia – GO, 74120-080"
           ]
         },
         {
           "heading": "Contato",
           "lines": [
-            "(62) 98116-8643",
+            "(62) 98120-5394",
             "goiania@rosacruzaurea.org.br"
           ]
         },
@@ -933,12 +953,17 @@
         {
           "heading": "Contato",
           "lines": [
-            "contato@rosacruzaurea.org.br"
+            "(85) 3278-1076",
+            "fortaleza@rosacruzaurea.org.br"
           ]
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": []
+          "lines": [
+            "Juazeiro do Norte – CE Home > Endereços > Juazeiro do Norte – CE Juazeiro do Norte – CE Voltar para todas as regiões Endereço Rua São José, 570 – Centro 63010-032, Juazeiro do Norte – CE, BR Contato",
+            "(85) 3278-1076",
+            "fortaleza@rosacruzaurea.org.br Horário de Funcionamento"
+          ]
         }
       ]
     },
@@ -951,7 +976,7 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Rua 10 de Julho, nº 21 Centro 69010-970, Manaus AM, BR"
+            "Av. Djalma Batista, 49 – São Geraldo, Manaus – AM, 69025-010"
           ]
         },
         {
@@ -990,12 +1015,15 @@
         {
           "heading": "Contato",
           "lines": [
-            "contato@rosacruzaurea.org.br"
+            "fortaleza@rosacruzaurea.org.br"
           ]
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": []
+          "lines": [
+            "Natal – RN Home > Endereços > Natal – RN Natal – RN Voltar para todas as regiões Endereço Rua Almeida Castro, 1016 – Tirol 59015-060, Natal – RN, BR Contato",
+            "fortaleza@rosacruzaurea.org.br Horário de Funcionamento"
+          ]
         }
       ]
     },
@@ -1047,7 +1075,7 @@
         {
           "heading": "Contato",
           "lines": [
-            "(21) 96712-8053",
+            "(21) 99925-1767",
             "riodejaneiro@rosacruzaurea.org.br"
           ]
         },
@@ -1080,7 +1108,7 @@
         {
           "heading": "Contato",
           "lines": [
-            "(13) 98116-2478",
+            "(13) 99750-6556",
             "santos@rosacruzaurea.org.br"
           ]
         },
@@ -1140,7 +1168,7 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Rua Dr. Carlos Correa, 141 Sala 405 88025-250, Florianópolis Santa Catarina, BR"
+            "Rua Dr. Carlos Correa, 141, Sala 405 – Agronômica, Florianópolis – SC, 88025-250"
           ]
         },
         {
@@ -1153,7 +1181,8 @@
         {
           "heading": "Horário de Funcionamento",
           "lines": [
-            "Mais informações sobre atendimento no telefone: (48) 99141-0562"
+            "Mais informações sobre atendimento no telefone:",
+            "(48) 99141-0562"
           ]
         }
       ]
@@ -1179,7 +1208,11 @@
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": []
+          "lines": [
+            "Curitiba – PR Home > Endereços > Curitiba – PR Curitiba – PR Voltar para todas as regiões Endereço Rua Capitão Argemiro Monteiro Wanderley, 161 – sala 206 – Cidade Industrial De Curitiba – Paraná – CEP 81130-160 Contato",
+            "(41) 98779-4769",
+            "curitiba@rosacruzaurea.org.br Horário de Funcionamento"
+          ]
         }
       ]
     },
@@ -1225,19 +1258,23 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Rua José Ademar Etter, 80 Vila Marieta 13043-220, Campinas SP, BR"
+            "Av. José Ademar Etter, 80 – Vila Marieta, Campinas – SP, 13043-220"
           ]
         },
         {
           "heading": "Contato",
           "lines": [
             "(19) 99728-2758",
-            "campinas@rosacruzaurea.org.br"
+            "campinas@lr.org.br"
           ]
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": []
+          "lines": [
+            "Campinas – SP Home > Endereços > Campinas – SP Campinas – SP Voltar para todas as regiões Endereço Av. José Ademar Etter, 80 – Vila Marieta, Campinas – SP, 13043-220 Contato",
+            "(19) 99728-2758",
+            "campinas@lr.org.br Horário de Funcionamento"
+          ]
         }
       ]
     },
@@ -1250,7 +1287,7 @@
         {
           "heading": "Endereço",
           "lines": [
-            "R. Dr. Américo Figueiredo, 328 – Sala 2 – Jardim Simus, Sorocaba – SP, 18055-131"
+            "Rua Dr. Américo Figueiredo, 328, Sala 8 – Jardim Simus, Sorocaba – SP, 18055-131"
           ]
         },
         {
@@ -1262,7 +1299,11 @@
         },
         {
           "heading": "Horário de Funcionamento",
-          "lines": []
+          "lines": [
+            "Sorocaba – SP Home > Endereços > Sorocaba – SP Sorocaba – SP Voltar para todas as regiões Endereço Rua Dr. Américo Figueiredo, 328, Sala 8 – Jardim Simus, Sorocaba – SP, 18055-131 Contato",
+            "(15) 98128-8071",
+            "sorocaba@rosacruzaurea.org.br Horário de Funcionamento"
+          ]
         }
       ]
     },
@@ -1275,7 +1316,7 @@
         {
           "heading": "Endereço",
           "lines": [
-            "Av. José Lôbo Vasconcelos, 324 – PlanaltoPatos de Minas – MG, 38706-315"
+            "Av. José Lôbo Vasconcelos, 324 – Planalto, Patos de Minas – MG, 38706-315"
           ]
         },
         {
@@ -1342,18 +1383,13 @@
   },
   "events": [
     {
-      "date": "06/10 às 20h",
-      "body": "\"Gnosis: A Força da Sabedoria Universal\" E se a sabedoria que você procura não pertencesse a um tempo, a uma cultura ou a uma doutrina? Que fio invisível poderia aproximar ensinamentos separados por séculos e continentes? E se a Gnosis não fosse apenas algo a compreender, mas uma força capaz de despertar em você uma pergunta que já não pode ser ignorada?",
+      "date": "08/12 às 20h \"A transição aquariana: adaptação ou uma nova realidade?\"",
+      "body": "A atmosfera aquariana nos leva a rever a ideia de que a instabilidade é apenas uma passagem rumo à antiga segurança. Entre adaptação exterior e transformação interior, a autoiniciação aponta para uma consciência capaz de viver no fluxo, reconhecer suas próprias forças e manter viva a ligação com o Espírito em meio à mudança.",
       "url": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"
     },
     {
-      "date": "13/10 às 20h",
-      "body": "\"A Transformação da Consciência pela Gnosis\" Quantas das suas escolhas nascem de uma consciência realmente livre,  e quantas repetem desejos, medos e expectativas que você nunca chegou a questionar? O que poderia surgir se, por um instante, o ruído interior diminuísse? E se a transformação que você procura começasse não ao mudar o mundo, mas ao mudar o centro de onde o percebe?",
-      "url": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"
-    },
-    {
-      "date": "20/10 às 20h",
-      "body": "\"As Manifestações da Gnosis no Mundo\" O que uma antiga tradição do Oriente e um movimento espiritual medieval poderiam ter em comum? Seria apenas uma coincidência de símbolos, ou o vestígio de uma mesma busca atravessando lugares e épocas? Onde, no frenesi da vida cotidiana, você procuraria seus sinais, supondo que o chamado da Gnosis não tivesse desaparecido com o passado?",
+      "date": "15/12 às 20h \"Pioneirismo espiritual: um novo dia para a humanidade\"",
+      "body": "O pioneirismo espiritual começa quando cada pessoa assume a transformação da própria consciência e encontra, no Corpo Vivo da Escola, um campo de trabalho compartilhado. Essa prática pode abrir espaço para um despertar coletivo em ondas: uma humanidade que transforma a experiência em autoconhecimento e vive sua relação com o Espírito de modo mais consciente.",
       "url": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"
     }
   ],
@@ -1379,5 +1415,284 @@
       "url": "https://t.me/rosacruzaurea"
     }
   ],
-  "signupUrl": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"
+  "signupUrl": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade",
+  "units": {
+    "/enderecos/centro-de-conferencias-agua-viva-brasilia/": {
+      "uf": "DF",
+      "city": "Brasília",
+      "types": [
+        "Centro de conferências",
+        "Palestras e contato"
+      ],
+      "point": [
+        -15.7414212,
+        -47.8668577
+      ]
+    },
+    "/enderecos/centro-de-conferencias-aurora-marilia/": {
+      "uf": "SP",
+      "city": "Marília",
+      "types": [
+        "Centro de conferências"
+      ],
+      "point": [
+        -22.1930212,
+        -49.9364291
+      ]
+    },
+    "/enderecos/centro-de-conferencias-fenix-lagoa-santa/": {
+      "uf": "MG",
+      "city": "Lagoa Santa",
+      "types": [
+        "Centro de conferências"
+      ],
+      "point": [
+        -19.6498643,
+        -43.9170978
+      ]
+    },
+    "/enderecos/centro-de-conferencias-graal-patos-de-minas/": {
+      "uf": "MG",
+      "city": "Patos de Minas",
+      "types": [
+        "Centro de conferências"
+      ],
+      "point": [
+        -18.6372186,
+        -46.495149
+      ]
+    },
+    "/enderecos/centro-de-conferencias-nova-luz-fortaleza/": {
+      "uf": "CE",
+      "city": "Fortaleza",
+      "types": [
+        "Centro de conferências"
+      ],
+      "point": [
+        -3.7847707,
+        -38.493561
+      ]
+    },
+    "/enderecos/centro-de-conferencias-pedra-angular-jarinu/": {
+      "uf": "SP",
+      "city": "Jarinu",
+      "types": [
+        "Centro de conferências",
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -23.0939531,
+        -46.7265292
+      ]
+    },
+    "/enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/": {
+      "uf": "RJ",
+      "city": "Rio Bonito",
+      "types": [
+        "Centro de conferências"
+      ],
+      "point": [
+        -22.7104206,
+        -42.6072925
+      ]
+    },
+    "/enderecos/sao-paulo-sede-central/": {
+      "uf": "SP",
+      "city": "São Paulo",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -23.5749189,
+        -46.6268202
+      ]
+    },
+    "/enderecos/bauru/": {
+      "uf": "SP",
+      "city": "Bauru",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -22.3344678,
+        -49.074891
+      ]
+    },
+    "/enderecos/belem/": {
+      "uf": "PA",
+      "city": "Belém",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -1.4316238,
+        -48.4531493
+      ]
+    },
+    "/enderecos/campinas/": {
+      "uf": "SP",
+      "city": "Campinas",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -22.9288951,
+        -47.0531988
+      ]
+    },
+    "/enderecos/cuiaba/": {
+      "uf": "MT",
+      "city": "Cuiabá",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -15.5993292,
+        -56.1066476
+      ]
+    },
+    "/enderecos/florianopolis/": {
+      "uf": "SC",
+      "city": "Florianópolis",
+      "types": [
+        "Palestras e contato"
+      ],
+      "point": [
+        -27.5761331,
+        -48.527592
+      ]
+    },
+    "/enderecos/goias-goiania/": {
+      "uf": "GO",
+      "city": "Goiânia",
+      "types": [
+        "Palestras e contato"
+      ],
+      "point": [
+        -16.6865592,
+        -49.26099
+      ]
+    },
+    "/enderecos/juazeiro-do-norte/": {
+      "uf": "CE",
+      "city": "Juazeiro do Norte",
+      "types": [
+        "Palestras e contato"
+      ],
+      "point": [
+        -7.2026227,
+        -39.3195441
+      ]
+    },
+    "/enderecos/manaus/": {
+      "uf": "AM",
+      "city": "Manaus",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -3.115347,
+        -60.0238241
+      ]
+    },
+    "/enderecos/natal/": {
+      "uf": "RN",
+      "city": "Natal",
+      "types": [
+        "Palestras e contato"
+      ],
+      "point": [
+        -5.7994034,
+        -35.1979767
+      ]
+    },
+    "/enderecos/porto-alegre/": {
+      "uf": "RS",
+      "city": "Porto Alegre",
+      "types": [
+        "Núcleo"
+      ],
+      "point": [
+        -30.0087898,
+        -51.1841077
+      ]
+    },
+    "/enderecos/ribeirao-preto/": {
+      "uf": "SP",
+      "city": "Ribeirão Preto",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -21.1885023,
+        -47.8166493
+      ]
+    },
+    "/enderecos/rio-de-janeiro/": {
+      "uf": "RJ",
+      "city": "Rio de Janeiro",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -22.9292118,
+        -43.2677297
+      ]
+    },
+    "/enderecos/santos/": {
+      "uf": "SP",
+      "city": "Santos",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -23.9525442,
+        -46.3277754
+      ]
+    },
+    "/enderecos/sao-jose-dos-campos-sp/": {
+      "uf": "SP",
+      "city": "São José dos Campos",
+      "types": [
+        "Palestras e contato"
+      ],
+      "point": [
+        -23.2073518,
+        -45.8977675
+      ]
+    },
+    "/enderecos/sorocaba-sp/": {
+      "uf": "SP",
+      "city": "Sorocaba",
+      "types": [
+        "Palestras e contato"
+      ],
+      "point": [
+        -23.5022314,
+        -47.5093774
+      ]
+    },
+    "/enderecos/vitoria/": {
+      "uf": "ES",
+      "city": "Vitória",
+      "types": [
+        "Núcleo",
+        "Palestras e contato"
+      ],
+      "point": [
+        -20.3053679,
+        -40.3206701
+      ]
+    }
+  }
 }
