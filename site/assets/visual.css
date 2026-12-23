@@ -81,3 +81,12 @@ html:not(.js) #rc-localizador-teste :is(.rc-search-area,.rc-controls,.rc-filter-
 #main :is(h2,h3,h4)>a.rc-permalink{color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:none}
 #main :is(h2,h3,h4)>a.rc-permalink:is(:focus-visible,:hover){text-decoration:underline;text-underline-offset:.17em}
 #main :is(h2,h3,h4)[id]{scroll-margin-top:1.2rem}
+
+/* Carta aberta: realce no botão inteiro, sem marca-texto. */
+a.wp-block-button__link.rc-letter-download {
+  color: #191a12;
+  background-color: #9e9c70;
+}
+a.wp-block-button__link.rc-letter-download:is(:hover, :focus-visible, :active) {
+  background-color: #bcb98b;
+}

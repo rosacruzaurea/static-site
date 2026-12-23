@@ -37,6 +37,10 @@ try{
    check(!state.overflow,`${width}px ${route}: no horizontal overflow`);
    check(!state.brokenImages.length,`${width}px ${route}: no failed loaded images`);
    check(state.h1===1,`${width}px ${route}: one h1`);
+   if(route==='/carta-aberta-aos-buscadores-da-verdade/'){
+    const button=page.locator('.rc-letter-download');
+    check(await button.isVisible() && !await button.locator('mark').count(),width+'px PDF button visible without inline highlight');
+   }
    if([1365,390].includes(width)&&['/','/biblioteca-de-palestras/','/enderecos/'].includes(route)){
     await page.evaluate(async()=>{for(const img of document.images){if(!img.closest('[hidden]')){img.loading='eager';await img.decode().catch(()=>{});}}});
     await page.screenshot({path:path.join(evidence,(route==='/'?'home':route.split('/')[1])+'-'+width+'.png'),fullPage:true});
