@@ -150,12 +150,6 @@
       "css": "layout-e34d8ddea269.css",
       "template": "enderecos__campinas.html"
     },
-    "/enderecos/ceara-fortaleza/": {
-      "title": "Fortaleza – CE",
-      "class": "wp-singular enderecos-template-default single single-enderecos postid-191 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint has-sidebar content-right-sidebar has-topbar has-breadcrumbs elementor-default elementor-kit-4 elementor-page-239",
-      "css": "layout-e34d8ddea269.css",
-      "template": "enderecos__ceara-fortaleza.html"
-    },
     "/enderecos/centro-de-conferencias-agua-viva-brasilia/": {
       "title": "Centro de Conferências Água Viva | Brasília",
       "class": "wp-singular enderecos-template-default single single-enderecos postid-234 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint has-sidebar content-right-sidebar has-topbar has-breadcrumbs elementor-default elementor-kit-4 elementor-page-239",
@@ -203,12 +197,6 @@
       "class": "wp-singular enderecos-template-default single single-enderecos postid-219 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint has-sidebar content-right-sidebar has-topbar has-breadcrumbs elementor-default elementor-kit-4 elementor-page-239",
       "css": "layout-e34d8ddea269.css",
       "template": "enderecos__cuiaba.html"
-    },
-    "/enderecos/curitiba/": {
-      "title": "Curitiba – PR",
-      "class": "wp-singular enderecos-template-default single single-enderecos postid-188 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint has-sidebar content-right-sidebar has-topbar has-breadcrumbs elementor-default elementor-kit-4 elementor-page-239",
-      "css": "layout-e34d8ddea269.css",
-      "template": "enderecos__curitiba.html"
     },
     "/enderecos/florianopolis/": {
       "title": "Florianópolis – SC",
@@ -425,7 +413,6 @@
     "/enderecos/bauru/",
     "/enderecos/belem/",
     "/enderecos/campinas/",
-    "/enderecos/ceara-fortaleza/",
     "/enderecos/centro-de-conferencias-agua-viva-brasilia/",
     "/enderecos/centro-de-conferencias-aurora-marilia/",
     "/enderecos/centro-de-conferencias-fenix-lagoa-santa/",
@@ -434,7 +421,6 @@
     "/enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/",
     "/enderecos/centro-de-conferencias-pedra-angular-jarinu/",
     "/enderecos/cuiaba/",
-    "/enderecos/curitiba/",
     "/enderecos/florianopolis/",
     "/enderecos/goias-goiania/",
     "/enderecos/juazeiro-do-norte/",

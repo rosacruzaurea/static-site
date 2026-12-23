@@ -301,16 +301,8 @@
     "categoria_endereco-nucleo",
     "categoria_endereco-palestras-salas-de-contato"
   ],
-  "/enderecos/curitiba/": [
-    "estados-parana",
-    "categoria_endereco-nucleo"
-  ],
   "/enderecos/florianopolis/": [
     "estados-santa-catarina",
-    "categoria_endereco-palestras-salas-de-contato"
-  ],
-  "/enderecos/ceara-fortaleza/": [
-    "estados-ceara",
     "categoria_endereco-palestras-salas-de-contato"
   ],
   "/enderecos/goias-goiania/": [

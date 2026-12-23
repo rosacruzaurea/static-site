@@ -43,6 +43,13 @@ for(const file of ['index.html','palestras-ao-vivo/index.html','biblioteca-de-pa
  }
 }
 assert(data.locations.every(l=>l.groups.some(g=>g.heading==='Endereço'&&g.lines.length)),'address presence');
+const unitPaths=Object.keys(data.units).sort();
+const mapped=routes.map(r=>r.path).filter(path=>/^\/enderecos\/[^/]+\/$/.test(path)).sort();
+const indexed=[...fs.readFileSync(path.join(site,'sitemap.xml'),'utf8').matchAll(/<loc>https:\/\/rosacruzaurea\.org\.br(\/enderecos\/[^/]+\/)<\/loc>/g)].map(m=>m[1]).sort();
+const actual=fs.readdirSync(path.join(site,'enderecos'),{withFileTypes:true}).filter(d=>d.isDirectory()&&fs.existsSync(path.join(site,'enderecos',d.name,'index.html'))).map(d=>'/enderecos/'+d.name+'/').sort();
+for(const list of [mapped,indexed,actual,data.locations.map(l=>l.path).sort()]){
+ assert(unitPaths.length===24 && JSON.stringify(list)===JSON.stringify(unitPaths),'directory, route files, map, sitemap and catalog must match');
+}
 const report={pages:routes.length,localReferences:references,articles:data.articles.length,locations:data.locations.length,failures};
 console.log(JSON.stringify(report,null,2));
 if(failures.length)process.exitCode=1;

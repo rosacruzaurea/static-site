@@ -840,39 +840,6 @@
       ]
     },
     {
-      "title": "Fortaleza – CE",
-      "url": "https://rosacruzaurea.org.br/enderecos/ceara-fortaleza/",
-      "path": "/enderecos/ceara-fortaleza/",
-      "state": "ceara",
-      "groups": [
-        {
-          "heading": "Endereço",
-          "lines": [
-            "Galeria Varanda Mall – Av. Dom Luís, 1010 Aldeota 60160-230, Ceara Fortaleza, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(85) 3278-1076",
-            "fortaleza@rosacruzaurea.org.br"
-          ]
-        },
-        {
-          "heading": "Horário de Funcionamento",
-          "lines": [
-            "Segunda: 08:00 - 17:00",
-            "Terça: 08:00 - 17:00",
-            "Quarta: 08:00 - 17:00",
-            "Quinta: 08:00 - 17:00",
-            "Sexta: 08:00 - 17:00",
-            "Sábado: FECHADO",
-            "Domingo: FECHADO"
-          ]
-        }
-      ]
-    },
-    {
       "title": "Cuiabá – MT",
       "url": "https://rosacruzaurea.org.br/enderecos/cuiaba/",
       "path": "/enderecos/cuiaba/",
@@ -1188,35 +1155,6 @@
       ]
     },
     {
-      "title": "Curitiba – PR",
-      "url": "https://rosacruzaurea.org.br/enderecos/curitiba/",
-      "path": "/enderecos/curitiba/",
-      "state": "parana",
-      "groups": [
-        {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Capitão Argemiro Monteiro Wanderley, 161 – sala 206 – Cidade Industrial De Curitiba – Paraná – CEP 81130-160"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(41) 98779-4769",
-            "curitiba@rosacruzaurea.org.br"
-          ]
-        },
-        {
-          "heading": "Horário de Funcionamento",
-          "lines": [
-            "Curitiba – PR Home > Endereços > Curitiba – PR Curitiba – PR Voltar para todas as regiões Endereço Rua Capitão Argemiro Monteiro Wanderley, 161 – sala 206 – Cidade Industrial De Curitiba – Paraná – CEP 81130-160 Contato",
-            "(41) 98779-4769",
-            "curitiba@rosacruzaurea.org.br Horário de Funcionamento"
-          ]
-        }
-      ]
-    },
-    {
       "title": "Ribeirão Preto – SP",
       "url": "https://rosacruzaurea.org.br/enderecos/ribeirao-preto/",
       "path": "/enderecos/ribeirao-preto/",
@@ -1424,277 +1362,433 @@
   "signupUrl": "https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade",
   "units": {
     "/enderecos/centro-de-conferencias-agua-viva-brasilia/": {
-      "uf": "DF",
       "city": "Brasília",
+      "uf": "DF",
+      "name": "Centro de Conferências Água Viva | Brasília",
       "types": [
         "Centro de conferências",
         "Palestras e contato"
       ],
+      "address": "SHIN EQL 6/8 Trecho C – Lago Norte, Brasília – DF, 71520-150",
+      "district": "",
+      "cep": "",
+      "phone": "(61) 99516-0467",
+      "email": "brasilia@rosacruzaurea.org.br",
       "point": [
         -15.7414212,
         -47.8668577
       ]
     },
     "/enderecos/centro-de-conferencias-aurora-marilia/": {
-      "uf": "SP",
       "city": "Marília",
+      "uf": "SP",
+      "name": "Centro de Conferências Aurora | Marília",
       "types": [
         "Centro de conferências"
       ],
+      "address": "Al. Rosacruz Áurea, 96 Jardim Europa 17514-411, Marilia SP, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(11) 98432-1737",
+      "email": "marilia@rosacruzaurea.org.br",
       "point": [
         -22.1930212,
         -49.9364291
       ]
     },
     "/enderecos/centro-de-conferencias-fenix-lagoa-santa/": {
-      "uf": "MG",
       "city": "Lagoa Santa",
+      "uf": "MG",
+      "name": "Centro de Conferências Fênix | Lagoa Santa",
       "types": [
         "Centro de conferências"
       ],
+      "address": "Rua Oricuris, 515 Recanto do Poeta 33400-000, Lagoa Santa MG, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(31) 99196-6969",
+      "email": "lagoasanta@rosacruzaurea.org.br",
       "point": [
         -19.6498643,
         -43.9170978
       ]
     },
     "/enderecos/centro-de-conferencias-graal-patos-de-minas/": {
-      "uf": "MG",
       "city": "Patos de Minas",
+      "uf": "MG",
+      "name": "Centro de Conferências Graal | Patos de Minas",
       "types": [
         "Centro de conferências"
       ],
+      "address": "Av. José Lôbo Vasconcelos, 324 – Planalto, Patos de Minas – MG, 38706-315",
+      "district": "",
+      "cep": "",
+      "phone": "(34) 3814-2807",
+      "email": "patosdeminas@rosacruzaurea.org.br",
       "point": [
         -18.6372186,
         -46.495149
       ]
     },
     "/enderecos/centro-de-conferencias-nova-luz-fortaleza/": {
-      "uf": "CE",
       "city": "Fortaleza",
+      "uf": "CE",
+      "name": "Centro de Conferências Nova Luz | Fortaleza",
       "types": [
         "Centro de conferências"
       ],
+      "address": "Rua dos Maias, 90 Jardim das Oliveiras 60821-805, Fortaleza CE, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(85) 3278-1076",
+      "email": "fortaleza@rosacruzaurea.org.br",
       "point": [
         -3.7847707,
         -38.493561
       ]
     },
     "/enderecos/centro-de-conferencias-pedra-angular-jarinu/": {
-      "uf": "SP",
       "city": "Jarinu",
+      "uf": "SP",
+      "name": "Centro de Conferências Pedra Angular e Núcleo Jarinu",
       "types": [
         "Centro de conferências",
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Av. Vereador João Pedro Ferraz, 605 – Bom Retiro – Jarinu – SP – 13240-420",
+      "district": "",
+      "cep": "",
+      "phone": "(11) 97429-7565",
+      "email": "jarinu@rosacruzaurea.org.br",
       "point": [
         -23.0939531,
         -46.7265292
+      ],
+      "contacts": [
+        {
+          "label": "Centro de Conferências",
+          "phone": "(11) 97429-7565",
+          "email": "jarinu@rosacruzaurea.org.br"
+        },
+        {
+          "label": "Núcleo Jarinu",
+          "phone": "(11) 94016-2439",
+          "email": "jarinu@lr.org.br"
+        }
       ]
     },
     "/enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/": {
-      "uf": "RJ",
       "city": "Rio Bonito",
+      "uf": "RJ",
+      "name": "Centro de Conferências O Novo Sol | Rio Bonito",
       "types": [
         "Centro de conferências"
       ],
+      "address": "Rodovia BR 101, Km 260, 5 – Rio do Ouro – Rio Bonito – RJ – 28800-000",
+      "district": "",
+      "cep": "",
+      "phone": "(21) 99925-1767",
+      "email": "riodejaneiro@rosacruzaurea.org.br",
       "point": [
         -22.7104206,
         -42.6072925
       ]
     },
     "/enderecos/sao-paulo-sede-central/": {
-      "uf": "SP",
       "city": "São Paulo",
+      "uf": "SP",
+      "name": "São Paulo – Sede Central",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Rua Sebastião Carneiro, 215 Aclimação 01543-020, São Paulo SP, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(11) 94552-9739",
+      "email": "saopaulo@rosacruzaurea.org.br",
       "point": [
         -23.5749189,
         -46.6268202
       ]
     },
     "/enderecos/bauru/": {
-      "uf": "SP",
       "city": "Bauru",
+      "uf": "SP",
+      "name": "Bauru – SP",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Rua Monsenhor Claro, 13 – 17 Vila Mesquita 17014-360, Bauru SP, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(14) 99736-1758",
+      "email": "bauru@rosacruzaurea.org.br",
       "point": [
         -22.3344678,
         -49.074891
       ]
     },
     "/enderecos/belem/": {
-      "uf": "PA",
       "city": "Belém",
+      "uf": "PA",
+      "name": "Belém – PA",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Travessa Pirajá, 2037 Bairro do Marco 66095-632, Belém PA, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(91) 98043-7002",
+      "email": "belem@rosacruzaurea.org.br",
       "point": [
         -1.4316238,
         -48.4531493
       ]
     },
     "/enderecos/campinas/": {
-      "uf": "SP",
       "city": "Campinas",
+      "uf": "SP",
+      "name": "Campinas – SP",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Av. José Ademar Etter, 80 – Vila Marieta, Campinas – SP, 13043-220",
+      "district": "",
+      "cep": "",
+      "phone": "(19) 99728-2758",
+      "email": "campinas@lr.org.br",
       "point": [
         -22.9288951,
         -47.0531988
       ]
     },
     "/enderecos/cuiaba/": {
-      "uf": "MT",
       "city": "Cuiabá",
+      "uf": "MT",
+      "name": "Cuiabá – MT",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Rua Rui Barbosa, 555 – Goiabeiras, Cuiabá – MT, 78005-545",
+      "district": "",
+      "cep": "",
+      "phone": "(65) 99619-6246",
+      "email": "cuiaba@rosacruzaurea.org.br",
       "point": [
         -15.5993292,
         -56.1066476
       ]
     },
     "/enderecos/florianopolis/": {
-      "uf": "SC",
       "city": "Florianópolis",
+      "uf": "SC",
+      "name": "Florianópolis – SC",
       "types": [
         "Palestras e contato"
       ],
+      "address": "Rua Dr. Carlos Correa, 141, Sala 405 – Agronômica, Florianópolis – SC, 88025-250",
+      "district": "",
+      "cep": "",
+      "phone": "(48) 99141-0562",
+      "email": "florianopolis@rosacruzaurea.org.br",
       "point": [
         -27.5761331,
         -48.527592
       ]
     },
     "/enderecos/goias-goiania/": {
-      "uf": "GO",
       "city": "Goiânia",
+      "uf": "GO",
+      "name": "Goiania – GO",
       "types": [
         "Palestras e contato"
       ],
+      "address": "Ed. Business Center, Rua 18, Nº 110, Sala 201 – Setor Oeste, Goiânia – GO, 74120-080",
+      "district": "",
+      "cep": "",
+      "phone": "(62) 98120-5394",
+      "email": "goiania@rosacruzaurea.org.br",
       "point": [
         -16.6865592,
         -49.26099
       ]
     },
     "/enderecos/juazeiro-do-norte/": {
-      "uf": "CE",
       "city": "Juazeiro do Norte",
+      "uf": "CE",
+      "name": "Juazeiro do Norte – CE",
       "types": [
         "Palestras e contato"
       ],
+      "address": "Rua São José, 570 – Centro 63010-032, Juazeiro do Norte – CE, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(85) 3278-1076",
+      "email": "fortaleza@rosacruzaurea.org.br",
       "point": [
         -7.2026227,
         -39.3195441
       ]
     },
     "/enderecos/manaus/": {
-      "uf": "AM",
       "city": "Manaus",
+      "uf": "AM",
+      "name": "Manaus – AM",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Av. Djalma Batista, 49 – São Geraldo, Manaus – AM, 69025-010",
+      "district": "",
+      "cep": "",
+      "phone": "(92) 99366-8411",
+      "email": "manaus@rosacruzaurea.org.br",
       "point": [
         -3.115347,
         -60.0238241
       ]
     },
     "/enderecos/natal/": {
-      "uf": "RN",
       "city": "Natal",
+      "uf": "RN",
+      "name": "Natal – RN",
       "types": [
         "Palestras e contato"
       ],
+      "address": "Rua Almeida Castro, 1016 – Tirol 59015-060, Natal – RN, BR",
+      "district": "",
+      "cep": "",
+      "phone": "",
+      "email": "fortaleza@rosacruzaurea.org.br",
       "point": [
         -5.7994034,
         -35.1979767
       ]
     },
     "/enderecos/porto-alegre/": {
-      "uf": "RS",
       "city": "Porto Alegre",
+      "uf": "RS",
+      "name": "Porto Alegre – RS",
       "types": [
         "Núcleo"
       ],
+      "address": "Rua Luzitana, 64 Bairro Higienópolis 90520-080, Porto Alegre Rio Grande do Sul, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(51) 99726-1609",
+      "email": "portoalegre@rosacruzaurea.org.br",
       "point": [
         -30.0087898,
         -51.1841077
       ]
     },
     "/enderecos/ribeirao-preto/": {
-      "uf": "SP",
       "city": "Ribeirão Preto",
+      "uf": "SP",
+      "name": "Ribeirão Preto – SP",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "R. Cerqueira César, 2022 – Jardim Sumare, Ribeirão Preto – SP, 14025-120",
+      "district": "",
+      "cep": "",
+      "phone": "(16) 99327-6101",
+      "email": "ribeiraopreto@rosacruzurea.org.br",
       "point": [
         -21.1885023,
         -47.8166493
       ]
     },
     "/enderecos/rio-de-janeiro/": {
-      "uf": "RJ",
       "city": "Rio de Janeiro",
+      "uf": "RJ",
+      "name": "Rio de Janeiro – RJ",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Rua Marianópolis, 600 Grajaú 20561-170, Rio de Janeiro RJ, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(21) 99925-1767",
+      "email": "riodejaneiro@rosacruzaurea.org.br",
       "point": [
         -22.9292118,
         -43.2677297
       ]
     },
     "/enderecos/santos/": {
-      "uf": "SP",
       "city": "Santos",
+      "uf": "SP",
+      "name": "Santos – SP",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "The Blue Office Mall – Av. Senador Feijó, 686, 9º andar, sala 919 Vila Mathias 11015-504, Santos SP, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(13) 997506556",
+      "email": "santos@rosacruzaurea.org.br",
       "point": [
         -23.9525442,
         -46.3277754
       ]
     },
     "/enderecos/sao-jose-dos-campos-sp/": {
-      "uf": "SP",
       "city": "São José dos Campos",
+      "uf": "SP",
+      "name": "São José dos Campos – SP",
       "types": [
         "Palestras e contato"
       ],
+      "address": "Praça Chuí, 35 – Atende em Conecta Espaço de Coworking – Vila Ema, São José dos Campos – SP, 12243-380",
+      "district": "",
+      "cep": "",
+      "phone": "(12) 99188-7288",
+      "email": "saojosedoscampos@rosacruzaurea.org.br",
       "point": [
         -23.2073518,
         -45.8977675
       ]
     },
     "/enderecos/sorocaba-sp/": {
-      "uf": "SP",
       "city": "Sorocaba",
+      "uf": "SP",
+      "name": "Sorocaba – SP",
       "types": [
         "Palestras e contato"
       ],
+      "address": "Rua Dr. Américo Figueiredo, 328, Sala 8 – Jardim Simus, Sorocaba – SP, 18055-131",
+      "district": "",
+      "cep": "",
+      "phone": "(15) 98128-8071",
+      "email": "sorocaba@rosacruzaurea.org.br",
       "point": [
         -23.5022314,
         -47.5093774
       ]
     },
     "/enderecos/vitoria/": {
-      "uf": "ES",
       "city": "Vitória",
+      "uf": "ES",
+      "name": "Vitória – ES",
       "types": [
         "Núcleo",
         "Palestras e contato"
       ],
+      "address": "Rua Doutor José Francisco Monjardim, 156 Santa Cecília 29043-221, Vitória ES, BR",
+      "district": "",
+      "cep": "",
+      "phone": "(27) 98155-2002",
+      "email": "vitoria@rosacruzaurea.org.br",
       "point": [
         -20.3053679,
         -40.3206701

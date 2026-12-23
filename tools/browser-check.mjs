@@ -75,8 +75,8 @@ try{
  await page.reload();check(await page.getByLabel('Tema',{exact:true}).inputValue()==='harmonia','Filter persists in URL on reload');
  await page.goto(base+'/enderecos/');await page.getByRole('searchbox').fill('sao paulo');
  check(await page.locator('[data-search]:visible').count()>=1,'Directory search ignores accents');
- await page.getByRole('button',{name:'Limpar filtros'}).click();await page.getByLabel('Filtrar por estado',{exact:true}).selectOption('ceara');
- check(await page.locator('[data-search]:visible').count()===3,'Directory state filter');
+ await page.getByRole('button',{name:'Limpar filtros'}).click();await page.getByLabel('Filtrar por estado',{exact:true}).selectOption('CE');
+ check(await page.locator('[data-search]:visible').count()===2,'Directory state filter');
  await page.getByRole('searchbox').fill('zzzzxx');check(await page.locator('[data-empty]').isVisible(),'Directory empty state');
  await page.goto(base+'/');await page.getByRole('button',{name:'Próximo destaque',exact:true}).click();
  check(await page.locator('[data-slide]:visible h2').textContent()==='Compreenda','Carousel next');
@@ -96,16 +96,33 @@ try{
  for(const width of [390,1365]){
   await page.setViewportSize({width,height:850});
   await page.goto(base+'/enderecos/');
-  const pins=page.locator('.rc-pins button');
+  const pins=page.locator('.rc-marker');
   await pins.first().waitFor();
-  const all=new Set();
-  for(const pin of await pins.all()){
-    await pin.click();
-    for(const href of await page.locator('.rc-choices a').evaluateAll(as=>as.map(a=>new URL(a.href).pathname)))all.add(href);
+  const count=()=>pins.evaluateAll(ps=>ps.reduce((n,p)=>n+(Number(p.innerText)||1),0));
+  check(await count()===24 && await page.locator('.rc-unit:visible').count()===24,width+'px: map, list and directory agree');
+  const outline=page.locator('.leaflet-image-layer');
+  const start=(await outline.boundingBox()).width;
+  await page.locator('.rc-map-cluster').first().click();
+  await page.waitForFunction(w=>document.querySelector('.leaflet-image-layer').getBoundingClientRect().width>w,start);
+  check(await count()===24,'Cluster zoom preserves records');
+  await page.locator('#rc-uf').selectOption('CE');
+  check(await page.locator('#rc-city option').count()===3,'Only the two CE cities and the default option');
+  await page.locator('#rc-city').selectOption('Fortaleza');
+  check(await pins.count()===1 && (await pins.first().getAttribute('aria-label')).includes('Nova Luz'),'Only Nova Luz in Fortaleza');
+  await page.locator('#rc-clear').click();
+  for(const [path,unit] of Object.entries(data.units)){
+    await page.locator('#rc-city').selectOption(unit.city);
+    const card=page.locator('.rc-unit:visible');
+    const marker=pins.first();
+    const title=await marker.getAttribute('aria-label');
+    const href=await card.locator('.rc-detail').getAttribute('href');
+    const route=await card.locator('.rc-route').getAttribute('href');
+    check(await pins.count()===1 && title===unit.name && new URL(href,page.url()).pathname===path &&
+          new URL(route).searchParams.get('destination')===unit.point.join(','),width+'px: '+path+' marker, record and directions');
   }
-  check(all.size===24&&Object.keys(data.units).every(u=>all.has(u)),width+'px: all map groups open their correct local records');
   await page.locator('#rc-city').selectOption('Jarinu');
-  check(await pins.count()===1 && (await pins.first().getAttribute('aria-label')).includes('Jarinu'),'Map and city filter agree');
+  await pins.first().click();
+  check((await page.locator('.leaflet-popup').innerText()).includes('Jarinu'),'Marker opens corresponding popup');
   await page.locator('#rc-query').fill('zzzzz');
   check(await pins.count()===0,'Map has no stale results');
   await page.locator('#rc-clear').click();

@@ -9,7 +9,7 @@ const header=read('header.html'), footer=read('footer.html');
 export const extraRoutes=routes;
 export const primary=path=>aliases[path]||path;
 export function discoverable(path){
- return primary(path)===path && !/^\/(tag|author|servico-templario|biblioteca-de-servicos-e-conferencias|localizador-enderecos|autoconhecimento-e-espiritualidade)\//.test(path)
+ return path!=='/estados/parana/' && primary(path)===path && !/^\/(tag|author|servico-templario|biblioteca-de-servicos-e-conferencias|localizador-enderecos|autoconhecimento-e-espiritualidade)\//.test(path)
 }
 const label=s=>s.replaceAll('-',' ').replace(/^./,c=>c.toUpperCase());
 const group=path=>path.split('/')[1];
@@ -29,6 +29,9 @@ function archive(route, data, e){
    if(!units&&!tags&&!block.includes('elementor-post__card'))return false;
    return catalog[href(block)]?.includes(kind+'-'+key);
  });
+ if(!entries.length && route==='/estados/parana/'){
+   entries.push('<p>Consulte o <a href="https://rosacruzaurea.org.br/enderecos/">diretório de unidades</a> para encontrar um endereço.</p>');
+ }
  if(!entries.length)throw Error('Empty collection '+route);
  let first=true;
  const selected=read(ref.template).replace(pattern,block=>{
@@ -42,14 +45,20 @@ function archive(route, data, e){
  return {...ref,html:selected,title};
 }
 function directory(data,e,relative,path){
- const grouped=[...data.locations].sort((a,b)=>Number(!!data.units[b.path])-Number(!!data.units[a.path])).map(l=>{
-  const unit=data.units[l.path]||{};
-  const address=l.groups.find(g=>g.heading==='Endereço').lines.join(' ');
-  const contacts=l.groups.find(g=>g.heading==='Contato')?.lines||[];
-  const kinds=unit.types||[];
-  const link=relative(path,l.path);
-  const target='https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(address);
-  return '<article class="rc-unit" data-point="'+e((unit.point||[]).join(','))+'" data-search="'+e([l.title,address,unit.city,unit.uf].join(' '))+'" data-filter="'+e(l.state)+'" data-city="'+e(unit.city||l.title.split(' – ')[0])+'" data-kind="'+e(kinds.join('|'))+'"><div class="rc-kind">'+e(kinds.join(' · ') || 'Ficha adicional · confirme antes de visitar')+'</div><h3><a href="'+link+'">'+e(l.title)+'</a></h3><p>'+e(address)+'</p>'+contacts.map(c=>'<p>'+(c.includes('@')?'<a href="mailto:'+e(c)+'">'+e(c)+'</a>':e(c))+'</p>').join('')+'<div class="rc-actions"><a href="'+link+'">Ver unidade</a><a class="rc-route" href="'+target+'">Como chegar</a></div></article>';
+ const tel=number=>'<a href="tel:'+e(number.replace(/[^+0-9]/g,''))+'">'+e(number)+'</a>';
+ const email=(addr,label=addr)=>'<a href="mailto:'+e(addr)+'">'+e(label)+'</a>';
+ const grouped=Object.entries(data.units).map(([pathKey,u])=>{
+  const link=relative(path,pathKey);
+  const target='https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(u.point.join(','));
+  const search=[u.name,u.city,u.uf,u.address,u.district,u.cep].join(' ');
+  const contacts=u.contacts?u.contacts.map(c=>'<p><strong>'+e(c.label)+'</strong><br>'+tel(c.phone)+'<br>'+email(c.email)+'</p>').join(''):
+    (u.phone && /[0-9]/.test(u.phone)?'<p>'+tel(u.phone)+'</p>':'');
+  return '<article class="rc-unit" data-point="'+e(u.point.join(','))+'" data-search="'+e(search)+'" data-filter="'+e(u.uf)+'" data-city="'+e(u.city)+'" data-kind="'+e(u.types.join('|'))+'">'+
+   '<span class="rc-kind">'+e(u.types.join(' · '))+'</span><h3>'+e(u.city+' · '+u.uf)+'</h3>'+
+   '<p><strong><a class="rc-detail" href="'+link+'">'+e(u.name)+'</a></strong><br><span class="rc-address">'+e(u.address)+'</span></p>'+
+   contacts+'<p class="rc-distance" hidden></p><div class="rc-actions"><button type="button" class="rc-locate" hidden>Ver no mapa</button>'+
+   '<a class="rc-route" target="_blank" rel="noopener noreferrer" href="'+target+'">Obter rotas</a>'+
+   (!u.contacts&&u.email?email(u.email,'E-mail'):'')+'</div></article>';
  });
  return grouped.join('')+'<p data-empty hidden>Nenhuma unidade encontrada.</p>';
 }
@@ -90,7 +99,7 @@ export function render(route,{data,e,relative,filterForm,categoryLabel,categorie
    }).replace('</main>','<p data-empty hidden>Nenhum texto encontrado.</p></main>');
  }
  if(path==='/enderecos/'){
-  main=main.replace('@@UNITS@@',directory(data,e,relative,route)).replace('@@MAP@@','<div class="rc-overview"><img width="490" height="420" src="@assets/brasil.svg" alt="Mapa do Brasil por estado"><div class="rc-pins"></div></div><div class="rc-choices" aria-live="polite"></div><p>Malha: IBGE · <a href="https://rosacruzaurea.org.br/enderecos/#rc-map">Mapa de ruas no site oficial ↗</a></p>');
+  main=main.replace('@@UNITS@@',directory(data,e,relative,route));
  }
  // Permanent section IDs belong to the source, not to its current wording.
  main=main.replace(

@@ -2,9 +2,9 @@
 
 ## Revisão visual e SEO · 23/12/2026
 
-[Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). 209 páginas de revisão, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
+[Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). 207 páginas de revisão, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
 
-Versão de revisão do site institucional em **HTML, CSS e JavaScript puros**. Sem WordPress, framework, banco, pacote de execução ou serviço de terceiros carregado automaticamente.
+Versão de revisão do site institucional em **HTML, CSS e JavaScript puros**. Sem WordPress, framework, banco, instalação de pacotes ou serviço de terceiros carregado automaticamente.
 
 ## Abrir a versão
 
@@ -23,8 +23,8 @@ Abra `http://127.0.0.1:4173/`. O servidor escuta exclusivamente em loopback. Enc
 - Home com três destaques, apresentação da Escola, programação de dezembro de 2026 e últimas palestras.
 - Sobre, Carta Aberta, palestras ao vivo, introdução ao minicurso e privacidade da versão de revisão.
 - Biblioteca com **17 artigos completos**, imagens locais, links aos vídeos originais e busca por texto/tema.
-- Diretório com **26 unidades**, páginas de endereço/contato/horário e filtros por cidade/estado.
-- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **209 páginas HTML**.
+- Diretório com **24 unidades**, páginas de endereço/contato/horário e filtros por cidade/estado.
+- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **207 páginas HTML**.
 - Menu móvel, carrossel manual, navegação por teclado, busca sem distinção de acentos e estados vazios.
 
 A coleta inicial foi feita em **19/10/2026**; as imagens de abertura foram recuperadas da auditoria de 18/10/2026. A lista de origem e hashes está em [docs/source-manifest.json](docs/source-manifest.json), e as rotas em [docs/routes.json](docs/routes.json).
@@ -51,7 +51,7 @@ Os testes opcionais de navegador em `tools/browser-check.mjs` usam uma instalaç
 ## O que não está migrado
 
 - **Cadastros e RD Station:** links explícitos ao canal oficial. Não existe formulário local fingindo envio ou confirmação.
-- **Vídeos e mapas:** links externos acionados pelo visitante. Não há incorporação automática, geolocalização ou execução de scripts dos provedores.
+- **Vídeos e mapas:** links externos acionados pelo visitante. Leaflet local, mapa de ruas sob demanda e geolocalização opcional com processamento local.
 - **Busca WordPress, área restrita e integrações internas:** não reproduzidas; busca local por acervo.
 - Conteúdo e identidade foram reproduzidos para revisão, **não homologados editorialmente**. Atribuições de citações do carrossel original não foram reutilizadas por falta de confirmação. Tipografia usa fontes do sistema. A estética é uma reconstrução, não reprodução pixel a pixel.
 - Datas e contatos refletem a fonte pública, não confirmação junto às unidades. Atualizar a programação e confirmar horários antes de publicar.

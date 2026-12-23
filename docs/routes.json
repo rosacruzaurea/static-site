@@ -160,11 +160,6 @@
     "file": "enderecos/belem/index.html"
   },
   {
-    "path": "/enderecos/ceara-fortaleza/",
-    "title": "Fortaleza – CE",
-    "file": "enderecos/ceara-fortaleza/index.html"
-  },
-  {
     "path": "/enderecos/cuiaba/",
     "title": "Cuiabá – MT",
     "file": "enderecos/cuiaba/index.html"
@@ -213,11 +208,6 @@
     "path": "/enderecos/florianopolis/",
     "title": "Florianópolis – SC",
     "file": "enderecos/florianopolis/index.html"
-  },
-  {
-    "path": "/enderecos/curitiba/",
-    "title": "Curitiba – PR",
-    "file": "enderecos/curitiba/index.html"
   },
   {
     "path": "/enderecos/ribeirao-preto/",
@@ -360,11 +350,6 @@
     "file": "estados/santa-catarina/index.html"
   },
   {
-    "path": "/estados/parana/",
-    "title": "Endereços: Paraná",
-    "file": "estados/parana/index.html"
-  },
-  {
     "path": "/author/rosacruz-aurea/",
     "title": "Publicações de Lectorium Rosicrucianum",
     "file": "author/rosacruz-aurea/index.html"
@@ -428,6 +413,11 @@
     "path": "/espiritualidade/o-mundo-e-uma-ponte-atravesse-a/",
     "title": "O mundo é uma ponte: atravesse-a!",
     "file": "espiritualidade/o-mundo-e-uma-ponte-atravesse-a/index.html"
+  },
+  {
+    "path": "/estados/parana/",
+    "title": "Paraná",
+    "file": "estados/parana/index.html"
   },
   {
     "path": "/servico-templario/ciclo-de-abril-2024/",
