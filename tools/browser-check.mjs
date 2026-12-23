@@ -115,6 +115,14 @@ try{
     const card=page.locator('.rc-unit:visible');
     const marker=pins.first();
     const title=await marker.getAttribute('aria-label');
+    const mapWidth=(await page.locator('#rc-map').boundingBox()).width;
+    const layerWidth=(await outline.boundingBox()).width;
+    const label=page.locator('.leaflet-tooltip');
+    const rect=await label.boundingBox();
+    const frame=await page.locator('#rc-map').boundingBox();
+    check(layerWidth<=mapWidth*4 && rect.height<=58 && rect.y>=frame.y && rect.x>=frame.x &&
+          rect.x+rect.width<=frame.x+frame.width && (await label.innerText()).includes(unit.city),
+          width+'px: regional scale and city label for '+unit.city);
     const href=await card.locator('.rc-detail').getAttribute('href');
     const route=await card.locator('.rc-route').getAttribute('href');
     check(await pins.count()===1 && title===unit.name && new URL(href,page.url()).pathname===path &&
