@@ -60,7 +60,9 @@ try{
  check(await page.locator('[data-search]:visible').count()===0,'Library empty state on unmatched input');
  check(await page.locator('[data-empty]').isVisible(),'Library empty-state message visible');
  check(await page.getByRole('searchbox',{name:'Buscar nos textos'}).isVisible(),'Search is explicitly limited to texts');
- check(await page.locator('.rc-recordings a:visible').count()===3,'Video links remain accessible with no text matches');
+ const videoTargets=await page.locator('.rc-recordings > a:visible').evaluateAll(links=>links.map(a=>a.href));
+ const expectedVideoTargets=[...data.events.map(event=>event.recording),'https://www.youtube.com/@rosacruzaurea/streams'];
+ check(videoTargets.length===expectedVideoTargets.length && expectedVideoTargets.every(href=>videoTargets.includes(href)),'Video links remain accessible with no text matches');
  check(await page.locator('img[src="x"]').count()===0,'Search input is not interpreted as HTML');
  await page.getByRole('button',{name:'Limpar filtros'}).click();
  check(await page.locator('[data-search]:visible').count()===data.articles.length,'Clear restores complete library');

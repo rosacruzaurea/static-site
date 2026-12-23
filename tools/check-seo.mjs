@@ -13,6 +13,11 @@ const paths=new Set(routes.map(r=>r.path));
 const sitemap=[...load('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 assert.deepEqual(sitemap,[...paths].filter(discoverable).sort().map(p=>base+p));
 const titles=new Set(), descriptions=new Set(), targets=new Set();
+const orgID=base+'/#organization';
+const institution='Lectorium Rosicrucianum';
+const siteAuthor=node=>assert.equal(node?.author?.['@id'],orgID,node?.['@id']);
+const sections=new Map(),legacy=new Map();
+const credited=new Set();
 for(const {path,file} of routes){
  const html=load(file),canonical=primary(path);
  const get=re=>{const m=[...html.matchAll(re)];assert.equal(m.length,1,path+' '+re);return m[0][1]};
@@ -30,6 +35,26 @@ for(const {path,file} of routes){
  }
  const graph=JSON.parse(get(/<script type="application\/ld\+json">([^<]*)<\/script>/g))['@graph'];
  assert.equal(graph[0].url,base+canonical);
+ const org=graph.filter(z=>z['@type']==='Organization');
+ assert.equal(org.length,1,path);
+ assert.equal(org[0]['@id'],orgID);
+ assert.equal(org[0].name,institution);
+ assert.equal(org[0].alternateName,'Rosacruz Áurea');
+ assert.equal(get(/<meta name="author" content="([^"]+)"/g),institution);
+ siteAuthor(graph[0]);
+ if(path==='/')siteAuthor(graph.find(z=>z['@type']==='WebSite'));
+ if(path==='/sobre/'){
+   assert.equal(graph[0]['@type'],'AboutPage');
+   for(const role of ['about','mainEntity'])assert.equal(graph[0][role]['@id'],orgID);
+ }
+ const heads=[...html.matchAll(/<h[2-4]\b[^>]*\sid="([^"]+)"[^>]*>/g)].map(m=>m[1]);
+ const anchors=[...html.matchAll(/<h([2-4])\b[^>]*\sid="([^"]+)"[^>]*><a class="rc-permalink" href="#([^"]+)"/g)];
+ for(const [,level,key,ref] of anchors)assert.equal(key,ref,path);
+ assert.deepEqual(anchors.map(m=>m[2]),heads,path);
+ assert.equal(new Set(heads).size,heads.length,path);
+ if(path!==canonical)legacy.set(path,heads);
+ else sections.set(path,heads);
+ if(path==='/sobre/'||path.startsWith('/conferencias/'))assert(heads.length>0,path);
  assert(!/(?:@@|@assets|secret[_-]token|api\.soundcloud|soundcloud\.com[^"]+\/s-|wp-admin|<iframe|\ssrc="(?:[a-z]+:|\/\/))/i.test(html),path);
  for(const [,href] of html.matchAll(/<a [^>]*href="([^"]+)"/g)){
   if(!href.startsWith('#')&&!href.includes(':') && !href.startsWith('//')){
@@ -39,10 +64,20 @@ for(const {path,file} of routes){
  }
  const item=data.articles.find(a=>primary(a.path)===canonical);
  if(item){
-   assert(graph.some(z=>z['@type']==='Article'));
+   const article=graph.find(z=>z['@type']==='Article');
+   siteAuthor(article);
+   assert.equal(article.author.name,institution);
+   assert.equal(article.author['@type'],'Organization');
+   assert(heads.length>0,path);
+   credited.add(canonical);
    assert(html.includes(item.videos[0])&&(!item.start ||html.includes('&amp;t='+item.start+'s')),path);
  }
 }
+for(const [path,keys] of legacy)assert.deepEqual(keys,sections.get(primary(path)),path);
+assert.equal(credited.size,data.articles.length);
+assert(sections.get('/sobre/').includes('proposta-de-trabalho'));
+assert(sections.get('/autoconhecimento/qual-o-metodo/').includes('para-alem-do-conhecimento-intelectual'));
+console.log({creditedArticles:credited.size,sections:[...sections.values()].flat().length});
 const orphans=sitemap.filter(p=>!targets.has(p));
 console.log({pages:routes.length,sitemap:sitemap.length,distinctTitles:titles.size,orphans,release});
 assert.deepEqual(orphans,[]);

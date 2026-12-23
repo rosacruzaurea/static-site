@@ -69,7 +69,7 @@ function recentRecordings(events,e){
   const {date}=eventInfo(event);
   return `<a href="${e(event.recording)}"><time datetime="${event.day}">${e(date.split(' ')[0])}</time> ${e(event.title)}</a>`;
  });
- return `<section class="container rc-recordings" aria-labelledby="videos-recentes"><h2 id="videos-recentes">Palestras em vídeo</h2>${links.join('')}<a class="rc-channel" href="https://www.youtube.com/@rosacruzaurea/streams">Ver mais palestras no YouTube ↗</a></section><h2 class="container rc-reading">Palestras em texto</h2>`;
+ return `<section class="container rc-recordings" aria-labelledby="videos-recentes"><h2 id="videos-recentes">Palestras em vídeo</h2>${links.join('')}<a class="rc-channel" href="https://www.youtube.com/@rosacruzaurea/streams">Ver mais palestras no YouTube ↗</a></section><h2 class="container rc-reading" id="palestras-em-texto">Palestras em texto</h2>`;
 }
 export function render(route,{data,e,relative,filterForm,categoryLabel,categories,known}){
  const path=primary(route);
@@ -92,6 +92,14 @@ export function render(route,{data,e,relative,filterForm,categoryLabel,categorie
  if(path==='/enderecos/'){
   main=main.replace('@@UNITS@@',directory(data,e,relative,route)).replace('@@MAP@@','<div class="rc-overview"><img width="490" height="420" src="@assets/brasil.svg" alt="Mapa do Brasil por estado"><div class="rc-pins"></div></div><div class="rc-choices" aria-live="polite"></div><p>Malha: IBGE · <a href="https://rosacruzaurea.org.br/enderecos/#rc-map">Mapa de ruas no site oficial ↗</a></p>');
  }
+ // Permanent section IDs belong to the source, not to its current wording.
+ main=main.replace(
+  /<(h[2-4])([^>]*\sid="([a-z][a-z0-9-]*)"[^>]*)>([\s\S]*?)<\/\1>/g,
+  (original,tag,attrs,fragment,body)=>{
+   if(/<(?:a|button|input|select|textarea)\b/i.test(body))return original;
+   return '<'+tag+attrs+'><a class="rc-permalink" href="#'+fragment+'" title="Link direto para esta seção">'+body+'</a></'+tag+'>';
+  }
+ );
  const prefix=relative(route,'/assets/');
  let markup=('<div id="outer-wrap" class="site clr"><div id="wrap" class="clr">'+header+main+footer+'</div></div>')
  .replaceAll('@assets/',prefix)

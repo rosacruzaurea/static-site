@@ -73,7 +73,11 @@ html:not(.js) #rc-localizador-teste :is(.rc-search-area,.rc-controls,.rc-filter-
 .rc-privacy{margin:20px auto;padding:16px;background:#f4f3eb;color:#373929}
 .rc-recordings.container{margin:28px auto 22px;padding:20px 24px;background:#f5f4ee;border-left:3px solid #99976a}
 .rc-recordings h2,.rc-reading.container{font-size:1.45rem;line-height:1.35;margin-bottom:10px}
-.rc-recordings a{display:block;color:#494929;font-size:15px;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+.rc-recordings > a{display:block;color:#494929;font-size:15px;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
 .rc-recordings time{display:inline-block;margin-right:10px;font-weight:600}
-.rc-recordings a.rc-channel{font-size:14px;margin-top:6px;font-weight:600}
+.rc-recordings > a.rc-channel{font-size:14px;margin-top:6px;font-weight:600}
 @media(max-width:600px){.rc-recordings time{display:block}.rc-recordings.container{padding:16px}}
+/* Keep heading typography and line breaks; real links also work without JS. */
+#main :is(h2,h3,h4)>a.rc-permalink{color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:none}
+#main :is(h2,h3,h4)>a.rc-permalink:is(:focus-visible,:hover){text-decoration:underline;text-underline-offset:.17em}
+#main :is(h2,h3,h4)[id]{scroll-margin-top:1.2rem}

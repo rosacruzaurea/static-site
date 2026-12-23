@@ -7,7 +7,7 @@
       "template": "home.html"
     },
     "/author/rosacruz-aurea/": {
-      "title": "Autor: rosacruzaurea",
+      "title": "Lectorium Rosicrucianum",
       "class": "archive author author-rosacruz-aurea author-2 wp-embed-responsive wp-theme-oceanwp wp-child-theme-rosacruzaurea oceanwp-theme dropdown-mobile default-breakpoint content-full-width content-max-width has-topbar has-breadcrumbs elementor-page-572 elementor-default elementor-kit-4",
       "css": "layout-8922d732f83a.css",
       "template": "author__rosacruz-aurea.html"

@@ -22,3 +22,9 @@ Sem cadastro, analytics, embeds automáticos ou geolocalização. Vídeos e áud
 ## Revisão da agenda e das palestras
 
 Os encontros de 8 e 15/12/2026 passaram a apontar para as gravações na home, em palestras-ao-vivo e na biblioteca. O acervo de 17 textos permanece separado; a busca local só filtra textos. A lista de gravações destaca o ciclo de dezembro, sem pretensão de catalogar todo o canal. Fonte: agenda da Escola e aba de transmissões do canal oficial. Ao atualizar o ciclo, conferir estado e gravações em content/site.json e as posições dos slides em content/visual/home.html. O modelo atual serve encontros realizados com vídeo verificado, não infere realização ou gravação a partir da data.
+
+## Autoria institucional e links de seção
+
+Lectorium Rosicrucianum é o autor institucional do site e dos artigos. Rosacruz Áurea é o nome pelo qual a Escola se apresenta. A mesma entidade é indicada em WebSite, WebPage, Article e como assunto principal de Sobre. Isso não altera a autoria de citações, obras referenciadas ou falas individuais.
+
+Os IDs dos subtítulos ficam nas fontes HTML em content/visual e nas seções geradas de tools/visual.mjs. Conservar o ID mesmo ao ajustar a redação do título. Adicionar IDs únicos, legíveis e estáveis aos novos subtítulos editoriais sem link prévio. O gerador cria um link para o próprio subtítulo. Os fragmentos não são páginas adicionais nem novas entradas no sitemap.
