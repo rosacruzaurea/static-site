@@ -29,9 +29,6 @@ a.rc-inherit,a.rc-inherit:hover{font:inherit;color:inherit}
 .rc-play span{position:relative;color:white;background:#b31515;border-radius:12px;padding:5px 21px;font-size:24px}
 .rc-mock a.rc-play{position:absolute;top:8.207%;left:6.615%;width:86.718%;height:64.71%}
 #rca-videos .swiper-slide{display:flex;align-items:center;background:none;height:auto}
-.rc-map-open{display:grid;place-items:center;min-height:280px;padding:20px;background:#f1f0e7;color:#444a20;text-decoration:underline}
-.rc-map-column .rc-map-open{height:100%}
-#rc-localizador-teste .rc-search-area{grid-template-columns:1fr}
 .rc-signup{margin-block:1rem}
 .filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;padding:10px 0}
 .filters .field{flex:1 1 180px;min-width:0}
@@ -53,18 +50,18 @@ html:not(.js) #rc-localizador-teste :is(.rc-search-area,.rc-controls,.rc-filter-
 #main .elementor-swiper-button{color:#fff}
 @media(max-width:767px){.swiper .swiper-slide-inner{padding-inline:12px}}
 .elementor-posts-container .elementor-post__thumbnail img{position:absolute;inset:0!important;width:100%!important;height:100%!important;object-fit:cover;transform:none!important}
-#rc-localizador-teste .rc-unit h3{font-size:1.22em;line-height:1.3}
-#rc-search-submit::after{content:"⌕";font-size:22px;color:#333}
-#rc-localizador-teste #rc-map{background:#dce8ec;height:auto;min-height:0;overflow:visible;padding:6px 10px;text-align:center}
-.rc-overview{position:relative;margin:8px auto;max-width:680px}
-.rc-overview>img{width:100%;height:auto;display:block}
-.rc-pins{position:absolute;inset:0}
-#rc-map .rc-pins button{position:absolute;transform:translate(-50%,-50%);padding:0;min-width:0;width:29px;height:29px;line-height:1;border:2px solid #fff;border-radius:50%;background:#5d612e;box-shadow:0 1px 4px #0005;color:white;font-size:13px;cursor:pointer}
-#rc-map .rc-pins button:is(:hover,:focus,[aria-pressed=true]){background:#8b4828;z-index:1}
-#rc-map .rc-choices{max-height:160px;overflow:auto;background:white}
-#rc-map .rc-choices a{display:block;padding:8px}
-#rc-map a{text-decoration:underline;color:#40481d}
-#rc-map p{font-size:13px;margin:8px}
+#rc-localizador-teste #rc-map .leaflet-popup-content{font:14px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+#rc-localizador-teste #rc-map .leaflet-popup-content .rc-route{font-size:14px;margin-top:8px}
+#rc-map .leaflet-popup-close-button{font-size:20px}
+html:not(.js) #rc-localizador-teste .rc-layout{display:block}
+#rc-localizador-teste .rc-detail{color:inherit;text-decoration:underline;text-underline-offset:3px}
+#rc-localizador-teste #rc-streets{margin-bottom:10px;width:100%;font-size:14px;background:#505331;color:#fff}
+#rc-localizador-teste #rc-map .leaflet-tile{max-width:none!important}
+#rc-localizador-teste #rc-map .leaflet-control-attribution{font-size:11px;line-height:1.5;color:#333}
+#rc-localizador-teste #rc-map .leaflet-control-attribution a{color:#174b64}
+#rc-map .leaflet-control-zoom a{color:#222;background:white}
+#rc-map .leaflet-marker-icon:focus-visible{outline:3px solid #3264b0;outline-offset:2px}
+html:not(.js) #rc-localizador-teste .rc-near-note{display:none}
 .eicon-chevron-left::before,.eicon-chevron-right::before,.eicon-menu-bar::before,.eicon-close::before{font:normal 24px/1 Arial,sans-serif!important}
 .eicon-chevron-left::before{content:"‹"!important}
 .eicon-chevron-right::before{content:"›"!important}
