@@ -42,7 +42,7 @@ for(const file of ['index.html','palestras-ao-vivo/index.html','biblioteca-de-pa
   assert(part?.includes('datetime="'+event.day+'"') && part.includes(event.title) && part.includes('href="'+event.recording+'"'),file+': event title/date/video '+event.day);
  }
 }
-assert(data.locations.every(l=>l.groups.some(g=>g.heading==='Endereço'&&g.lines.length)),'address presence');
+assert(Object.values(data.units).every(u=>u.address && u.address.includes(u.cep) && u.address.includes(u.district)),'address presence');
 const unitPaths=Object.keys(data.units).sort();
 const mapped=routes.map(r=>r.path).filter(path=>/^\/enderecos\/[^/]+\/$/.test(path)).sort();
 const indexed=[...fs.readFileSync(path.join(site,'sitemap.xml'),'utf8').matchAll(/<loc>https:\/\/rosacruzaurea\.org\.br(\/enderecos\/[^/]+\/)<\/loc>/g)].map(m=>m[1]).sort();

@@ -549,19 +549,6 @@
       "state": "distrito-federal",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "SHIN EQL 6/8 Trecho C – Lago Norte, Brasília – DF, 71520-150"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(61) 99516-0467",
-            "brasilia@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -573,8 +560,7 @@
             "Domingo: FECHADO"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=SHIN%20EQL%206%2F8%20Trecho%20C%20-%20Lago%20Norte%2C%20Bras%C3%ADlia%20-%20DF%2C%2071520-150&t=m&z=15"
+      ]
     },
     {
       "title": "Centro de Conferências Aurora | Marília",
@@ -583,19 +569,6 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Al. Rosacruz Áurea, 96 Jardim Europa 17514-411, Marilia SP, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(14) 3413-7307",
-            "marilia@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -607,8 +580,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Al.%20Rosacruz%20%C3%81urea%2C%2096%20Jardim%20Europa%2017514-411%2C%20Marilia%20SP%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Centro de Conferências Fênix | Lagoa Santa",
@@ -617,19 +589,6 @@
       "state": "minas-gerais",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Oricuris, 515 Recanto do Poeta 33400-000, Lagoa Santa MG, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(31) 99196-6969",
-            "lagoasanta@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -641,8 +600,7 @@
             "Domingo: FECHADO"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Oricuris%2C%20515%20Recanto%20do%20Poeta%2033400-000%2C%20Lagoa%20Santa%20MG%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Centro de Conferências Nova Luz | Fortaleza",
@@ -651,19 +609,6 @@
       "state": "ceara",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua dos Maias, 90 Jardim das Oliveiras 60821-805, Fortaleza CE, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(85) 3278-1076",
-            "fortaleza@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -675,8 +620,7 @@
             "Domingo: FECHADO"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20dos%20Maias%2C%2090%20Jardim%20das%20Oliveiras%2060821-805%2C%20Fortaleza%20CE%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Centro de Conferências O Novo Sol | Rio Bonito",
@@ -685,18 +629,6 @@
       "state": "rio-de-janeiro",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "22°42’54.4″S 42°38’33.9″W"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "riodejaneiro@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -708,8 +640,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=22%C2%B042%2754.4%22S%2042%C2%B038%2733.9%22W&t=m&z=15"
+      ]
     },
     {
       "title": "São Paulo – Sede Central",
@@ -718,19 +649,6 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Sebastião Carneiro, 215 Aclimação 01543-020, São Paulo SP, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(11) 94552-9739",
-            "saopaulo@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -742,8 +660,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Sebasti%C3%A3o%20Carneiro%2C%20215%20Aclima%C3%A7%C3%A3o%2001543-020%2C%20S%C3%A3o%20Paulo%20SP%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "São José dos Campos – SP",
@@ -752,19 +669,6 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Praça Chuí, 35 – Atende em Conecta Espaço de Coworking – Vila Ema, São José dos Campos – SP, 12243-380"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(12) 99188-7288",
-            "saojosedoscampos@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -776,8 +680,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Pra%C3%A7a%20Chu%C3%AD%2C%2035%20-%20Atende%20em%20Conecta%20Espa%C3%A7o%20de%20Coworking%20-%20Vila%20Ema%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012243-380&t=m&z=15"
+      ]
     },
     {
       "title": "Bauru – SP",
@@ -786,19 +689,6 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Monsenhor Claro, 13 – 17 Vila Mesquita 17014-360, Bauru SP, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(14) 99736-1758",
-            "bauru@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -810,8 +700,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Monsenhor%20Claro%2C%2013%20-%2017%20Vila%20Mesquita%2017014-360%2C%20Bauru%20SP%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Belém – PA",
@@ -820,19 +709,6 @@
       "state": "para",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Travessa Pirajá, 2037 Bairro do Marco 66095-632, Belém PA, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(91) 98043-7002",
-            "belem@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -844,8 +720,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Travessa%20Piraj%C3%A1%2C%202037%20Bairro%20do%20Marco%2066095-632%2C%20Bel%C3%A9m%20PA%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Cuiabá – MT",
@@ -854,19 +729,6 @@
       "state": "mato-grosso",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Rui Barbosa, 555 – Goiabeiras, Cuiabá – MT, 78005-545"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(65) 99619-6246",
-            "cuiaba@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -878,8 +740,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Rui%20Barbosa%2C%20555%20-%20Goiabeiras%2C%20Cuiab%C3%A1%20-%20MT%2C%2078005-545&t=m&z=15"
+      ]
     },
     {
       "title": "Goiania – GO",
@@ -888,19 +749,6 @@
       "state": "goias",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Ed. Business Center, Rua 18, Nº 110, Sala 201 – Setor Oeste, Goiânia – GO, 74120-080"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(62) 98120-5394",
-            "goiania@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -912,8 +760,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Ed.%20Business%20Center%2C%20Rua%2018%2C%20N%C2%BA%20110%2C%20Sala%20201%20-%20Setor%20Oeste%2C%20Goi%C3%A2nia%20-%20GO%2C%2074120-080&t=m&z=15"
+      ]
     },
     {
       "title": "Juazeiro do Norte – CE",
@@ -922,24 +769,10 @@
       "state": "ceara",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua São José, 570 – Centro 63010-032, Juazeiro do Norte – CE, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(85) 3278-1076",
-            "fortaleza@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": []
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20S%C3%A3o%20Jos%C3%A9%2C%20570%20-%20Centro%2063010-032%2C%20Juazeiro%20do%20Norte%20-%20CE%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Manaus – AM",
@@ -948,19 +781,6 @@
       "state": "amazonas",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Av. Djalma Batista, 49 – São Geraldo, Manaus – AM, 69025-010"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(92) 99366-8411",
-            "manaus@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -972,8 +792,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Av.%20Djalma%20Batista%2C%2049%20-%20S%C3%A3o%20Geraldo%2C%20Manaus%20-%20AM%2C%2069025-010&t=m&z=15"
+      ]
     },
     {
       "title": "Natal – RN",
@@ -982,24 +801,10 @@
       "state": "rio-grande-do-norte",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Almeida Castro, 1016 – Tirol 59015-060, Natal – RN, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "",
-            "fortaleza@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": []
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Almeida%20Castro%2C%201016%20-%20Tirol%2059015-060%2C%20Natal%20-%20RN%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Porto Alegre – RS",
@@ -1008,19 +813,6 @@
       "state": "rio-grande-do-sul",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Luzitana, 64 Bairro Higienópolis 90520-080, Porto Alegre Rio Grande do Sul, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(51) 9726-1609",
-            "portoalegre@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -1032,8 +824,7 @@
             "Domingo: FECHADO"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Luzitana%2C%2064%20Bairro%20Higien%C3%B3polis%2090520-080%2C%20Porto%20Alegre%20Rio%20Grande%20do%20Sul%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Rio de Janeiro – RJ",
@@ -1042,19 +833,6 @@
       "state": "rio-de-janeiro",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Marianópolis, 600 Grajaú 20561-170, Rio de Janeiro RJ, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(21) 99925-1767",
-            "riodejaneiro@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -1066,8 +844,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Marian%C3%B3polis%2C%20600%20Graja%C3%BA%2020561-170%2C%20Rio%20de%20Janeiro%20RJ%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Santos – SP",
@@ -1076,19 +853,6 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "The Blue Office Mall – Av. Senador Feijó, 686, 9º andar, sala 919 Vila Mathias 11015-504, Santos SP, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(13) 99750-6556",
-            "santos@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -1100,8 +864,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=The%20Blue%20Office%20Mall%20-%20Av.%20Senador%20Feij%C3%B3%2C%20686%2C%209%C2%BA%20andar%2C%20sala%20919%20Vila%20Mathias%2011015-504%2C%20Santos%20SP%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Vitória – ES",
@@ -1110,19 +873,6 @@
       "state": "espirito-santo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Doutor José Francisco Monjardim, 156 Santa Cecília 29043-221, Vitória ES, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(27) 98155-2002",
-            "vitoria@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -1134,8 +884,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Doutor%20Jos%C3%A9%20Francisco%20Monjardim%2C%20156%20Santa%20Cec%C3%ADlia%2029043-221%2C%20Vit%C3%B3ria%20ES%2C%20BR&t=m&z=15"
+      ]
     },
     {
       "title": "Florianópolis – SC",
@@ -1144,26 +893,12 @@
       "state": "santa-catarina",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Dr. Carlos Correa, 141, Sala 405 – Agronômica, Florianópolis – SC, 88025-250"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(48) 99141-0562",
-            "florianopolis@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Mais informações sobre atendimento no telefone: (48) 99141-0562"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Dr.%20Carlos%20Correa%2C%20141%2C%20Sala%20405%20-%20Agron%C3%B4mica%2C%20Florian%C3%B3polis%20-%20SC%2C%2088025-250&t=m&z=15"
+      ]
     },
     {
       "title": "Ribeirão Preto – SP",
@@ -1172,19 +907,6 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "R. Cerqueira César, 2022 – Jardim Sumare, Ribeirão Preto – SP, 14025-120"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(16) 98175-5379",
-            "ribeiraopreto@rosacruzurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": [
             "Segunda: 08:00 - 17:00",
@@ -1196,8 +918,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=R.%20Cerqueira%20C%C3%A9sar%2C%202022%20-%20Jardim%20Sumare%2C%20Ribeir%C3%A3o%20Preto%20-%20SP%2C%2014025-120&t=m&z=15"
+      ]
     },
     {
       "title": "Campinas – SP",
@@ -1206,24 +927,10 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Av. José Ademar Etter, 80 – Vila Marieta, Campinas – SP, 13043-220"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(19) 99728-2758",
-            "campinas@lr.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": []
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Av.%20Jos%C3%A9%20Ademar%20Etter%2C%2080%20-%20Vila%20Marieta%2C%20Campinas%20-%20SP%2C%2013043-220&t=m&z=15"
+      ]
     },
     {
       "title": "Sorocaba – SP",
@@ -1232,24 +939,10 @@
       "state": "sao-paulo",
       "groups": [
         {
-          "heading": "Endereço",
-          "lines": [
-            "Rua Dr. Américo Figueiredo, 328, Sala 8 – Jardim Simus, Sorocaba – SP, 18055-131"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(15) 98128-8071",
-            "sorocaba@rosacruzaurea.org.br"
-          ]
-        },
-        {
           "heading": "Horário de Funcionamento",
           "lines": []
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Rua%20Dr.%20Am%C3%A9rico%20Figueiredo%2C%20328%2C%20Sala%208%20-%20Jardim%20Simus%2C%20Sorocaba%20-%20SP%2C%2018055-131&t=m&z=15"
+      ]
     },
     {
       "title": "Centro de Conferências Graal | Patos de Minas",
@@ -1257,19 +950,6 @@
       "path": "/enderecos/centro-de-conferencias-graal-patos-de-minas/",
       "state": "minas-gerais",
       "groups": [
-        {
-          "heading": "Endereço",
-          "lines": [
-            "Av. José Lôbo Vasconcelos, 324 – Planalto, Patos de Minas – MG, 38706-315"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(34) 3814-2807",
-            "patosdeminas@rosacruzaurea.org.br"
-          ]
-        },
         {
           "heading": "Horário de Funcionamento",
           "lines": [
@@ -1282,8 +962,7 @@
             "Domingo: 08:00 - 17:00"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Av.%20Jos%C3%A9%20L%C3%B4bo%20Vasconcelos%2C%20324%20-%20Planalto%2C%20Patos%20de%20Minas%20-%20MG%2C%2038706-315&t=m&z=15"
+      ]
     },
     {
       "title": "Centro de Conferências Pedra Angular | Jarinu",
@@ -1291,19 +970,6 @@
       "path": "/enderecos/centro-de-conferencias-pedra-angular-jarinu/",
       "state": "sao-paulo",
       "groups": [
-        {
-          "heading": "Endereço",
-          "lines": [
-            "Av. Vereador João Pedro Ferraz, 605 Bom Retiro 13240-000, Jarinu SP, BR"
-          ]
-        },
-        {
-          "heading": "Contato",
-          "lines": [
-            "(11) 97429-7565",
-            "jarinu@rosacruzaurea.org.br"
-          ]
-        },
         {
           "heading": "Horário de Funcionamento",
           "lines": [
@@ -1316,8 +982,7 @@
             "Domingo: FECHADO"
           ]
         }
-      ],
-      "mapUrl": "https://maps.google.com/maps?q=Av.%20Vereador%20Jo%C3%A3o%20Pedro%20Ferraz%2C%20605%20Bom%20Retiro%2013240-000%2C%20Jarinu%20SP%2C%20BR&t=m&z=15"
+      ]
     }
   ],
   "about": "<h2>Sobre a Rosacruz Áurea</h2>\n<p>A Rosacruz Áurea é uma Escola iniciática contemporânea, em que todos os seus alunos se esforçam para transformar sua consciência mediante suas vidas.<br>A Rosacruz simboliza a união do Ser real latente no imo do coração humano, a Rosa, à sua própria vida, a Cruz.<br>A Escola é uma manifestação atual da tradição Rosacruz, cujas origens históricas remontam ao século XVII.<br>A fonte de seu conhecimento é a própria Sabedoria Universal, manifestada em todos os tempos, culturas e povos.</p>\n<p>A Rosacruz Áurea dirige-se ao ser humano buscador, oferecendo-lhe elementos para que ele encontre em si mesmo suas respostas e as converta em seu próprio caminho de transformação.</p>\n<h2>Proposta de Trabalho</h2>\n<p>A proposta de trabalho da Escola encontra-se resumida em seu símbolo.</p>\n<p>O ponto representa a consciência universal, o Ser real, a verdadeira identidade do ser humano. Esse Ser , transcende todo o egocentrismo. Esse Ser recebeu inúmeras denominações ao longo da História e das diferentes tradições: Atman, Noûs, Flor de Lótus, Cristo Interno, Centelha do Espírito, Botão de Rosa. Os Guaranis chamaram-no de Colibri. Ele é a única base possível para a manifestação de uma nova consciência.</p>\n<p>O triângulo equilátero simboliza a nova consciência, que é formada pelo equilíbrio de três novas capacidades: um novo pensar, um novo sentir e um novo agir.</p>\n<p>O quadrado indica a transformação de toda a vida mediante a nova consciência. Seus quatro lados indicam a transmutação dos veículos da personalidade humana, desde o corpo físico até os aspectos energéticos mais sutis.</p>\n<p>O círculo aponta para a reintegração consciente e perfeita do ser individual no plano universal, a realização do grande objetivo da existência humana.</p>\n<h2>O Caminho Iniciático na Prática</h2>\n<p>A consciência humana é prisioneira do egocentrismo.<br>Esse estado de consciência jamais será a base do processo iniciático.<br>Aquele que quer trilhar o caminho iniciático deve vencer a si mesmo. Pois aquele que vence a si mesmo é capaz de amar e servir realmente a seu próximo, a humanidade e o mundo.<br>O caminho iniciático possui diferentes aspectos:</p>\n<p><strong>Autoconhecimento</strong> – tornar-se consciente de seu próprio egocentrismo;<br><strong>Conexão</strong> – estabelecer a ligação inicial e consciente com o Ser real;<br><strong>Nova Consciência</strong> – mediante essa ligação inicial, transformar o pensar o sentir e o agir, o que possibilita o surgimento de uma nova consciência;<br><strong>Consciência Espiritual</strong> – por meio de um trabalho contínuo, a nova consciência se desenvolve e amadurece, unificando-se totalmente ao Ser real;<br><strong>Transmutação</strong> – A consciência espiritual desencadeia uma transformação energética dos veículos da personalidade, concentrando-se nos seus aspectos mais sutis;<br><strong>Nova vitalidade</strong> – A transformação energética avança para uma transformação orgânica, da qual resulta uma energia vital totalmente nova,<br><strong>Reintegração</strong> – Reintegrado ao universo, o novo ser humano torna-se um servidor do mundo e da humanidade.</p> ",
@@ -1378,8 +1043,8 @@
         "Palestras e contato"
       ],
       "address": "SHIN EQL 6/8 Trecho C – Lago Norte, Brasília – DF, 71520-150",
-      "district": "",
-      "cep": "",
+      "district": "Lago Norte",
+      "cep": "71520-150",
       "phone": "(61) 99516-0467",
       "email": "brasilia@rosacruzaurea.org.br",
       "point": [
@@ -1395,14 +1060,14 @@
       "types": [
         "Centro de conferências"
       ],
-      "address": "Al. Rosacruz Áurea, 96 Jardim Europa 17514-411, Marilia SP, BR",
-      "district": "",
-      "cep": "",
-      "phone": "(11) 98432-1737",
+      "address": "Al. Rosacruz Áurea, 96 – Jardim Europa, Marília – SP, 17514-411",
+      "district": "Jardim Europa",
+      "cep": "17514-411",
+      "phone": "(14) 3413-7307",
       "email": "marilia@rosacruzaurea.org.br",
       "point": [
-        -22.1930212,
-        -49.9364291
+        -22.193092,
+        -49.9360758
       ],
       "id": "marilia"
     },
@@ -1413,9 +1078,9 @@
       "types": [
         "Centro de conferências"
       ],
-      "address": "Rua Oricuris, 515 Recanto do Poeta 33400-000, Lagoa Santa MG, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Oricuris, 515 – Recanto do Poeta, Lagoa Santa – MG, 33400-000",
+      "district": "Recanto do Poeta",
+      "cep": "33400-000",
       "phone": "(31) 99196-6969",
       "email": "lagoasanta@rosacruzaurea.org.br",
       "point": [
@@ -1432,9 +1097,9 @@
         "Centro de conferências"
       ],
       "address": "Av. José Lôbo Vasconcelos, 324 – Planalto, Patos de Minas – MG, 38706-315",
-      "district": "",
-      "cep": "",
-      "phone": "(34) 3814-2807",
+      "district": "Planalto",
+      "cep": "38706-315",
+      "phone": "",
       "email": "patosdeminas@rosacruzaurea.org.br",
       "point": [
         -18.6372186,
@@ -1449,9 +1114,9 @@
       "types": [
         "Centro de conferências"
       ],
-      "address": "Rua dos Maias, 90 Jardim das Oliveiras 60821-805, Fortaleza CE, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua dos Maias, 90 – Jardim das Oliveiras, Fortaleza – CE, 60821-805",
+      "district": "Jardim das Oliveiras",
+      "cep": "60821-805",
       "phone": "(85) 3278-1076",
       "email": "fortaleza@rosacruzaurea.org.br",
       "point": [
@@ -1469,11 +1134,9 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "Av. Vereador João Pedro Ferraz, 605 – Bom Retiro – Jarinu – SP – 13240-420",
-      "district": "",
-      "cep": "",
-      "phone": "(11) 97429-7565",
-      "email": "jarinu@rosacruzaurea.org.br",
+      "address": "Av. Vereador João Pedro Ferraz, 605 – Bom Retiro, Jarinu – SP, 13240-420",
+      "district": "Bom Retiro",
+      "cep": "13240-420",
       "point": [
         -23.0939531,
         -46.7265292
@@ -1499,9 +1162,9 @@
       "types": [
         "Centro de conferências"
       ],
-      "address": "Rodovia BR 101, Km 260, 5 – Rio do Ouro – Rio Bonito – RJ – 28800-000",
-      "district": "",
-      "cep": "",
+      "address": "Rodovia BR 101, Km 260, 5 – Rio do Ouro, Rio Bonito – RJ, 28800-000",
+      "district": "Rio do Ouro",
+      "cep": "28800-000",
       "phone": "(21) 99925-1767",
       "email": "riodejaneiro@rosacruzaurea.org.br",
       "point": [
@@ -1518,9 +1181,9 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "Rua Sebastião Carneiro, 215 Aclimação 01543-020, São Paulo SP, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Sebastião Carneiro, 215 – Aclimação, São Paulo – SP, 01543-020",
+      "district": "Aclimação",
+      "cep": "01543-020",
       "phone": "(11) 94552-9739",
       "email": "saopaulo@rosacruzaurea.org.br",
       "point": [
@@ -1537,9 +1200,9 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "Rua Monsenhor Claro, 13 – 17 Vila Mesquita 17014-360, Bauru SP, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Monsenhor Claro, 13-17 – Vila Mesquita, Bauru – SP, 17014-360",
+      "district": "Vila Mesquita",
+      "cep": "17014-360",
       "phone": "(14) 99736-1758",
       "email": "bauru@rosacruzaurea.org.br",
       "point": [
@@ -1556,10 +1219,10 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "Travessa Pirajá, 2037 Bairro do Marco 66095-632, Belém PA, BR",
-      "district": "",
-      "cep": "",
-      "phone": "(91) 98043-7002",
+      "address": "Travessa Pirajá, 2037 – Bairro do Marco, Belém – PA, 66095-632",
+      "district": "Bairro do Marco",
+      "cep": "66095-632",
+      "phone": "",
       "email": "belem@rosacruzaurea.org.br",
       "point": [
         -1.4316238,
@@ -1576,8 +1239,8 @@
         "Palestras e contato"
       ],
       "address": "Av. José Ademar Etter, 80 – Vila Marieta, Campinas – SP, 13043-220",
-      "district": "",
-      "cep": "",
+      "district": "Vila Marieta",
+      "cep": "13043-220",
       "phone": "(19) 99728-2758",
       "email": "campinas@lr.org.br",
       "point": [
@@ -1595,8 +1258,8 @@
         "Palestras e contato"
       ],
       "address": "Rua Rui Barbosa, 555 – Goiabeiras, Cuiabá – MT, 78005-545",
-      "district": "",
-      "cep": "",
+      "district": "Goiabeiras",
+      "cep": "78005-545",
       "phone": "(65) 99619-6246",
       "email": "cuiaba@rosacruzaurea.org.br",
       "point": [
@@ -1613,8 +1276,8 @@
         "Palestras e contato"
       ],
       "address": "Rua Dr. Carlos Correa, 141, Sala 405 – Agronômica, Florianópolis – SC, 88025-250",
-      "district": "",
-      "cep": "",
+      "district": "Agronômica",
+      "cep": "88025-250",
       "phone": "(48) 99141-0562",
       "email": "florianopolis@rosacruzaurea.org.br",
       "point": [
@@ -1630,14 +1293,14 @@
       "types": [
         "Palestras e contato"
       ],
-      "address": "Ed. Business Center, Rua 18, Nº 110, Sala 201 – Setor Oeste, Goiânia – GO, 74120-080",
-      "district": "",
-      "cep": "",
+      "address": "Ed. Business Center Rua 18 Nº 110 Sala 201 – Setor Oeste, Goiânia – GO, 74120-080",
+      "district": "Setor Oeste",
+      "cep": "74120-080",
       "phone": "(62) 98120-5394",
       "email": "goiania@rosacruzaurea.org.br",
       "point": [
-        -16.6865592,
-        -49.26099
+        -16.6865309,
+        -49.2609495
       ],
       "id": "goiania"
     },
@@ -1648,9 +1311,9 @@
       "types": [
         "Palestras e contato"
       ],
-      "address": "Rua São José, 570 – Centro 63010-032, Juazeiro do Norte – CE, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua São José, 570 – Centro, Juazeiro do Norte – CE, 63010-032",
+      "district": "Centro",
+      "cep": "63010-032",
       "phone": "(85) 3278-1076",
       "email": "fortaleza@rosacruzaurea.org.br",
       "point": [
@@ -1668,8 +1331,8 @@
         "Palestras e contato"
       ],
       "address": "Av. Djalma Batista, 49 – São Geraldo, Manaus – AM, 69025-010",
-      "district": "",
-      "cep": "",
+      "district": "São Geraldo",
+      "cep": "69025-010",
       "phone": "(92) 99366-8411",
       "email": "manaus@rosacruzaurea.org.br",
       "point": [
@@ -1685,14 +1348,14 @@
       "types": [
         "Palestras e contato"
       ],
-      "address": "Rua Almeida Castro, 1016 – Tirol 59015-060, Natal – RN, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Almeida Castro, 1016 – Tirol, Natal – RN, 59015-060",
+      "district": "Tirol",
+      "cep": "59015-060",
       "phone": "",
       "email": "fortaleza@rosacruzaurea.org.br",
       "point": [
-        -5.7994034,
-        -35.1979767
+        -5.7994091,
+        -35.1979774
       ],
       "id": "natal"
     },
@@ -1703,14 +1366,14 @@
       "types": [
         "Núcleo"
       ],
-      "address": "Rua Luzitana, 64 Bairro Higienópolis 90520-080, Porto Alegre Rio Grande do Sul, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Luzitana, 64 – Higienópolis, Porto Alegre – RS, 90520-080",
+      "district": "Higienópolis",
+      "cep": "90520-080",
       "phone": "(51) 99726-1609",
       "email": "portoalegre@rosacruzaurea.org.br",
       "point": [
-        -30.0087898,
-        -51.1841077
+        -30.008805,
+        -51.1841238
       ],
       "id": "porto-alegre"
     },
@@ -1722,10 +1385,10 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "R. Cerqueira César, 2022 – Jardim Sumare, Ribeirão Preto – SP, 14025-120",
-      "district": "",
-      "cep": "",
-      "phone": "(16) 99327-6101",
+      "address": "Rua Cerqueira César, 2022 – Jardim Sumare, Ribeirão Preto – SP, 14025-120",
+      "district": "Jardim Sumare",
+      "cep": "14025-120",
+      "phone": "(16) 98175-5379",
       "email": "ribeiraopreto@rosacruzurea.org.br",
       "point": [
         -21.1885023,
@@ -1741,14 +1404,14 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "Rua Marianópolis, 600 Grajaú 20561-170, Rio de Janeiro RJ, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Marianópolis, 600 – Grajaú, Rio de Janeiro – RJ, 20561-170",
+      "district": "Grajaú",
+      "cep": "20561-170",
       "phone": "(21) 99925-1767",
       "email": "riodejaneiro@rosacruzaurea.org.br",
       "point": [
-        -22.9292118,
-        -43.2677297
+        -22.9291731,
+        -43.2677238
       ],
       "id": "rio-de-janeiro"
     },
@@ -1760,14 +1423,14 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "The Blue Office Mall – Av. Senador Feijó, 686, 9º andar, sala 919 Vila Mathias 11015-504, Santos SP, BR",
-      "district": "",
-      "cep": "",
-      "phone": "(13) 997506556",
+      "address": "Av. Senador Feijó, 686, 9º andar, sala 919 – Vila Mathias, Santos – SP, 11015-504",
+      "district": "Vila Mathias",
+      "cep": "11015-504",
+      "phone": "(13) 99750-6556",
       "email": "santos@rosacruzaurea.org.br",
       "point": [
-        -23.9525442,
-        -46.3277754
+        -23.9522095,
+        -46.3285867
       ],
       "id": "santos"
     },
@@ -1778,9 +1441,9 @@
       "types": [
         "Palestras e contato"
       ],
-      "address": "Praça Chuí, 35 – Atende em Conecta Espaço de Coworking – Vila Ema, São José dos Campos – SP, 12243-380",
-      "district": "",
-      "cep": "",
+      "address": "Praça Chuí, 35 - Atende em Conecta Espaço de Coworking – Vila Ema, São José dos Campos – SP, 12243-380",
+      "district": "Vila Ema",
+      "cep": "12243-380",
       "phone": "(12) 99188-7288",
       "email": "saojosedoscampos@rosacruzaurea.org.br",
       "point": [
@@ -1797,13 +1460,13 @@
         "Palestras e contato"
       ],
       "address": "Rua Dr. Américo Figueiredo, 328, Sala 8 – Jardim Simus, Sorocaba – SP, 18055-131",
-      "district": "",
-      "cep": "",
+      "district": "Jardim Simus",
+      "cep": "18055-131",
       "phone": "(15) 98128-8071",
       "email": "sorocaba@rosacruzaurea.org.br",
       "point": [
-        -23.5022314,
-        -47.5093774
+        -23.5066038,
+        -47.4876208
       ],
       "id": "sorocaba"
     },
@@ -1815,9 +1478,9 @@
         "Núcleo",
         "Palestras e contato"
       ],
-      "address": "Rua Doutor José Francisco Monjardim, 156 Santa Cecília 29043-221, Vitória ES, BR",
-      "district": "",
-      "cep": "",
+      "address": "Rua Doutor José Francisco Monjardim, 156 – Santa Cecília, Vitória – ES, 29043-221",
+      "district": "Santa Cecília",
+      "cep": "29043-221",
       "phone": "(27) 98155-2002",
       "email": "vitoria@rosacruzaurea.org.br",
       "point": [

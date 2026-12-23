@@ -49,30 +49,23 @@ function directory(data,e,relative,path){
  const email=(addr,label=addr)=>addr.endsWith('@rosacruzurea.org.br')?e(addr):'<a href="mailto:'+e(addr)+'">'+e(label)+'</a>';
  const grouped=Object.entries(data.units).map(([pathKey,u])=>{
   const record=data.locations.find(l=>l.path===pathKey);
-  const lines=key=>record.groups.find(g=>g.heading===key).lines;
-  const address=lines('Endereço').join(' ');
-  const hours=lines('Horário de Funcionamento');
-  const phone=lines('Contato').find(v=>!v.includes('@'));
-  const otherPhone=phone&&phone.replace(/\D/g,'')!==u.phone.replace(/\D/g,'');
-  const target='https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(u.point.join(','));
-  const search=[u.name,u.city,u.uf,u.address,u.district,u.cep,address].join(' ');
+  const hours=record.groups.find(g=>g.heading==='Horário de Funcionamento').lines;
+  const point=encodeURIComponent(u.point.join(','));
+  const target='https://www.google.com/maps/dir/?api=1&amp;destination='+point;
+  const mapUrl='https://www.google.com/maps/search/?api=1&amp;query='+point;
+  const search=[u.name,u.city,u.uf,u.address].join(' ');
   const contact=(label,number,addr)=>'<p>'+(label?'<strong>'+e(label)+'</strong><br>':'')+
     (number?tel(number)+'<br>':'')+email(addr)+'</p>';
-  const contacts=u.contacts?u.contacts.map(c=>contact(c.label,c.phone,c.email)).join(''):
-    otherPhone?'<p>Telefone do localizador: '+tel(u.phone)+'<br>Telefone da ficha: '+tel(phone)+'<br>'+email(u.email)+'</p>':
-    contact('',phone||u.phone,u.email);
+  const contacts=(u.contacts||[u]).map(c=>contact(c.label,c.phone,c.email)).join('');
   const short=u.name===u.city+' – '+u.uf;
-  const extra=address===u.address?'':address.includes('°')?'<p>Coordenadas: '+e(address)+'</p>':
-   '<p class="rc-note">Na ficha da unidade: '+e(address)+'</p>';
   const schedule=hours.length?'<details class="rc-hours"><summary>Horário de funcionamento</summary>'+
     hours.map(line=>'<div>'+e(line)+'</div>').join('')+'</details>':'<p class="rc-note">Consulte a unidade para saber os horários.</p>';
-  if(!record.mapUrl.startsWith('https://maps.google.com/maps?'))throw Error('Invalid map URL');
   return '<article id="'+e(u.id)+'" class="rc-unit" data-point="'+e(u.point.join(','))+'" data-search="'+e(search)+'" data-filter="'+e(u.uf)+'" data-city="'+e(u.city)+'" data-kind="'+e(u.types.join('|'))+'">'+
    '<span class="rc-kind">'+e(u.types.join(' · '))+'</span><h3><a class="rc-city-link'+(short?' rc-detail':'')+'" href="#'+e(u.id)+'" title="Link direto para esta unidade">'+e(short?u.name:u.city+' · '+u.uf)+'</a></h3>'+
    '<p>'+(short?'':'<strong><a class="rc-detail" href="#'+e(u.id)+'">'+e(u.name)+'</a></strong><br>')+'<span class="rc-address">'+e(u.address)+'</span></p>'+
-   extra+contacts+schedule+'<p class="rc-distance" hidden></p><div class="rc-actions"><button type="button" class="rc-locate" hidden>Ver no mapa</button>'+
+   contacts+schedule+'<p class="rc-distance" hidden></p><div class="rc-actions"><button type="button" class="rc-locate" hidden>Ver no mapa</button>'+
    '<a class="rc-route" target="_blank" rel="noopener noreferrer" href="'+target+'">Obter rotas</a></div>'+
-   '<a class="rc-google" target="_blank" rel="noopener noreferrer" href="'+e(record.mapUrl)+'">Abrir mapa no Google Maps ↗</a><a class="rc-back" href="#rc-localizador-teste">Voltar à busca ↑</a></article>';
+   '<a class="rc-google" target="_blank" rel="noopener noreferrer" href="'+mapUrl+'">Abrir mapa no Google Maps ↗</a><a class="rc-back" href="#rc-localizador-teste">Voltar à busca ↑</a></article>';
  });
  return grouped.join('')+'<p data-empty hidden>Nenhuma unidade encontrada.</p>';
 }

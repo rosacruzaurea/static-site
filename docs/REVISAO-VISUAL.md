@@ -32,7 +32,7 @@ Os IDs dos subtítulos ficam nas fontes HTML em content/visual e nas seções ge
 
 ## Localizador
 
-Em content/site.json, units contém os dados publicados pelo localizador e locations o conteúdo das fichas incorporado à mesma página. O teste cruza chaves, rotas, arquivos e sitemap. Manter coordenadas e contatos do localizador separados dos textos das fichas. Verificar novamente as fontes ao atualizar. O JavaScript de Endereços é local; sem ele, as fichas e rotas continuam disponíveis.
+Em content/site.json, `units` é a fonte única de endereços, contatos e pontos. Usar o diretório institucional de 2026 para endereço, CEP, telefone e destino do localizador, sem recuperar números ausentes de versões antigas. Um endereço com dois contatos mantém uma única ficha com `contacts`. Não criar pontos a partir de contatos sem endereço físico. A posição é a do destino, não o centro da câmera. `locations` mantém os horários, títulos, estados e caminhos anteriores. O teste cruza chaves, rotas, arquivos e sitemap. O JavaScript de Endereços é local; sem ele, as fichas e rotas continuam disponíveis.
 
 Leaflet 1.9.4 (BSD-2-Clause em site/assets/leaflet/LICENSE.txt), pacote oficial npm leaflet@1.9.4, SHA-512 nxS1ynzJOmOlHp+iL3FyWqK89GtNL8U8rvlMOsQdTTssxZwCXh8N2NB3GDQOL+YR3XnWyZAxwQixURb+FA74PA==. CSS e licença com espaços finais e fins de linha normalizados. Em leaflet.js, apenas a URL do GIF transparente interno foi trocada por new URL("empty.gif",document.currentScript.src).href. Mesmos bytes, sem liberar data: na CSP. Ao atualizar, testar ativação e remoção da camada de ruas sem erros de console. Não há instalação nem dependência de CDN.
 

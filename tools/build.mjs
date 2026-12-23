@@ -100,7 +100,7 @@ for (const a of data.articles) {
  page(r,a.title,a.excerpt,heading(r,a.title,a.excerpt,['/biblioteca-de-palestras/','Biblioteca de Palestras'])+`<section class="section"><article class="wrap prose"><p class="article-meta">${e(a.category)}${date?' · Publicado em '+e(date):''}</p>${cover}${localize(a.body,r)}<p class="source-note">Texto e mídia do acervo público da Rosacruz Áurea. <a href="${e(a.url)}">Consultar publicação original ↗</a></p><div class="back-link">${button(r,'/biblioteca-de-palestras/','Voltar à biblioteca','button-outline')}</div></article></section>`);
 }
 function locationCard(r,location,filter=false) {
- const address=location.groups.find(g=>g.heading==='Endereço')?.lines.join(' ')||'';
+ const address=data.units[location.path].address;
  return `<article class="card location-card"${filter?` data-search="${e(location.title+' '+(states[location.state]||'')+' '+address)}" data-filter="${e(location.state)}"`:''}><div class="card-content"><div class="category">${e(states[location.state]||'Unidade')}</div><h2><a href="${relative(r,location.path)}">${e(location.title)}</a></h2><p>${e(address)}</p><a class="read-more" href="${relative(r,location.path)}" aria-label="${e('Endereço e contato: '+location.title)}">Endereço e contato →</a></div></article>`;
 }
 {

@@ -32,6 +32,12 @@ for(const [old,unit] of Object.entries(data.units)){
  const location=data.locations.find(item=>item.path===old);
  const details=addresses.split('<article id="'+unit.id+'"')[1]?.split('</article>')[0];
  assert(details && details.includes('href="#'+unit.id+'"'));
+ assert(details.includes('class="rc-address">'+unit.address+'</span>'),old);
+ const contacts=unit.contacts||[unit];
+ const phones=contacts.filter(c=>c.phone).map(c=>c.phone.replace(/\D/g,''));
+ assert.deepEqual([...details.matchAll(/href="tel:([^"]+)"/g)].map(m=>m[1]),phones,old);
+ assert(!/Na ficha da unidade:|Telefone (da ficha|do localizador):/.test(details),old);
+ for(const param of ['query','destination'])assert(details.includes('&amp;'+param+'='+encodeURIComponent(unit.point.join(','))+'"'),old);
  for(const hour of location.groups.find(g=>g.heading==='Horário de Funcionamento').lines)assert(details.includes(hour),old);
  assert(addresses.includes('<article id="'+unit.id+'" class="rc-unit"'));
 }
@@ -68,6 +74,7 @@ for(const {path,file} of routes){
  assert.equal(graph[0].url,base+canonical);
  if(path==='/enderecos/'){
    const items=graph[0].mainEntity.itemListElement;
+   assert.deepEqual(items.map(v=>v.item.address),Object.values(data.units).map(u=>u.address));
    assert.deepEqual(items.map(v=>v.item.url),Object.values(data.units).map(u=>base+'/enderecos/#'+u.id));
  }
  const org=graph.filter(z=>z['@type']==='Organization');
