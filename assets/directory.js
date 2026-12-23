@@ -97,6 +97,20 @@
     event.preventDefault();changed();el('count').scrollIntoView({block:'center'});
   };
   el('clear').onclick=()=>{reset();changed();query.focus();};
+  function visitUnit(){
+    const row=rows.find(r=>'#'+r.card.id===location.hash);
+    if(!row)return;
+    if(row.card.hidden){reset();changed();}
+    map?.closePopup();
+    const hours=row.card.querySelector('details');
+    if(hours)hours.open=true;
+    row.card.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  window.addEventListener('hashchange',visitUnit);
+  root.addEventListener('click',event=>{
+    const link=event.target.closest('a[href^="#"]');
+    if(link&&link.hash===location.hash)requestAnimationFrame(visitUnit);
+  });
   cities();render();
   function useRoads(on){
     if(on){
@@ -152,6 +166,8 @@
     fit();
   }
   init();
+  visitUnit();
+  window.addEventListener('pageshow',visitUnit);
   near.onclick=()=>{
     const geo=el('geo-status');
     if(!navigator.geolocation||!window.L){

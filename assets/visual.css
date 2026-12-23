@@ -88,3 +88,20 @@ a.wp-block-button__link.rc-letter-download {
 a.wp-block-button__link.rc-letter-download:is(:hover, :focus-visible, :active) {
   background-color: #bcb98b;
 }
+
+/* Stable fragments for location bookmarks, including the non-JS list. */
+#rc-unit-list .rc-unit{scroll-margin-top:24px;min-width:0}
+#rc-unit-list .rc-unit:target{outline:2px solid #717343;outline-offset:-2px}
+#rc-unit-list .rc-city-link{color:inherit;text-decoration:none}
+#rc-unit-list .rc-city-link:is(:hover,:focus-visible){text-decoration:underline}
+#rc-unit-list .rc-hours{margin:12px 0;font-size:14px;line-height:1.6}
+#rc-unit-list .rc-hours summary{cursor:pointer;font-weight:600;color:#454620}
+#rc-unit-list .rc-google{display:inline-block;margin-top:12px;font-size:13px;color:#47491f;text-decoration:underline}
+#rc-unit-list .rc-note{font-size:14px}
+#rc-localizador-teste{scroll-margin-top:100px}
+#rc-unit-list .rc-back{display:block;width:fit-content;margin-top:10px;font-size:14px;color:#484a26;text-decoration:underline}
+
+#rc-unit-list .rc-unit p{overflow-wrap:anywhere}
+#rc-localizador-teste #rc-unit-list .rc-unit a:is([href^="mailto:"],[href^="tel:"]){color:#414521;text-decoration:underline;text-underline-offset:3px}
+#rc-unit-list .rc-city-link.rc-detail{text-decoration:none}
+html:has(#rc-unit-list){scroll-behavior:auto}
