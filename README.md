@@ -1,5 +1,8 @@
 # Rosacruz Áurea · site estático
 
+[Estado atual: PR #6 integrado e próxima frente em planejamento](docs/ESTADO-ATUAL.md).
+[Biblioteca integrada: plano v1 para discussão, sem implementação](docs/BIBLIOTECA-PLANO.md).
+
 [Ingresso: destino e limites do cadastro](docs/INGRESSO.md).
 
 ## Revisão visual e SEO · 23/12/2026
@@ -31,7 +34,7 @@ Abra `http://127.0.0.1:4173/`. O servidor escuta exclusivamente em loopback. Enc
 
 A coleta inicial foi feita em **19/10/2026**; as imagens de abertura foram recuperadas da auditoria de 18/10/2026. A lista de origem e hashes está em [docs/source-manifest.json](docs/source-manifest.json), e as rotas em [docs/routes.json](docs/routes.json).
 
-Prévias históricas de outubro: [desktop](docs/previews/desktop.png), [celular](docs/previews/mobile.png), [biblioteca no celular](docs/previews/library-mobile.png), [biblioteca completa](docs/previews/library-desktop.png) e [endereços](docs/previews/addresses-desktop.png). [Descrição preparada para o PR e galeria](docs/PULL_REQUEST.md); o PR ainda não está aberto no GitHub.
+Prévias históricas de outubro: [desktop](docs/previews/desktop.png), [celular](docs/previews/mobile.png), [biblioteca no celular](docs/previews/library-mobile.png), [biblioteca completa](docs/previews/library-desktop.png) e [endereços](docs/previews/addresses-desktop.png). [Descrição inicial de PR e galeria](docs/PULL_REQUEST.md), preservada como histórico; consultar o estado atual acima para a revisão vigente.
 
 ## Editar e verificar
 
