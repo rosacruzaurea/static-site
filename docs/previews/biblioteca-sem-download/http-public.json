@@ -1,0 +1,21 @@
+[
+  {
+    "path": "biblioteca-de-palestras/pioneirismo-espiritual-meudbcvjk-k/index.html",
+    "status": 200,
+    "sha256": "c3e2ec7c3d6feb9e3018543c00a4f7333def04812a09db78999938aba3ed909e"
+  },
+  {
+    "path": "biblioteca-de-palestras/index.html",
+    "status": 200,
+    "sha256": "5d86edc535fbae56494bec86095ba4573c2fb6a193433a79f76b8a24dc594fbb"
+  },
+  {
+    "path": "assets/library-index.json",
+    "status": 200,
+    "sha256": "2d1b7ffff3ee1bf246a73ab31496ec6731dcb2dc0b62d49a17312953dab385d1"
+  },
+  {
+    "path": "assets/transcripts/MEUDBcVjK-k.vtt",
+    "status": 404
+  }
+]

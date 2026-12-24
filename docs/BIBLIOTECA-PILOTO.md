@@ -71,3 +71,5 @@ Publicação verificada: Pages51573729581, artefato fe16e550edbc12d391702f8ea9c6
 Removidos o link, o gerador de exportação e o arquivo público `assets/transcripts/MEUDBcVjK-k.vtt`. Leitura HTML e busca pública preservadas. Teste de regressão impede controle de download e exportação residual no artefato. As verificações anteriores de VTT documentam apenas a versão histórica do piloto; não autorizam reintroduzir a exportação.
 
 Conteúdo público legível/indexável pode ser copiado ou salvo pelo navegador; retirar o download dedicado não constitui controle contra cópia. O texto desidentificado permanece no HTML, no índice e no GitHub, conforme o modelo público aprovado. Sem reescrita de histórico Git, promessa de remoção de caches ou bloqueio artificial de seleção/impressão.
+
+Retirada verificada na prévia: aplicação `ebe91e1`, artefato `70c13c9`, Pages51581943032. Antigo VTT HTTP404; 13 grupos de testes e 3 cenários Chrome locais + 3 públicos passaram. 664 trechos legíveis, sem botão de download; texto e índice inalterados.

@@ -16,14 +16,12 @@ Pendente: reprodução incorporada, que requer cópia de mídia enviada ou bibli
 
 ## Publicação da prévia
 
-URL: https://rosacruzaurea.github.io/static-site/ . Origem preservada: `preview-pages:/`, sem domínio próprio. Somente `site/` e `.nojekyll` podem entrar no artefato. Fonte de aplicação `2c01637221424ff72f40e9f362fc94382b23dfa4`; artefato `fe16e550edbc12d391702f8ea9c6b39bf784c428`. [Pages51573729581](https://github.com/rosacruzaurea/static-site/actions/runs/51573729581) concluído com sucesso. Confirmados 12 arquivos públicos por HTTP/hash e 8 combinações de navegador na URL publicada. Capturas públicas coincidem com as capturas locais versionadas. Commits posteriores de documentação não alteram o artefato. O piloto **não inclui reprodução incorporada**.
+URL: https://rosacruzaurea.github.io/static-site/ . Origem preservada: `preview-pages:/`, sem domínio próprio. Aplicação `ebe91e1af96f3fcb5848a4621b4b370493e2aa3d`; artefato `70c13c9279bca5f61cf2e75dd3d792ef77774429`, com 312 arquivos públicos e `.nojekyll`. [Pages51581943032](https://github.com/rosacruzaurea/static-site/actions/runs/51581943032) concluído com sucesso. Correção remove somente a oferta de download: página e índice públicos continuam disponíveis. O arquivo VTT antigo retorna HTTP404. Commits posteriores de documentação não alteram o artefato.
 
 Sem configuração de CI específica do PR; verificações locais não equivalem a CI remota. Sem ativação de importação em lote, automações, alterações no YouTube/Pentagrama, DNS ou produção. Referência histórica das decisões: [plano v3](BIBLIOTECA-PLANO.md).
 
-## Verificações desta etapa
+## Verificações da retirada do download
 
-183 páginas, 7100 referências locais, 54 URLs de sitemap sem órfãs; 12 grupos de testes da busca/schema, 8 combinações Chrome locais e 8 públicas. Auditoria das quatro variantes públicas da transcrição antes do primeiro commit. Build de produção e verificação SEO passaram em worktree local separada, sem publicação desse modo; prévia permanece noindex. [Evidência pública](previews/biblioteca-piloto/http-public.json), [navegação](previews/biblioteca-piloto/browser-live.json).
+183 páginas, 7099 referências locais, 54 URLs de sitemap sem órfãs; 13 grupos de testes de busca/schema; 3 cenários Chrome locais e 3 públicos (celular/desktop com JS e celular sem JS). 664 trechos legíveis e nenhum controle de download. Três arquivos públicos conferidos por HTTP/hash e antigo VTT com HTTP404. Fonte textual e índice de busca inalterados. [HTTP](previews/biblioteca-sem-download/http-public.json), [navegação](previews/biblioteca-sem-download/browser-public.json).
 
-## Revisão em andamento: retirar download
-
-Atualização de 24/12: removidos controle de download, geração e arquivo VTT do candidato. Leitura e busca mantidas. Publicação desta revisão a verificar; as evidências e o artefato acima correspondem à versão anterior. Não reintroduzir exportações. A natureza pública permite cópia do texto; não prometer bloqueio técnico total.
+A validação ampla do piloto inicial e as verificações de VTT anteriores são históricas; não reintroduzir exportações por causa desses registros. A solicitação atual retira botão, gerador e arquivo de download. Leitura e busca continuam públicas; não se promete impedir cópia/salvamento, apagar caches ou reescrever o histórico Git.
