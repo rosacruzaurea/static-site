@@ -5,3 +5,5 @@
 node_modules/
 evidence/
 *.log
+
+/dist/

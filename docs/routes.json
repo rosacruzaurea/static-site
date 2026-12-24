@@ -110,141 +110,6 @@
     "file": "enderecos/index.html"
   },
   {
-    "path": "/localizador-enderecos/",
-    "title": "Endereços",
-    "file": "localizador-enderecos/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-agua-viva-brasilia/",
-    "title": "Centro de Conferências Água Viva | Brasília",
-    "file": "enderecos/centro-de-conferencias-agua-viva-brasilia/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-aurora-marilia/",
-    "title": "Centro de Conferências Aurora | Marília",
-    "file": "enderecos/centro-de-conferencias-aurora-marilia/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-fenix-lagoa-santa/",
-    "title": "Centro de Conferências Fênix | Lagoa Santa",
-    "file": "enderecos/centro-de-conferencias-fenix-lagoa-santa/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-nova-luz-fortaleza/",
-    "title": "Centro de Conferências Nova Luz | Fortaleza",
-    "file": "enderecos/centro-de-conferencias-nova-luz-fortaleza/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/",
-    "title": "Centro de Conferências O Novo Sol | Rio Bonito",
-    "file": "enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/index.html"
-  },
-  {
-    "path": "/enderecos/sao-paulo-sede-central/",
-    "title": "São Paulo – Sede Central",
-    "file": "enderecos/sao-paulo-sede-central/index.html"
-  },
-  {
-    "path": "/enderecos/sao-jose-dos-campos-sp/",
-    "title": "São José dos Campos – SP",
-    "file": "enderecos/sao-jose-dos-campos-sp/index.html"
-  },
-  {
-    "path": "/enderecos/bauru/",
-    "title": "Bauru – SP",
-    "file": "enderecos/bauru/index.html"
-  },
-  {
-    "path": "/enderecos/belem/",
-    "title": "Belém – PA",
-    "file": "enderecos/belem/index.html"
-  },
-  {
-    "path": "/enderecos/ceara-fortaleza/",
-    "title": "Fortaleza – CE",
-    "file": "enderecos/ceara-fortaleza/index.html"
-  },
-  {
-    "path": "/enderecos/cuiaba/",
-    "title": "Cuiabá – MT",
-    "file": "enderecos/cuiaba/index.html"
-  },
-  {
-    "path": "/enderecos/goias-goiania/",
-    "title": "Goiania – GO",
-    "file": "enderecos/goias-goiania/index.html"
-  },
-  {
-    "path": "/enderecos/juazeiro-do-norte/",
-    "title": "Juazeiro do Norte – CE",
-    "file": "enderecos/juazeiro-do-norte/index.html"
-  },
-  {
-    "path": "/enderecos/manaus/",
-    "title": "Manaus – AM",
-    "file": "enderecos/manaus/index.html"
-  },
-  {
-    "path": "/enderecos/natal/",
-    "title": "Natal – RN",
-    "file": "enderecos/natal/index.html"
-  },
-  {
-    "path": "/enderecos/porto-alegre/",
-    "title": "Porto Alegre – RS",
-    "file": "enderecos/porto-alegre/index.html"
-  },
-  {
-    "path": "/enderecos/rio-de-janeiro/",
-    "title": "Rio de Janeiro – RJ",
-    "file": "enderecos/rio-de-janeiro/index.html"
-  },
-  {
-    "path": "/enderecos/santos/",
-    "title": "Santos – SP",
-    "file": "enderecos/santos/index.html"
-  },
-  {
-    "path": "/enderecos/vitoria/",
-    "title": "Vitória – ES",
-    "file": "enderecos/vitoria/index.html"
-  },
-  {
-    "path": "/enderecos/florianopolis/",
-    "title": "Florianópolis – SC",
-    "file": "enderecos/florianopolis/index.html"
-  },
-  {
-    "path": "/enderecos/curitiba/",
-    "title": "Curitiba – PR",
-    "file": "enderecos/curitiba/index.html"
-  },
-  {
-    "path": "/enderecos/ribeirao-preto/",
-    "title": "Ribeirão Preto – SP",
-    "file": "enderecos/ribeirao-preto/index.html"
-  },
-  {
-    "path": "/enderecos/campinas/",
-    "title": "Campinas – SP",
-    "file": "enderecos/campinas/index.html"
-  },
-  {
-    "path": "/enderecos/sorocaba-sp/",
-    "title": "Sorocaba – SP",
-    "file": "enderecos/sorocaba-sp/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-graal-patos-de-minas/",
-    "title": "Centro de Conferências Graal | Patos de Minas",
-    "file": "enderecos/centro-de-conferencias-graal-patos-de-minas/index.html"
-  },
-  {
-    "path": "/enderecos/centro-de-conferencias-pedra-angular-jarinu/",
-    "title": "Centro de Conferências Pedra Angular | Jarinu",
-    "file": "enderecos/centro-de-conferencias-pedra-angular-jarinu/index.html"
-  },
-  {
     "path": "/carta-aberta-aos-buscadores-da-verdade/",
     "title": "Carta Aberta aos Buscadores da Verdade",
     "file": "carta-aberta-aos-buscadores-da-verdade/index.html"
@@ -360,8 +225,688 @@
     "file": "estados/santa-catarina/index.html"
   },
   {
+    "path": "/author/rosacruz-aurea/",
+    "title": "Publicações de Lectorium Rosicrucianum",
+    "file": "author/rosacruz-aurea/index.html"
+  },
+  {
+    "path": "/categoria_endereco/centros-de-conferencia/",
+    "title": "Endereços: Centros de Conferência",
+    "file": "categoria_endereco/centros-de-conferencia/index.html"
+  },
+  {
+    "path": "/categoria_endereco/nucleo/",
+    "title": "Endereços: Núcleo",
+    "file": "categoria_endereco/nucleo/index.html"
+  },
+  {
+    "path": "/categoria_endereco/palestras-salas-de-contato/",
+    "title": "Endereços: Palestras – Salas de Contato",
+    "file": "categoria_endereco/palestras-salas-de-contato/index.html"
+  },
+  {
+    "path": "/conferencias/a-centelha-do-espirito-e-a-transformacao-da-consciencia/",
+    "title": "A Centelha do Espírito e a Transformação da Consciência",
+    "file": "conferencias/a-centelha-do-espirito-e-a-transformacao-da-consciencia/index.html"
+  },
+  {
+    "path": "/conferencias/a-jornada-da-autotransformacao-construindo-o-triangulo-da-nova-consciencia/",
+    "title": "A Jornada da Autotransformação: Construindo o Triângulo da Nova Consciência",
+    "file": "conferencias/a-jornada-da-autotransformacao-construindo-o-triangulo-da-nova-consciencia/index.html"
+  },
+  {
+    "path": "/conferencias/descubra-a-essencia-do-servico-templario-uma-jornada-espiritual-para-a-comunidade/",
+    "title": "Descubra a Essência do Serviço Templário: Uma Jornada Espiritual para a Comunidade",
+    "file": "conferencias/descubra-a-essencia-do-servico-templario-uma-jornada-espiritual-para-a-comunidade/index.html"
+  },
+  {
+    "path": "/conferencias/explorando-os-niveis-profundos-da-consciencia-a-chave-para-uma-transformacao-genuina/",
+    "title": "Explorando os Níveis Profundos da Consciência: A Chave para uma Transformação Genuína",
+    "file": "conferencias/explorando-os-niveis-profundos-da-consciencia-a-chave-para-uma-transformacao-genuina/index.html"
+  },
+  {
+    "path": "/conferencias/integrando-a-historia-temporaria-e-a-grande-historia-tornando-se-um-templo-humano/",
+    "title": "Integrando a História Temporária e a Grande História: Tornando-se um Templo Humano",
+    "file": "conferencias/integrando-a-historia-temporaria-e-a-grande-historia-tornando-se-um-templo-humano/index.html"
+  },
+  {
+    "path": "/conferencias/navegando-pelo-espaco-de-silencio-uma-jornada-de-autoconhecimento-e-transformacao/",
+    "title": "Navegando pelo Espaço de Silêncio: Uma Jornada de Autoconhecimento e Transformação",
+    "file": "conferencias/navegando-pelo-espaco-de-silencio-uma-jornada-de-autoconhecimento-e-transformacao/index.html"
+  },
+  {
+    "path": "/conferencias/o-renascimento-da-alma-construindo-um-triangulo-de-transformacao-espiritual/",
+    "title": "O Renascimento da Alma: Construindo um Triângulo de Transformação Espiritual",
+    "file": "conferencias/o-renascimento-da-alma-construindo-um-triangulo-de-transformacao-espiritual/index.html"
+  },
+  {
+    "path": "/esoterismo/kundalini-chacras-e-despertar-espiritual/",
+    "title": "Kundalini, Chacras e Despertar Espiritual",
+    "file": "esoterismo/kundalini-chacras-e-despertar-espiritual/index.html"
+  },
+  {
+    "path": "/espiritualidade/o-mundo-e-uma-ponte-atravesse-a/",
+    "title": "O mundo é uma ponte: atravesse-a!",
+    "file": "espiritualidade/o-mundo-e-uma-ponte-atravesse-a/index.html"
+  },
+  {
     "path": "/estados/parana/",
-    "title": "Endereços: Paraná",
+    "title": "Paraná",
     "file": "estados/parana/index.html"
+  },
+  {
+    "path": "/servico-templario/ciclo-de-abril-2024/",
+    "title": "Rosacruz Áurea",
+    "file": "servico-templario/ciclo-de-abril-2024/index.html"
+  },
+  {
+    "path": "/servico-templario/ciclo-de-junho-2024/",
+    "title": "Rosacruz Áurea",
+    "file": "servico-templario/ciclo-de-junho-2024/index.html"
+  },
+  {
+    "path": "/servico-templario/servico-tetmplario-online/",
+    "title": "Rosacruz Áurea",
+    "file": "servico-templario/servico-tetmplario-online/index.html"
+  },
+  {
+    "path": "/tag/alma/",
+    "title": "Palestras sobre Alma",
+    "file": "tag/alma/index.html"
+  },
+  {
+    "path": "/tag/alquimia-interior/",
+    "title": "Palestras sobre Alquimia interior",
+    "file": "tag/alquimia-interior/index.html"
+  },
+  {
+    "path": "/tag/autoconhecimento/",
+    "title": "Palestras sobre Autoconhecimento",
+    "file": "tag/autoconhecimento/index.html"
+  },
+  {
+    "path": "/tag/autoconsciencia/",
+    "title": "Palestras sobre Autoconsciência",
+    "file": "tag/autoconsciencia/index.html"
+  },
+  {
+    "path": "/tag/autodescoberta/",
+    "title": "Palestras sobre Autodescoberta",
+    "file": "tag/autodescoberta/index.html"
+  },
+  {
+    "path": "/tag/autoexploracao/",
+    "title": "Palestras sobre Autoexploração",
+    "file": "tag/autoexploracao/index.html"
+  },
+  {
+    "path": "/tag/bem-estar-holistico/",
+    "title": "Palestras sobre Bem-Estar Holístico",
+    "file": "tag/bem-estar-holistico/index.html"
+  },
+  {
+    "path": "/tag/busca-da-verdade/",
+    "title": "Palestras sobre Busca da Verdade",
+    "file": "tag/busca-da-verdade/index.html"
+  },
+  {
+    "path": "/tag/busca-do-divino/",
+    "title": "Palestras sobre Busca do divino",
+    "file": "tag/busca-do-divino/index.html"
+  },
+  {
+    "path": "/tag/busca-espiritual/",
+    "title": "Palestras sobre Busca espiritual",
+    "file": "tag/busca-espiritual/index.html"
+  },
+  {
+    "path": "/tag/busca-interior/",
+    "title": "Palestras sobre Busca Interior",
+    "file": "tag/busca-interior/index.html"
+  },
+  {
+    "path": "/tag/busca-pela-verdade/",
+    "title": "Palestras sobre Busca pela Verdade",
+    "file": "tag/busca-pela-verdade/index.html"
+  },
+  {
+    "path": "/tag/buscador-espiritual/",
+    "title": "Palestras sobre Buscador espiritual",
+    "file": "tag/buscador-espiritual/index.html"
+  },
+  {
+    "path": "/tag/cabala/",
+    "title": "Palestras sobre Cabala",
+    "file": "tag/cabala/index.html"
+  },
+  {
+    "path": "/tag/caminho-alem-do-conflito/",
+    "title": "Palestras sobre Caminho Além do Conflito",
+    "file": "tag/caminho-alem-do-conflito/index.html"
+  },
+  {
+    "path": "/tag/caminho-da-transformacao/",
+    "title": "Palestras sobre Caminho da Transformação",
+    "file": "tag/caminho-da-transformacao/index.html"
+  },
+  {
+    "path": "/tag/caminho-do-retorno/",
+    "title": "Palestras sobre Caminho do Retorno",
+    "file": "tag/caminho-do-retorno/index.html"
+  },
+  {
+    "path": "/tag/caminho-espiritual/",
+    "title": "Palestras sobre Caminho espiritual",
+    "file": "tag/caminho-espiritual/index.html"
+  },
+  {
+    "path": "/tag/caos-e-ordem/",
+    "title": "Palestras sobre Caos e Ordem",
+    "file": "tag/caos-e-ordem/index.html"
+  },
+  {
+    "path": "/tag/centelha-divina/",
+    "title": "Palestras sobre Centelha Divina",
+    "file": "tag/centelha-divina/index.html"
+  },
+  {
+    "path": "/tag/centros-de-energia/",
+    "title": "Palestras sobre Centros de Energia",
+    "file": "tag/centros-de-energia/index.html"
+  },
+  {
+    "path": "/tag/chacras/",
+    "title": "Palestras sobre Chacras",
+    "file": "tag/chacras/index.html"
+  },
+  {
+    "path": "/tag/chakras/",
+    "title": "Palestras sobre Chakras",
+    "file": "tag/chakras/index.html"
+  },
+  {
+    "path": "/tag/comunidade-espiritual/",
+    "title": "Palestras sobre Comunidade Espiritual",
+    "file": "tag/comunidade-espiritual/index.html"
+  },
+  {
+    "path": "/tag/conexao-com-o-divino/",
+    "title": "Palestras sobre Conexão com o Divino",
+    "file": "tag/conexao-com-o-divino/index.html"
+  },
+  {
+    "path": "/tag/conexao-com-o-sagrado/",
+    "title": "Palestras sobre Conexão com o sagrado",
+    "file": "tag/conexao-com-o-sagrado/index.html"
+  },
+  {
+    "path": "/tag/conexao-cosmica/",
+    "title": "Palestras sobre Conexão cósmica",
+    "file": "tag/conexao-cosmica/index.html"
+  },
+  {
+    "path": "/tag/conexao-divina/",
+    "title": "Palestras sobre Conexão divina",
+    "file": "tag/conexao-divina/index.html"
+  },
+  {
+    "path": "/tag/conexao-interior/",
+    "title": "Palestras sobre Conexão Interior",
+    "file": "tag/conexao-interior/index.html"
+  },
+  {
+    "path": "/tag/conexao-universal/",
+    "title": "Palestras sobre Conexão universal",
+    "file": "tag/conexao-universal/index.html"
+  },
+  {
+    "path": "/tag/conflito-interno/",
+    "title": "Palestras sobre Conflito Interno",
+    "file": "tag/conflito-interno/index.html"
+  },
+  {
+    "path": "/tag/conhecimento-oculto/",
+    "title": "Palestras sobre Conhecimento oculto",
+    "file": "tag/conhecimento-oculto/index.html"
+  },
+  {
+    "path": "/tag/consciencia-alem-da-morte/",
+    "title": "Palestras sobre Consciência além da morte",
+    "file": "tag/consciencia-alem-da-morte/index.html"
+  },
+  {
+    "path": "/tag/consciencia-elevada/",
+    "title": "Palestras sobre Consciência elevada",
+    "file": "tag/consciencia-elevada/index.html"
+  },
+  {
+    "path": "/tag/consciencia-espiritual/",
+    "title": "Palestras sobre Consciência Espiritual",
+    "file": "tag/consciencia-espiritual/index.html"
+  },
+  {
+    "path": "/tag/consciencia/",
+    "title": "Palestras sobre Consciência",
+    "file": "tag/consciencia/index.html"
+  },
+  {
+    "path": "/tag/coragem/",
+    "title": "Palestras sobre Coragem",
+    "file": "tag/coragem/index.html"
+  },
+  {
+    "path": "/tag/corpo-e-mente/",
+    "title": "Palestras sobre Corpo e Mente",
+    "file": "tag/corpo-e-mente/index.html"
+  },
+  {
+    "path": "/tag/crescimento-espiritual/",
+    "title": "Palestras sobre Crescimento Espiritual",
+    "file": "tag/crescimento-espiritual/index.html"
+  },
+  {
+    "path": "/tag/crescimento-interior/",
+    "title": "Palestras sobre Crescimento Interior",
+    "file": "tag/crescimento-interior/index.html"
+  },
+  {
+    "path": "/tag/crescimento-pessoal/",
+    "title": "Palestras sobre Crescimento pessoal",
+    "file": "tag/crescimento-pessoal/index.html"
+  },
+  {
+    "path": "/tag/desenvolvimento-espiritual/",
+    "title": "Palestras sobre Desenvolvimento Espiritual",
+    "file": "tag/desenvolvimento-espiritual/index.html"
+  },
+  {
+    "path": "/tag/desenvolvimento-pessoal/",
+    "title": "Palestras sobre Desenvolvimento Pessoal",
+    "file": "tag/desenvolvimento-pessoal/index.html"
+  },
+  {
+    "path": "/tag/desenvolvimento-transpessoal/",
+    "title": "Palestras sobre Desenvolvimento Transpessoal",
+    "file": "tag/desenvolvimento-transpessoal/index.html"
+  },
+  {
+    "path": "/tag/despertar-espiritual/",
+    "title": "Palestras sobre Despertar espiritual",
+    "file": "tag/despertar-espiritual/index.html"
+  },
+  {
+    "path": "/tag/despertar-interior/",
+    "title": "Palestras sobre Despertar interior",
+    "file": "tag/despertar-interior/index.html"
+  },
+  {
+    "path": "/tag/dualidade/",
+    "title": "Palestras sobre Dualidade",
+    "file": "tag/dualidade/index.html"
+  },
+  {
+    "path": "/tag/energia-divina/",
+    "title": "Palestras sobre Energia divina",
+    "file": "tag/energia-divina/index.html"
+  },
+  {
+    "path": "/tag/energia-interior/",
+    "title": "Palestras sobre Energia Interior",
+    "file": "tag/energia-interior/index.html"
+  },
+  {
+    "path": "/tag/energia-sutil/",
+    "title": "Palestras sobre Energia Sutil",
+    "file": "tag/energia-sutil/index.html"
+  },
+  {
+    "path": "/tag/escola-da-rosacruz-aurea/",
+    "title": "Palestras sobre Escola da Rosacruz Áurea",
+    "file": "tag/escola-da-rosacruz-aurea/index.html"
+  },
+  {
+    "path": "/tag/escola-iniciatica/",
+    "title": "Palestras sobre Escola iniciática",
+    "file": "tag/escola-iniciatica/index.html"
+  },
+  {
+    "path": "/tag/esoterismo/",
+    "title": "Palestras sobre Esoterismo",
+    "file": "tag/esoterismo/index.html"
+  },
+  {
+    "path": "/tag/espiritualidade-contemporanea/",
+    "title": "Palestras sobre Espiritualidade Contemporânea",
+    "file": "tag/espiritualidade-contemporanea/index.html"
+  },
+  {
+    "path": "/tag/espiritualidade-esoterica/",
+    "title": "Palestras sobre Espiritualidade Esotérica",
+    "file": "tag/espiritualidade-esoterica/index.html"
+  },
+  {
+    "path": "/tag/espiritualidade-moderna/",
+    "title": "Palestras sobre Espiritualidade Moderna",
+    "file": "tag/espiritualidade-moderna/index.html"
+  },
+  {
+    "path": "/tag/espiritualidade/",
+    "title": "Palestras sobre Espiritualidade",
+    "file": "tag/espiritualidade/index.html"
+  },
+  {
+    "path": "/tag/essencia-espiritual/",
+    "title": "Palestras sobre Essência Espiritual",
+    "file": "tag/essencia-espiritual/index.html"
+  },
+  {
+    "path": "/tag/evolucao-da-consciencia/",
+    "title": "Palestras sobre Evolução da Consciência",
+    "file": "tag/evolucao-da-consciencia/index.html"
+  },
+  {
+    "path": "/tag/evolucao-espiritual/",
+    "title": "Palestras sobre Evolução espiritual",
+    "file": "tag/evolucao-espiritual/index.html"
+  },
+  {
+    "path": "/tag/expansao-da-consciencia/",
+    "title": "Palestras sobre Expansão da Consciência",
+    "file": "tag/expansao-da-consciencia/index.html"
+  },
+  {
+    "path": "/tag/filosofia-da-vida/",
+    "title": "Palestras sobre Filosofia da vida",
+    "file": "tag/filosofia-da-vida/index.html"
+  },
+  {
+    "path": "/tag/filosofia-esoterica/",
+    "title": "Palestras sobre Filosofia Esotérica",
+    "file": "tag/filosofia-esoterica/index.html"
+  },
+  {
+    "path": "/tag/filosofia-oriental/",
+    "title": "Palestras sobre Filosofia Oriental",
+    "file": "tag/filosofia-oriental/index.html"
+  },
+  {
+    "path": "/tag/filosofia/",
+    "title": "Palestras sobre Filosofia",
+    "file": "tag/filosofia/index.html"
+  },
+  {
+    "path": "/tag/harmonia-espiritual/",
+    "title": "Palestras sobre Harmonia Espiritual",
+    "file": "tag/harmonia-espiritual/index.html"
+  },
+  {
+    "path": "/tag/harmonia-interior/",
+    "title": "Palestras sobre Harmonia Interior",
+    "file": "tag/harmonia-interior/index.html"
+  },
+  {
+    "path": "/tag/hermetismo/",
+    "title": "Palestras sobre Hermetismo",
+    "file": "tag/hermetismo/index.html"
+  },
+  {
+    "path": "/tag/integracao-do-ser/",
+    "title": "Palestras sobre Integração do ser",
+    "file": "tag/integracao-do-ser/index.html"
+  },
+  {
+    "path": "/tag/jornada-espiritual/",
+    "title": "Palestras sobre Jornada espiritual",
+    "file": "tag/jornada-espiritual/index.html"
+  },
+  {
+    "path": "/tag/jornada-interior/",
+    "title": "Palestras sobre Jornada interior",
+    "file": "tag/jornada-interior/index.html"
+  },
+  {
+    "path": "/tag/kundalini/",
+    "title": "Palestras sobre Kundalini",
+    "file": "tag/kundalini/index.html"
+  },
+  {
+    "path": "/tag/leis-universais/",
+    "title": "Palestras sobre Leis Universais",
+    "file": "tag/leis-universais/index.html"
+  },
+  {
+    "path": "/tag/ligacao-com-o-universo/",
+    "title": "Palestras sobre Ligação com o Universo",
+    "file": "tag/ligacao-com-o-universo/index.html"
+  },
+  {
+    "path": "/tag/meditacao/",
+    "title": "Palestras sobre Meditação",
+    "file": "tag/meditacao/index.html"
+  },
+  {
+    "path": "/tag/mestre-interior/",
+    "title": "Palestras sobre Mestre interior",
+    "file": "tag/mestre-interior/index.html"
+  },
+  {
+    "path": "/tag/metodo-rosacruz/",
+    "title": "Palestras sobre Método Rosacruz",
+    "file": "tag/metodo-rosacruz/index.html"
+  },
+  {
+    "path": "/tag/misterio-da-existencia/",
+    "title": "Palestras sobre Mistério da existência",
+    "file": "tag/misterio-da-existencia/index.html"
+  },
+  {
+    "path": "/tag/misterio-da-morte/",
+    "title": "Palestras sobre Mistério da morte",
+    "file": "tag/misterio-da-morte/index.html"
+  },
+  {
+    "path": "/tag/misticismo/",
+    "title": "Palestras sobre Misticismo",
+    "file": "tag/misticismo/index.html"
+  },
+  {
+    "path": "/tag/monada/",
+    "title": "Palestras sobre Mônada",
+    "file": "tag/monada/index.html"
+  },
+  {
+    "path": "/tag/neoplatonismo/",
+    "title": "Palestras sobre Neoplatonismo",
+    "file": "tag/neoplatonismo/index.html"
+  },
+  {
+    "path": "/tag/orientacao-espiritual/",
+    "title": "Palestras sobre Orientação espiritual",
+    "file": "tag/orientacao-espiritual/index.html"
+  },
+  {
+    "path": "/tag/perspectivas-sobre-a-morte/",
+    "title": "Palestras sobre Perspectivas sobre a morte",
+    "file": "tag/perspectivas-sobre-a-morte/index.html"
+  },
+  {
+    "path": "/tag/plenitude-do-ser/",
+    "title": "Palestras sobre Plenitude do ser",
+    "file": "tag/plenitude-do-ser/index.html"
+  },
+  {
+    "path": "/tag/ponte-interior/",
+    "title": "Palestras sobre Ponte interior",
+    "file": "tag/ponte-interior/index.html"
+  },
+  {
+    "path": "/tag/potencial-espiritual/",
+    "title": "Palestras sobre Potencial espiritual",
+    "file": "tag/potencial-espiritual/index.html"
+  },
+  {
+    "path": "/tag/prana-e-chi/",
+    "title": "Palestras sobre Prana e Chi",
+    "file": "tag/prana-e-chi/index.html"
+  },
+  {
+    "path": "/tag/praticas-espirituais/",
+    "title": "Palestras sobre Práticas Espirituais",
+    "file": "tag/praticas-espirituais/index.html"
+  },
+  {
+    "path": "/tag/praticas-introspectivas/",
+    "title": "Palestras sobre Práticas introspectivas",
+    "file": "tag/praticas-introspectivas/index.html"
+  },
+  {
+    "path": "/tag/proposito-de-vida/",
+    "title": "Palestras sobre Propósito de Vida",
+    "file": "tag/proposito-de-vida/index.html"
+  },
+  {
+    "path": "/tag/qual-o-metodo/",
+    "title": "Palestras sobre Qual o Método",
+    "file": "tag/qual-o-metodo/index.html"
+  },
+  {
+    "path": "/tag/realizacao-espiritual/",
+    "title": "Palestras sobre Realização espiritual",
+    "file": "tag/realizacao-espiritual/index.html"
+  },
+  {
+    "path": "/tag/reencarnacao/",
+    "title": "Palestras sobre Reencarnação",
+    "file": "tag/reencarnacao/index.html"
+  },
+  {
+    "path": "/tag/reflexao-interior/",
+    "title": "Palestras sobre Reflexão Interior",
+    "file": "tag/reflexao-interior/index.html"
+  },
+  {
+    "path": "/tag/reflexao/",
+    "title": "Palestras sobre Reflexão",
+    "file": "tag/reflexao/index.html"
+  },
+  {
+    "path": "/tag/reflexoes-espirituais/",
+    "title": "Palestras sobre Reflexões espirituais",
+    "file": "tag/reflexoes-espirituais/index.html"
+  },
+  {
+    "path": "/tag/religiosidade/",
+    "title": "Palestras sobre Religiosidade",
+    "file": "tag/religiosidade/index.html"
+  },
+  {
+    "path": "/tag/renascimento-espiritual/",
+    "title": "Palestras sobre Renascimento espiritual",
+    "file": "tag/renascimento-espiritual/index.html"
+  },
+  {
+    "path": "/tag/renuncia-e-entrega/",
+    "title": "Palestras sobre Renúncia e Entrega",
+    "file": "tag/renuncia-e-entrega/index.html"
+  },
+  {
+    "path": "/tag/rosacruz-aurea/",
+    "title": "Palestras sobre Rosacruz Áurea",
+    "file": "tag/rosacruz-aurea/index.html"
+  },
+  {
+    "path": "/tag/sabedoria-cosmica/",
+    "title": "Palestras sobre Sabedoria cósmica",
+    "file": "tag/sabedoria-cosmica/index.html"
+  },
+  {
+    "path": "/tag/sabedoria-espiritual/",
+    "title": "Palestras sobre Sabedoria espiritual",
+    "file": "tag/sabedoria-espiritual/index.html"
+  },
+  {
+    "path": "/tag/sagrado-e-profano/",
+    "title": "Palestras sobre Sagrado e Profano",
+    "file": "tag/sagrado-e-profano/index.html"
+  },
+  {
+    "path": "/tag/significado-da-existencia/",
+    "title": "Palestras sobre Significado da existência",
+    "file": "tag/significado-da-existencia/index.html"
+  },
+  {
+    "path": "/tag/significado-da-vida/",
+    "title": "Palestras sobre Significado da vida",
+    "file": "tag/significado-da-vida/index.html"
+  },
+  {
+    "path": "/tag/significado-do-existir/",
+    "title": "Palestras sobre Significado do existir",
+    "file": "tag/significado-do-existir/index.html"
+  },
+  {
+    "path": "/tag/silencio-interior/",
+    "title": "Palestras sobre Silêncio Interior",
+    "file": "tag/silencio-interior/index.html"
+  },
+  {
+    "path": "/tag/tecnologia-e-espiritualidade/",
+    "title": "Palestras sobre Tecnologia e Espiritualidade",
+    "file": "tag/tecnologia-e-espiritualidade/index.html"
+  },
+  {
+    "path": "/tag/teosofia/",
+    "title": "Palestras sobre Teosofia",
+    "file": "tag/teosofia/index.html"
+  },
+  {
+    "path": "/tag/transcendencia-do-eu/",
+    "title": "Palestras sobre Transcendência do Eu",
+    "file": "tag/transcendencia-do-eu/index.html"
+  },
+  {
+    "path": "/tag/transcendencia/",
+    "title": "Palestras sobre Transcendência",
+    "file": "tag/transcendencia/index.html"
+  },
+  {
+    "path": "/tag/transformacao-de-consciencia/",
+    "title": "Palestras sobre Transformação de consciência",
+    "file": "tag/transformacao-de-consciencia/index.html"
+  },
+  {
+    "path": "/tag/transformacao-espiritual/",
+    "title": "Palestras sobre Transformação Espiritual",
+    "file": "tag/transformacao-espiritual/index.html"
+  },
+  {
+    "path": "/tag/transformacao-interior/",
+    "title": "Palestras sobre Transformação Interior",
+    "file": "tag/transformacao-interior/index.html"
+  },
+  {
+    "path": "/tag/transformacao-pessoal/",
+    "title": "Palestras sobre Transformação pessoal",
+    "file": "tag/transformacao-pessoal/index.html"
+  },
+  {
+    "path": "/tag/transformacao/",
+    "title": "Palestras sobre Transformação",
+    "file": "tag/transformacao/index.html"
+  },
+  {
+    "path": "/tag/uniao-divina/",
+    "title": "Palestras sobre União Divina",
+    "file": "tag/uniao-divina/index.html"
+  },
+  {
+    "path": "/tag/unidade-com-o-universo/",
+    "title": "Palestras sobre Unidade com o Universo",
+    "file": "tag/unidade-com-o-universo/index.html"
+  },
+  {
+    "path": "/tag/vida-apos-a-morte/",
+    "title": "Palestras sobre Vida após a morte",
+    "file": "tag/vida-apos-a-morte/index.html"
   }
 ]

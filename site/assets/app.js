@@ -7,14 +7,15 @@ if (menuButton && navigation) {
   const closeMenu = (restoreFocus = false) => {
     navigation.classList.remove('is-open');
     menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.textContent = '☰ Menu';
+    if(navigation.matches('.elementor-nav-menu--dropdown')) navigation.setAttribute('aria-hidden','true');
     if (restoreFocus) menuButton.focus();
   };
+  if(navigation.matches('.elementor-nav-menu--dropdown')) closeMenu();
   menuButton.addEventListener('click', () => {
     const open = menuButton.getAttribute('aria-expanded') !== 'true';
     navigation.classList.toggle('is-open', open);
     menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.textContent = open ? '× Fechar' : '☰ Menu';
+    navigation.setAttribute('aria-hidden',String(!open));
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && navigation.classList.contains('is-open')) closeMenu(true);
@@ -24,9 +25,9 @@ if (menuButton && navigation) {
   });
   matchMedia('(min-width: 901px)').addEventListener('change', () => closeMenu());
 }
-const carousel = document.querySelector('[data-carousel]');
-if (carousel) {
-  const slides = [...carousel.querySelectorAll('[data-slide]')];
+for(const carousel of document.querySelectorAll('[data-carousel]')) {
+  const slides = [...carousel.querySelectorAll('.swiper-slide, [data-slide]')];
+  if(!slides.length) continue;
   const dots = [...carousel.querySelectorAll('[data-slide-to]')];
   let current = 0;
   const showSlide = index => {
@@ -35,9 +36,16 @@ if (carousel) {
     dots.forEach((dot, i) => dot.setAttribute('aria-pressed', String(i === current)));
   };
   carousel.querySelectorAll('[data-carousel-control]').forEach(control => { control.hidden = false; });
-  carousel.querySelector('[data-previous]').addEventListener('click', () => showSlide(current - 1));
-  carousel.querySelector('[data-next]').addEventListener('click', () => showSlide(current + 1));
+  carousel.querySelector('[data-previous]')?.addEventListener('click', () => showSlide(current - 1));
+  carousel.querySelector('[data-next]')?.addEventListener('click', () => showSlide(current + 1));
   dots.forEach(dot => dot.addEventListener('click', () => showSlide(Number(dot.dataset.slideTo))));
+  showSlide(0);
+  let start;
+  carousel.addEventListener('touchstart',event=>{start=event.touches[0].clientX;},{passive:true});
+  carousel.addEventListener('touchend',event=>{
+    const delta=event.changedTouches[0].clientX-start;
+    if(Math.abs(delta)>60)showSlide(current+(delta>0?-1:1));
+  });
   carousel.addEventListener('keydown', event => {
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       event.preventDefault(); showSlide(current + (event.key === 'ArrowLeft' ? -1 : 1));
@@ -53,10 +61,10 @@ for (const form of document.querySelectorAll('[data-filter-form]')) {
   const empty = container.querySelector('[data-empty]');
   const count = document.querySelector('[data-results-count]');
   const params = new URLSearchParams(location.search);
-  search.value = params.get('q') || '';
+  search.value = (params.get('q') || '').slice(0,200);
   if ([...category.options].some(option => option.value === params.get('filter'))) category.value = params.get('filter');
   const filter = (updateUrl = true) => {
-    const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+    const terms = normalize(search.value.slice(0,200)).split(/\s+/).filter(Boolean);
     let visible = 0;
     for (const card of cards) {
       const matches = terms.every(term => normalize(card.dataset.search).includes(term)) &&
@@ -83,13 +91,4 @@ for (const form of document.querySelectorAll('[data-filter-form]')) {
   });
   window.addEventListener('pageshow', () => filter(false));
   filter(false);
-}
-// The current program is a dated source snapshot; past meetings are clearly marked.
-for (const event of document.querySelectorAll('[data-event-end]')) {
-  if (Date.now() > Date.parse(event.dataset.eventEnd)) {
-    const status = event.querySelector('[data-event-status]');
-    if (status) status.textContent = 'Encontro realizado';
-    const link = event.querySelector('.button');
-    if (link) link.textContent = 'Consultar programação';
-  }
 }

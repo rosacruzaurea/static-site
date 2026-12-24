@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-if (!process.env.PLAYWRIGHT_MODULE || !process.env.CDP_URL) throw new Error('Set PLAYWRIGHT_MODULE and CDP_URL to existing authorized tooling.');
+if (!process.env.PLAYWRIGHT_MODULE || !(process.env.CDP_URL || process.env.BROWSER_EXECUTABLE)) throw new Error('Set PLAYWRIGHT_MODULE and CDP_URL to existing authorized tooling.');
 const {chromium} = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE));
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const site = path.join(root,'site');
@@ -26,7 +26,7 @@ const fulfill = async request => {
   if(!fs.existsSync(file)){failures.push('Missing local asset: '+url.pathname);await request.fulfill({status:404,body:''});return;}
   await request.fulfill({status:200,contentType:types[path.extname(file)]||'text/plain',body:fs.readFileSync(file)});
 };
-const browser=await chromium.connectOverCDP(process.env.CDP_URL,{timeout:20000});
+const browser=process.env.BROWSER_EXECUTABLE?await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE,chromiumSandbox:true}):await chromium.connectOverCDP(process.env.CDP_URL,{timeout:20000});
 const context=await browser.newContext({viewport:{width:1365,height:1100},locale:'pt-BR',timezoneId:'America/Sao_Paulo'});
 await context.route('**/*',fulfill);
 const page=await context.newPage();
@@ -89,7 +89,10 @@ try {
   check(await page.locator('.site-nav a,.site-footer a').evaluateAll((links,route)=>links.every(a=>!a.href.includes(route)),route),'Hidden page is absent from shared navigation/footer');
   await page.goto(base+'/');
   check(await page.locator(`a[href*="${route.slice(1)}"]`).count()===0,'Home has no link to services archive');
-  await page.getByRole('link',{name:'Ir para a biblioteca de palestras',exact:true}).click();
+  await page.setViewportSize({width:1365,height:900});
+  const cta=page.locator('main a[href="biblioteca-de-palestras/"]');
+  check((await cta.innerText()).toLowerCase().trim()==='ir para a biblioteca de palestras','CTA has expected text');
+  await cta.click({timeout:4500});
   check(new URL(page.url()).pathname==='/static-site/biblioteca-de-palestras/','Existing public library link is unchanged');
   const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}});
   await noJS.route('**/*',fulfill);

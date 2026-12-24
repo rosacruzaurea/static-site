@@ -1,0 +1,127 @@
+[
+  {
+    "from": "/localizador-enderecos/",
+    "to": "/enderecos/",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-agua-viva-brasilia/",
+    "to": "/enderecos/#brasilia",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-aurora-marilia/",
+    "to": "/enderecos/#marilia",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-fenix-lagoa-santa/",
+    "to": "/enderecos/#lagoa-santa",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-graal-patos-de-minas/",
+    "to": "/enderecos/#patos-de-minas",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-nova-luz-fortaleza/",
+    "to": "/enderecos/#fortaleza",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-pedra-angular-jarinu/",
+    "to": "/enderecos/#jarinu",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/centro-de-conferencias-o-novo-sol-rio-bonito/",
+    "to": "/enderecos/#rio-bonito",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/sao-paulo-sede-central/",
+    "to": "/enderecos/#sao-paulo",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/bauru/",
+    "to": "/enderecos/#bauru",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/belem/",
+    "to": "/enderecos/#belem",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/campinas/",
+    "to": "/enderecos/#campinas",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/cuiaba/",
+    "to": "/enderecos/#cuiaba",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/florianopolis/",
+    "to": "/enderecos/#florianopolis",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/goias-goiania/",
+    "to": "/enderecos/#goiania",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/juazeiro-do-norte/",
+    "to": "/enderecos/#juazeiro-do-norte",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/manaus/",
+    "to": "/enderecos/#manaus",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/natal/",
+    "to": "/enderecos/#natal",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/porto-alegre/",
+    "to": "/enderecos/#porto-alegre",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/ribeirao-preto/",
+    "to": "/enderecos/#ribeirao-preto",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/rio-de-janeiro/",
+    "to": "/enderecos/#rio-de-janeiro",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/santos/",
+    "to": "/enderecos/#santos",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/sao-jose-dos-campos-sp/",
+    "to": "/enderecos/#sao-jose-dos-campos",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/sorocaba-sp/",
+    "to": "/enderecos/#sorocaba",
+    "status": 301
+  },
+  {
+    "from": "/enderecos/vitoria/",
+    "to": "/enderecos/#vitoria",
+    "status": 301
+  }
+]
