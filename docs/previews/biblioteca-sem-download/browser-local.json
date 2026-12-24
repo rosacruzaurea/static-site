@@ -1,0 +1,23 @@
+[
+  {
+    "width": 390,
+    "js": true,
+    "readableSegments": 664,
+    "downloadControls": 0,
+    "search": "passed"
+  },
+  {
+    "width": 1365,
+    "js": true,
+    "readableSegments": 664,
+    "downloadControls": 0,
+    "search": "passed"
+  },
+  {
+    "width": 390,
+    "js": false,
+    "readableSegments": 664,
+    "downloadControls": 0,
+    "search": "not-applicable"
+  }
+]

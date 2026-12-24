@@ -17,4 +17,11 @@ test('unsafe search is data, no regex execution',()=>assert.equal(search(records
 test('phrases across segment boundary (synthetic)',()=>{const r=prepare([{id:'fiction',title:'',description:'',body:'',tags:[],speakers:['Pessoa de teste'],transcriptStatus:'reviewed',segments:[{startMs:0,endMs:1000,text:'estrela azul'},{startMs:1000,endMs:2000,text:'do horizonte'}]}]);assert(search(r,{q:'"azul do horizonte"'}).results[0].moments.length);assert.equal(search(r,{q:'estrela horizonte'}).results.length,1);});
 test('unreviewed text and unsafe source rejected',()=>{assert.throws(()=>verifyVideo({...v,source:'javascript:alert(1)'}));assert.throws(()=>verifyVideo({...v,thumbnail:'../../secret.txt'}));assert.throws(()=>verifyVideo({...v,transcript:{status:'pending-source',segments:[{text:'segredo'}]}}));assert.throws(()=>verifyVideo({...v,transcript:{...v.transcript,reviewVersion:null}}));assert.throws(()=>verifyVideo({...v,transcript:{...v.transcript,segments:[{startMs:0,endMs:1,text:'pessoa@example.test'}]}}));});
 test('all artifacts originate from sanitized source',()=>{const index=JSON.parse(fs.readFileSync(new URL('../site/assets/library-index.json',import.meta.url))).records.find(r=>r.id===v.id);assert.deepEqual(index.segments,v.transcript.segments);assert.equal(v.transcript.segments.length,664);for(const s of v.transcript.segments){assert(s.endMs>s.startMs);assert(!/\[música\]/.test(s.text));}const html=fs.readFileSync(new URL('../site'+v.path+'index.html',import.meta.url),'utf8');assert.equal((html.match(/data-start=/g)||[]).length,664);assert(!/<iframe|<video|<audio/.test(html));assert(html.includes('noindex,nofollow'));assert(html.includes('Revisão editorial')||html.includes('revisão editorial'));});
+test('no transcript export or download control',()=>{
+ const html=fs.readFileSync(new URL('../site'+v.path+'index.html',import.meta.url),'utf8');
+ assert(!/\sdownload(?:[\s=>])|Baixar transcri|href="[^"]+\.(?:srt|vtt)(?:[?#"])/i.test(html));
+ const dir=new URL('../site/assets/transcripts/',import.meta.url);
+ assert(!fs.existsSync(dir)||fs.readdirSync(dir).length===0,'no legacy transcript export in deploy output');
+ assert(html.includes('Ler transcrição revisada'));
+});
 console.log(checks,'library test groups passed');

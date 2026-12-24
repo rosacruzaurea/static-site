@@ -1,4 +1,4 @@
-import {videos,libraryPage,videoPage,agendaPage,writeIndex,writeTranscripts} from './library-page.mjs';
+import {videos,libraryPage,videoPage,agendaPage,writeIndex} from './library-page.mjs';
 import {metadata,sitemap} from './seo.mjs';
 import {render,extraRoutes,primary,discoverable,eventInfo} from './visual.mjs';
 import fs from 'node:fs';
@@ -91,7 +91,7 @@ function categoryLabel(key) { return {'autoconhecimento':'Autoconhecimento','con
  const r='/biblioteca-de-palestras/';page(r,'Biblioteca de Palestras','Pesquise textos, vídeos e trechos de palestras da Rosacruz Áurea por conteúdo, tema, participante e data.','',false,{custom:libraryPage(data,relative),styles:['library.css'],modules:['library-ui.mjs']});
 }
 for(const v of videos)page(v.path,v.title,v.summary,'',false,{custom:videoPage(v,relative),styles:['library.css'],modules:['lecture.mjs'],video:v});
-writeIndex(data,output);writeTranscripts(output);
+writeIndex(data,output);
 // Direct-URL collection: intentionally absent from shared navigation and landing pages.
 {
  const r='/biblioteca-de-servicos-e-conferencias/';

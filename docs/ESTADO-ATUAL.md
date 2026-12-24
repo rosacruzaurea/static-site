@@ -10,7 +10,7 @@
 
 [PR #8](https://github.com/rosacruzaurea/static-site/pull/8), branch `docs/biblioteca-integrada-plano-20261224`, permanece draft, sem merge autorizado. A autorização posterior ao plano v3 liberou a implementação de **uma palestra**, não o canal inteiro.
 
-[Escopo, procedência, privacidade, testes e pendências](BIBLIOTECA-PILOTO.md). A Biblioteca reúne 17 textos e duas gravações; a última, de 15/12/2026, tem página própria e 664 trechos desidentificados. Busca textual, filtros, transcrição HTML/VTT e links temporais. Agenda: retorno em 02/02/2027, terças às 20h de Brasília.
+[Escopo, procedência, privacidade, testes e pendências](BIBLIOTECA-PILOTO.md). A Biblioteca reúne 17 textos e duas gravações; a última, de 15/12/2026, tem página própria e 664 trechos desidentificados. Busca textual, filtros, transcrição HTML sem download e links temporais. Agenda: retorno em 02/02/2027, terças às 20h de Brasília.
 
 Pendente: reprodução incorporada, que requer cópia de mídia enviada ou biblioteca conectada autorizada devido à trilha musical; revisão editorial do Presidium; confirmação da grafia do palestrante principal. O vídeo atual abre no YouTube, não dentro do site. Nenhuma legenda original do YouTube foi alterada.
 
@@ -23,3 +23,7 @@ Sem configuração de CI específica do PR; verificações locais não equivalem
 ## Verificações desta etapa
 
 183 páginas, 7100 referências locais, 54 URLs de sitemap sem órfãs; 12 grupos de testes da busca/schema, 8 combinações Chrome locais e 8 públicas. Auditoria das quatro variantes públicas da transcrição antes do primeiro commit. Build de produção e verificação SEO passaram em worktree local separada, sem publicação desse modo; prévia permanece noindex. [Evidência pública](previews/biblioteca-piloto/http-public.json), [navegação](previews/biblioteca-piloto/browser-live.json).
+
+## Revisão em andamento: retirar download
+
+Atualização de 24/12: removidos controle de download, geração e arquivo VTT do candidato. Leitura e busca mantidas. Publicação desta revisão a verificar; as evidências e o artefato acima correspondem à versão anterior. Não reintroduzir exportações. A natureza pública permite cópia do texto; não prometer bloqueio técnico total.
