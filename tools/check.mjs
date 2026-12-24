@@ -34,14 +34,20 @@ for(const route of routes){
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/site.json'),'utf8'));
 assert(data.articles.every(a=>a.body.length>100&&a.videos.length>0),'article body/video migration');
 assert(data.events.length===2 && new Set(data.events.map(e=>e.day)).size===2,'December source: two distinct events');
-for(const file of ['index.html','palestras-ao-vivo/index.html','biblioteca-de-palestras/index.html']){
+for(const file of ['index.html']){
  const html=fs.readFileSync(path.join(site,file),'utf8');
  assert(!/@@EVENT|>Participe|data-event-end/.test(html),file+': no expired invitation or placeholder');
  for(const event of data.events){
-  const part=file.startsWith('biblioteca')?html.split('class="container rc-recordings"')[1]?.split('</section>')[0]:html.split('data-event-date="'+event.day+'"')[1]?.split('</a>')[0];
+  const part=html.split('data-event-date="'+event.day+'"')[1]?.split('</a>')[0];
   assert(part?.includes('datetime="'+event.day+'"') && part.includes(event.title) && part.includes('href="'+event.recording+'"'),file+': event title/date/video '+event.day);
  }
 }
+const library=JSON.parse(fs.readFileSync(path.join(site,'assets/library-index.json'),'utf8'));
+for(const event of data.events)assert(library.records.some(r=>r.format==='video'&&r.lectureDate===event.day&&r.source===event.recording),'recording preserved in unified library '+event.day);
+const agenda=fs.readFileSync(path.join(site,'palestras-ao-vivo/index.html'),'utf8');
+assert(agenda.includes('2 de fevereiro de 2027')&&agenda.includes('20h')&&agenda.includes('terças-feiras'),'approved return date/time');
+assert(!data.events.some(ev=>agenda.includes(ev.recording)),'past recordings are not upcoming events');
+assert(agenda.includes('youtube.com/@rosacruzaurea/streams'),'agenda uses official scheduled/live channel, not signup');
 assert(Object.values(data.units).every(u=>u.address && u.address.includes(u.cep) && u.address.includes(u.district)),'address presence');
 const unitPaths=Object.keys(data.units).sort();
 const mapped=routes.map(r=>r.path).filter(path=>/^\/enderecos\/[^/]+\/$/.test(path)).sort();

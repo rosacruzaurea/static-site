@@ -1,6 +1,6 @@
 # Biblioteca integrada: plano v3
 
-24/12/2026. **Proposta para discussão, não implementação aprovada.** Nenhum importador, índice de busca ou nova página foi implementado nesta etapa. Este documento não autoriza infraestrutura, contratação, automação ou publicação em produção.
+24/12/2026. **Plano v3 preservado como referência da rodada de discussão.** A autorização posterior liberou um piloto de uma palestra. Estado e limitações da execução em [BIBLIOTECA-PILOTO.md](BIBLIOTECA-PILOTO.md). As menções abaixo a “não implementar nesta etapa” pertencem à rodada anterior. Este documento não autoriza infraestrutura, contratação, automação ou publicação em produção.
 
 ## 1. Objetivo e diagnóstico
 

@@ -4,14 +4,18 @@
 
 ## Base integrada
 
-[PR #6](https://github.com/rosacruzaurea/static-site/pull/6) integrado em `04cb795c0bcfcd71bfa651c573dc7e5ed94d4f54`, com árvore idêntica ao candidato `7560747185c46489115c1b369ab3e9dc30f745c3`. Sem alteração funcional no merge.
+[PR #6](https://github.com/rosacruzaurea/static-site/pull/6) integrado em `04cb795c0bcfcd71bfa651c573dc7e5ed94d4f54`, com árvore idêntica ao candidato aprovado. Main e produção institucional não foram alteradas pelo piloto.
 
-Prévia: https://rosacruzaurea.github.io/static-site/ . Origem `preview-pages:/`, artefato `1522c0e6b3ba3e6fbb2b5fa1055a90c582d53d6b`. Os 305 arquivos do site correspondem ao candidato. Após merge, home, agenda, biblioteca e CSS visual conferidos por HTTP e igualdade de bytes. Validação anterior do mesmo candidato: 24 casos de navegador públicos e 24 locais; não repetidos sem delta funcional. Não há checks de CI no PR #6; não equivale a CI aprovada. Produção institucional e DNS não alterados.
+## PR #8: piloto em implementação e revisão
 
-## Próxima frente: apenas planejamento
+[PR #8](https://github.com/rosacruzaurea/static-site/pull/8), branch `docs/biblioteca-integrada-plano-20261224`, permanece draft, sem merge autorizado. A autorização posterior ao plano v3 liberou a implementação de **uma palestra**, não o canal inteiro.
 
-[Biblioteca integrada, busca e transcrições: plano v3](BIBLIOTECA-PLANO.md). Branch `docs/biblioteca-integrada-plano-20261224`, derivada da main integrada. Somente documentação, sem build ou mudanças em site/conteúdo/dependências/infraestrutura.
+[Escopo, procedência, privacidade, testes e pendências](BIBLIOTECA-PILOTO.md). A Biblioteca reúne 17 textos e duas gravações; a última, de 15/12/2026, tem página própria e 664 trechos desidentificados. Busca textual, filtros, transcrição HTML/VTT e links temporais. Agenda: retorno em 02/02/2027, terças às 20h de Brasília.
 
-Próxima ação: discutir decisões da seção 9 e revisar o plano. Não implementar ou ativar automações antes desse alinhamento. Retorno definido em 02/02/2027, às terças, às 20h de Brasília. Plano v3: transcrições públicas após revisão, sem busca privada; conteúdo longo sem Shorts/chamadas, snippets curtos, player carregado inicialmente sem autoplay e transcrição legível na página. Acesso humano ao Studio confirmado; amostra ainda não recebida. Nenhuma alteração de aplicação.
+Pendente: reprodução incorporada, que requer cópia de mídia enviada ou biblioteca conectada autorizada devido à trilha musical; revisão editorial do Presidium; confirmação da grafia do palestrante principal. O vídeo atual abre no YouTube, não dentro do site. Nenhuma legenda original do YouTube foi alterada.
 
-Este estado substitui indicações antigas de PR #6 aberto. Relatórios anteriores preservam verificações e contexto histórico, não são estado remoto atual.
+## Publicação da prévia
+
+URL: https://rosacruzaurea.github.io/static-site/ . Origem preservada: `preview-pages:/`, sem domínio próprio. Somente `site/` e `.nojekyll` podem entrar no artefato. O envio desta etapa ainda deve ser confirmado pela execução do Pages e por teste público; não confundir a versão anterior com o piloto.
+
+Sem configuração de CI específica do PR; verificações locais não equivalem a CI remota. Sem ativação de importação em lote, automações, alterações no YouTube/Pentagrama, DNS ou produção. Referência histórica das decisões: [plano v3](BIBLIOTECA-PLANO.md).

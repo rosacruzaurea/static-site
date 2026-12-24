@@ -1,7 +1,8 @@
 # Rosacruz Áurea · site estático
 
-[Estado atual: PR #6 integrado e próxima frente em planejamento](docs/ESTADO-ATUAL.md).
-[Biblioteca integrada: plano v3 para discussão, sem implementação](docs/BIBLIOTECA-PLANO.md).
+[Estado atual: PR #8, piloto da biblioteca em revisão](docs/ESTADO-ATUAL.md).
+[Biblioteca: piloto, transcrição desidentificada e limitações](docs/BIBLIOTECA-PILOTO.md).
+[Plano v3 e histórico das decisões](docs/BIBLIOTECA-PLANO.md).
 
 [Ingresso: destino e limites do cadastro](docs/INGRESSO.md).
 
@@ -27,9 +28,9 @@ Abra `http://127.0.0.1:4173/`. O servidor escuta exclusivamente em loopback. Enc
 
 - Home com três destaques, apresentação da Escola, programação de dezembro de 2026 e últimas palestras.
 - Sobre, Carta Aberta, palestras ao vivo, introdução ao minicurso e privacidade da versão de revisão.
-- Biblioteca com **17 artigos completos**, imagens locais, links aos vídeos originais e busca por texto/tema.
+- Biblioteca com **17 artigos completos e duas gravações**, uma delas com página piloto, transcrição desidentificada e busca temporal.
 - Diretório com **24 unidades**, seções de endereço, contato e horários e filtros por cidade/estado.
-- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **182 páginas de conteúdo e 25 encaminhamentos HTML**.
+- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **183 páginas de conteúdo e 25 encaminhamentos HTML**.
 - Menu móvel, carrossel manual, navegação por teclado, busca sem distinção de acentos e estados vazios.
 
 A coleta inicial foi feita em **19/10/2026**; as imagens de abertura foram recuperadas da auditoria de 18/10/2026. A lista de origem e hashes está em [docs/source-manifest.json](docs/source-manifest.json), e as rotas em [docs/routes.json](docs/routes.json).
@@ -47,6 +48,7 @@ Prévias históricas de outubro: [desktop](docs/previews/desktop.png), [celular]
 node tools/build.mjs
 node tools/check.mjs
 node tools/check-seo.mjs
+node tools/check-library.mjs
 ```
 
 O gerador usa somente bibliotecas nativas do Node e não consulta serviços externos. Ele atualiza o HTML versionado. Nenhum comando instala pacote, publica ou faz push. Ao excluir uma rota do conteúdo, também revisar o arquivo HTML antigo: o gerador intencionalmente não apaga arquivos.
