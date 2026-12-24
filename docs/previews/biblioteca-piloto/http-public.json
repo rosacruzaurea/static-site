@@ -1,0 +1,74 @@
+[
+  {
+    "path": "index.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "sha256": "52ffa21c12c040cce6d212c89f81aaeb8bdba13cbc9e908d8812af7cdf0ebd75"
+  },
+  {
+    "path": "biblioteca-de-palestras/index.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "sha256": "5d86edc535fbae56494bec86095ba4573c2fb6a193433a79f76b8a24dc594fbb"
+  },
+  {
+    "path": "biblioteca-de-palestras/pioneirismo-espiritual-meudbcvjk-k/index.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "sha256": "ec7e0142aac6322065f93a8b53eedc508d2526c933ebadcedf5d035585667352"
+  },
+  {
+    "path": "palestras-ao-vivo/index.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "sha256": "b8715a2802c1ad3641f2b717e00c5100813d2d55c13fdc8b16d9094d412273a7"
+  },
+  {
+    "path": "assets/library-ui.mjs",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "sha256": "9cc39620b264fa19f7e2ec434f9c4afa8fc674f5adae7114bd7b38ca715ec1e7"
+  },
+  {
+    "path": "assets/library-search.mjs",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "sha256": "3b116efa21b84f7b7643f373773908ac38aaae487c667f0252398a2f2251a115"
+  },
+  {
+    "path": "assets/lecture.mjs",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "sha256": "a859d58dc36d8ed97e8e827ee467c482aa0c3efe093a14fa10a72df0d2dd0f01"
+  },
+  {
+    "path": "assets/library.css",
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "sha256": "c53281f398139c36fedab777aec31b542068a30bd4d46f3c8dfc3ef754da095d"
+  },
+  {
+    "path": "assets/library-index.json",
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "sha256": "2d1b7ffff3ee1bf246a73ab31496ec6731dcb2dc0b62d49a17312953dab385d1"
+  },
+  {
+    "path": "assets/transcripts/MEUDBcVjK-k.vtt",
+    "status": 200,
+    "type": "text/vtt; charset=utf-8",
+    "sha256": "f0f79320164519267ca0cb31f1ccbe779807066db411ebe59e1bef38827b3a23"
+  },
+  {
+    "path": "robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+  },
+  {
+    "path": "sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "sha256": "c091d350e1821f011e1f4160f57b5bde9d9dbba1a12045218b94a5384b909a5b"
+  }
+]
