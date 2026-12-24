@@ -105,3 +105,19 @@ a.wp-block-button__link.rc-letter-download:is(:hover, :focus-visible, :active) {
 #rc-localizador-teste #rc-unit-list .rc-unit a:is([href^="mailto:"],[href^="tel:"]){color:#414521;text-decoration:underline;text-underline-offset:3px}
 #rc-unit-list .rc-city-link.rc-detail{text-decoration:none}
 html:has(#rc-unit-list){scroll-behavior:auto}
+/* Six navigation items keep a single desktop row; mobile spacing is unchanged. */
+@media(min-width:1025px){
+ #site-header .elementor-element-7a2640c8{--e-nav-menu-horizontal-menu-item-margin:9px}
+ #site-header .elementor-nav-menu--main .elementor-item{text-transform:uppercase}
+}
+@media(min-width:1025px){
+ #site-header .elementor-element-7b61dd9e{width:74%}
+ #site-header .elementor-element-28f167bb{width:26%}
+ #site-header .elementor-element-34bd6729{width:78px;max-width:78px;--container-widget-width:78px}
+ #site-header .elementor-element-34bd6729 img{width:46px}
+ #site-header .elementor-element-7a2640c8{width:calc(100% - 78px);max-width:calc(100% - 78px);--container-widget-width:calc(100% - 78px)}
+ #site-header .elementor-element-7a2640c8>.elementor-widget-container{margin:0}
+}
+@media(min-width:1025px) and (max-width:1200px){
+ #site-header .elementor-element-7a2640c8{--e-nav-menu-horizontal-menu-item-margin:5px}
+}

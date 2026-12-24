@@ -123,6 +123,7 @@ export function render(route,{data,e,relative,filterForm,categoryLabel,categorie
    data.units[key]?'href="'+relative(route,'/enderecos/')+'#'+data.units[key].id+'"':all)
  .replaceAll('href="https://rosacruzaurea.org.br"','href="'+relative(route,'/')+'"')
  .replace(/href="https:\/\/rosacruzaurea\.org\.br(\/[^"#?]*)"/g,(all,target)=>known.has(primary(target))?'href="'+relative(route,primary(target))+'"':all)
- .replaceAll('href="https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"','href="'+relative(route,'/autoconhecimento-e-espiritualidade/')+'"');
+ .replaceAll('href="https://conteudos.rosacruzaurea.org.br/autoconhecimento-e-espiritualidade"','href="'+relative(route,'/autoconhecimento-e-espiritualidade/')+'"')
+ .replaceAll('href="@signup"','href="'+e(data.signupUrl)+'"');
  return {markup,css:page.css,body:page.class,title:page.title};
 }

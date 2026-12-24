@@ -1,5 +1,7 @@
 # Rosacruz Áurea · site estático
 
+[Ingresso: destino e limites do cadastro](docs/INGRESSO.md).
+
 ## Revisão visual e SEO · 23/12/2026
 
 [Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). 182 páginas de revisão, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
