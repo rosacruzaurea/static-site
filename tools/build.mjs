@@ -1,3 +1,4 @@
+import {videos,libraryPage,videoPage,agendaPage,writeIndex} from './library-page.mjs';
 import {metadata,sitemap} from './seo.mjs';
 import {render,extraRoutes,primary,discoverable,eventInfo} from './visual.mjs';
 import fs from 'node:fs';
@@ -21,6 +22,7 @@ const categories = [...new Set(data.articles.flatMap(a=>a.categories))].sort();
 for (const category of categories) routes.add(`/category/${category}/`);
 for (const state of new Set(data.locations.map(l=>l.state))) if(state) routes.add(`/estados/${state}/`);
 extraRoutes.forEach(r=>routes.add(r));
+videos.forEach(v=>routes.add(v.path));
 const routeFiles = [];
 function relative(from, to) {
   const depth = from.split('/').filter(Boolean).length;
@@ -41,18 +43,18 @@ function nav(from) {
 function newsletter(from) { return `<section class="newsletter"><div class="wrap"><h2>Continue sua jornada</h2><p>Receba acesso gratuito ao minicurso, palestras e uma biblioteca de livros, vídeos, textos e áudios.</p>${button(from,data.signupUrl,'Acessar o canal oficial ↗')}<small>O cadastro é realizado no site oficial da Rosacruz Áurea.</small></div></section>`; }
 function footer(from) { return `<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><p class="footer-brand">Rosacruz Áurea</p><p>Uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.</p></div><div><h2>Conheça a Escola</h2><ul><li><a href="${relative(from,'/sobre/')}">Sobre a Rosacruz Áurea</a></li><li><a href="${relative(from,'/enderecos/')}">Encontre uma unidade</a></li><li><a href="${relative(from,'/carta-aberta-aos-buscadores-da-verdade/')}">Carta Aberta</a></li><li><a href="${relative(from,'/politica-de-privacidade/')}">Privacidade</a></li></ul></div><div><h2>Acompanhe</h2><ul>${data.social.map(s=>`<li><a href="${e(s.url)}">${e(s.name)} ↗</a></li>`).join('')}</ul></div></div><div class="footer-bottom"><span>Lectorium Rosicrucianum · Rosacruz Áurea</span><span>Conteúdo público consultado em 23/12/2026</span></div></div></footer>`; }
 function page(route, title, description, content, withNewsletter=true, extras={}) {
-  const view=render(route,{data,e,relative,filterForm,categoryLabel,categories,known:routes});
+  const view=render(route,{data,e,relative,filterForm,categoryLabel,categories,known:routes,custom:extras.custom});
   const canonical=primary(route);
   const include=discoverable(route);
   if(include)publicPaths.push(canonical);
   const aliasArticle=data.articles.find(a=>primary(a.path)===canonical);
-  const meta=metadata(route,aliasArticle?.title||title,aliasArticle?.excerpt||description,data,canonical,release&&include);
+  const meta=metadata(route,aliasArticle?.title||title,aliasArticle?.excerpt||description,data,canonical,release&&include,extras.video);
   const style=view?view.css:'styles.css';
   const layout=view?'<link rel="stylesheet" href="'+asset(route,'visual.css')+'">':'';
   const preload=route==='/'?'<link rel="preload" as="image" href="assets/desperte.jpg" fetchpriority="high">':'';
   const directory=route==='/enderecos/';
   if(directory)extras={styles:['leaflet/leaflet.css'],scripts:['leaflet/leaflet.js','directory.js']};
-  const html=`<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'${directory?' https://tile.openstreetmap.org':''}; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">${meta}${preload}<link rel="icon" href="${asset(route,'logo.png')}" type="image/png"><link rel="stylesheet" href="${asset(route,style)}">${layout}<script src="${asset(route,'app.js')}" defer></script>${(extras.styles||[]).map(name=>`<link rel="stylesheet" href="${asset(route,name)}">`).join('')}${(extras.scripts||[]).map(name=>`<script src="${asset(route,name)}" defer></script>`).join('')}</head><body class="${e(view?.body||'')}">${view ? view.markup : `${nav(route)}<main id="conteudo" tabindex="-1">${content}</main>${withNewsletter?newsletter(route):''}${footer(route)}`}</body></html>\n`;
+  const html=`<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'${directory?' https://tile.openstreetmap.org':''}; font-src 'self'; connect-src ${route==='/biblioteca-de-palestras/'?"'self'":"'none'"}; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">${meta}${preload}<link rel="icon" href="${asset(route,'logo.png')}" type="image/png"><link rel="stylesheet" href="${asset(route,style)}">${layout}<script src="${asset(route,'app.js')}" defer></script>${(extras.styles||[]).map(name=>`<link rel="stylesheet" href="${asset(route,name)}">`).join('')}${(extras.modules||[]).map(name=>`<script type="module" src="${asset(route,name)}"></script>`).join('')}${(extras.scripts||[]).map(name=>`<script src="${asset(route,name)}" defer></script>`).join('')}</head><body class="${e(view?.body||'')}">${view ? view.markup : `${nav(route)}<main id="conteudo" tabindex="-1">${content}</main>${withNewsletter?newsletter(route):''}${footer(route)}`}</body></html>\n`;
   const filename=path.join(output,route.replace(/^\//,''),'index.html');
   fs.mkdirSync(path.dirname(filename),{recursive:true});fs.writeFileSync(filename,html);
   routeFiles.push({path:route,title,file:path.relative(output,filename)});
@@ -86,8 +88,10 @@ function filterForm(target, noun, label, options) {
 }
 function categoryLabel(key) { return {'autoconhecimento':'Autoconhecimento','consciencia':'Consciência','espiritualidade':'Espiritualidade','esoterismo':'Esoterismo','harmonia':'Harmonia','vida':'Vida'}[key] || key; }
 {
- const r='/biblioteca-de-palestras/';page(r,'Biblioteca de Palestras','Assista às gravações recentes da Rosacruz Áurea e leia os textos das palestras sobre autoconhecimento, consciência e espiritualidade.',heading(r,'Biblioteca de Palestras','Um acervo para aprofundar sua pesquisa e encontrar novas perspectivas sobre a vida.')+`<section class="section"><div class="wrap">${filterForm('biblioteca','palestras','Tema',categories.map(c=>[c,categoryLabel(c)]))}<p class="results-count" data-results-count aria-live="polite">${data.articles.length} palestras</p><div class="cards" id="biblioteca">${data.articles.map(a=>articleCard(r,a,true)).join('')}<div class="empty-state" data-empty hidden><h2>Nenhuma palestra encontrada</h2><p>Experimente outra palavra ou limpe os filtros.</p></div></div></div></section>`);
+ const r='/biblioteca-de-palestras/';page(r,'Biblioteca de Palestras','Pesquise textos, vídeos e trechos de palestras da Rosacruz Áurea por conteúdo, tema, participante e data.','',false,{custom:libraryPage(data,relative),styles:['library.css'],modules:['library-ui.mjs']});
 }
+for(const v of videos)page(v.path,v.title,v.summary,'',false,{custom:videoPage(v,relative),styles:['library.css'],modules:['lecture.mjs'],video:v});
+writeIndex(data,output);
 // Direct-URL collection: intentionally absent from shared navigation and landing pages.
 {
  const r='/biblioteca-de-servicos-e-conferencias/';
@@ -114,7 +118,7 @@ function locationCard(r,location,filter=false) {
  const r='/carta-aberta-aos-buscadores-da-verdade/';page(r,'Carta Aberta aos Buscadores da Verdade',data.letter.subtitle,`<section class="section"><article class="wrap prose letter"><header class="letter-head"><img src="${asset(r,'logo.png')}" alt="Símbolo da Escola" width="100" height="100"><p class="eyebrow">Lectorium Rosicrucianum<br>Direção Espiritual Internacional</p><p class="date">${e(data.letter.date)}</p><h1>Carta Aberta</h1><p class="subtitle">${e(data.letter.subtitle)}</p></header>${localize(data.letter.body,r)}<div class="section-action">${button(r,data.letter.pdf,'Baixar carta em PDF ↗','button-outline')}</div></article></section>`);
 }
 {
- const r='/palestras-ao-vivo/';page(r,'Palestras ao vivo','Conheça a programação e participe dos encontros da Rosacruz Áurea.',heading(r,'Palestras ao vivo','Encontros sobre autoconhecimento, espiritualidade e transformação da consciência.')+`<section class="section"><div class="wrap"><div class="section-heading"><p class="eyebrow">Palestras realizadas</p><h2>Ciclo de dezembro de 2026</h2></div>${eventCards(r)}<p class="source-note">Para conhecer os próximos encontros, consulte o canal oficial da Escola.</p><div class="section-action">${button(r,data.signupUrl,'Consultar próximos encontros ↗')}</div></div></section>`);
+ const r='/palestras-ao-vivo/';page(r,'Palestras ao vivo','Palestras às terças-feiras, às 20h de Brasília. Retorno em 2 de fevereiro de 2027.','',false,{custom:agendaPage(relative),styles:['library.css']});
 }
 {
  const r='/autoconhecimento-e-espiritualidade/';page(r,'Autoconhecimento e espiritualidade','Conteúdo gratuito sobre espiritualidade e autoconhecimento.',heading(r,'Autoconhecimento e espiritualidade','Um convite à descoberta e à transformação interior.')+`<section class="section"><div class="wrap prose"><h2>Você busca o sentido da vida e pressente que existe algo superior?</h2><p>Após experiências religiosas, místicas ou esotéricas, ainda sente falta de algo?</p><p>A Rosacruz Áurea oferece gratuitamente para você um minicurso, palestras e uma biblioteca de livros digitais que contribuirão para seu progresso espiritual, seja você iniciante ou experiente.</p><p>O acesso é solicitado no canal oficial da Escola, onde você pode conhecer as condições do cadastro e escolher se deseja receber comunicações.</p>${button(r,data.signupUrl,'Quero meu acesso gratuito ↗')}<p class="source-note">Nenhum dado de cadastro é coletado nesta versão de revisão. O link leva ao site oficial.</p></div></section>`,false);
@@ -165,6 +169,6 @@ if(!release)fs.writeFileSync(path.join(root,'docs/redirects-addresses.json'),JSO
   Object.entries(redirects).map(([from,to])=>({from,to,status:301})),null,2)+'\n');
 fs.writeFileSync(path.join(output,'sitemap.xml'),sitemap(publicPaths));
 fs.writeFileSync(path.join(output,'robots.txt'),release?'User-agent: *\nAllow: /\nSitemap: https://rosacruzaurea.org.br/sitemap.xml\n':'User-agent: *\nDisallow: /\n');
-fs.writeFileSync(path.join(output,'_headers'),`/*\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n${release?"":"  X-Robots-Tag: noindex, nofollow\n"}`);
+fs.writeFileSync(path.join(output,'_headers'),`/*\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n${release?"":"  X-Robots-Tag: noindex, nofollow\n"}`);
 if(!release)fs.writeFileSync(path.join(root,'docs/routes.json'),JSON.stringify(routeFiles,null,2)+'\n');
 console.log(`Generated ${routeFiles.length} static HTML pages. No runtime dependencies.`);

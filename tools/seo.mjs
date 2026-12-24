@@ -10,7 +10,7 @@ const institution = 'Lectorium Rosicrucianum';
 const organization = {
  '@type':'Organization',...id('organization'),name:institution,alternateName:brand,url:base+'/'
 };
-export function metadata(path, title, description, data, canonical, indexable) {
+export function metadata(path, title, description, data, canonical, indexable, video=null) {
  const article = data.articles.find(a => primary(a.path)===canonical);
  const home = canonical==='/';
  const name = plain(title);
@@ -18,11 +18,11 @@ export function metadata(path, title, description, data, canonical, indexable) {
  const desc = plain(description || name);
  const link = url(canonical);
  const uploads='https://s.criacaostatic.cc/rosacruzaureas405hqj4/uploads/';
- const image = article ? article.imageSource : uploads+'2020/10/desperte-slider.jpg';
- const parent = article ? ['/biblioteca-de-palestras/','Biblioteca de Palestras'] :
+ const image = video ? url('/'+video.thumbnail) : article ? article.imageSource : uploads+'2020/10/desperte-slider.jpg';
+ const parent = (article||video) ? ['/biblioteca-de-palestras/','Biblioteca de Palestras'] :
   /^\/(estados|categoria_endereco)\//.test(path) ? ['/enderecos/','Endereços'] :
   /^\/(category|tag|author)\//.test(path) ? ['/biblioteca-de-palestras/','Biblioteca de Palestras'] : null;
- const kind = home ? 'WebPage' : path==='/sobre/' ? 'AboutPage' :
+ const kind = video ? 'WebPage' : home ? 'WebPage' : path==='/sobre/' ? 'AboutPage' :
    (/^\/(category|tag|author|biblioteca-de-palestras|estados|categoria_endereco|enderecos)\//.test(path) ? 'CollectionPage' : 'WebPage');
  const page = {'@type':kind,'@id':link+'#page',url:link,name:full,description:desc,inLanguage:'pt-BR',isPartOf:id('site'),author:id('organization'),publisher:id('organization')};
  if(kind==='AboutPage'){
@@ -42,6 +42,13 @@ export function metadata(path, title, description, data, canonical, indexable) {
  if(article){
   graph.push({'@type':'Article','@id':link+'#article',mainEntityOfPage:{'@id':page['@id']},headline:plain(article.title),description:desc,image:[image],inLanguage:'pt-BR',author:organization,publisher:id('organization'),
    ...(article.publishedAt?{datePublished:article.publishedAt}:{}),...(article.modifiedAt?{dateModified:article.modifiedAt}:{})});
+ }
+ if(video){
+  page.primaryImageOfPage={'@type':'ImageObject',url:image};
+  page.keywords=video.tags.join(', ');
+  page.about={'@type':'CreativeWork',name:video.title,url:video.source};
+  // No VideoObject/embedUrl/SeekToAction until playback and publication metadata are verified.
+  if(video.transcript.status==='reviewed')page.hasPart={'@type':'CreativeWork','@id':link+'#transcricao',name:'Transcrição desidentificada: '+video.title,inLanguage:'pt-BR',url:link+'#transcricao'};
  }
  if(path==='/enderecos/'){
   const places=Object.values(data.units).map(u=>({

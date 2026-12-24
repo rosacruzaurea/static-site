@@ -87,15 +87,15 @@ function recentRecordings(events,e){
  });
  return `<section class="container rc-recordings" aria-labelledby="videos-recentes"><h2 id="videos-recentes">Palestras em vídeo</h2>${links.join('')}<a class="rc-channel" href="https://www.youtube.com/@rosacruzaurea/streams">Ver mais palestras no YouTube ↗</a></section><h2 class="container rc-reading" id="palestras-em-texto">Palestras em texto</h2>`;
 }
-export function render(route,{data,e,relative,filterForm,categoryLabel,categories,known}){
+export function render(route,{data,e,relative,filterForm,categoryLabel,categories,known,custom}){
  const path=primary(route);
- const page=pages[path]||(['category','estados','categoria_endereco','tag','author'].includes(group(path))?archive(path,data,e):null);
+ const page=custom?{...pages['/biblioteca-de-palestras/'],html:custom}:pages[path]||(['category','estados','categoria_endereco','tag','author'].includes(group(path))?archive(path,data,e):null);
  if(!page)return null;
  let main=page.html||read(page.template);
  if(path==='/'){
   main=main.replace(/@@EVENT:([0-9-]+)@@/g,(_,day)=>eventSlide(data.events.find(event=>event.day===day),e));
  }
- if(path==='/biblioteca-de-palestras/'){
+ if(path==='/biblioteca-de-palestras/'&&!custom){
   main=main.replace('</header>','</header>'+recentRecordings(data.events,e));
   main=main.replace('@@SEARCH@@',filterForm('main','textos','Tema',categories.map(k=>[k,categoryLabel(k)]))+'<span data-results-count aria-live="polite"></span>')
    .replace(cards,block=>{
