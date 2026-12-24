@@ -10,8 +10,8 @@ Prévia: https://rosacruzaurea.github.io/static-site/ . Origem `preview-pages:/`
 
 ## Próxima frente: apenas planejamento
 
-[Biblioteca integrada, busca e transcrições: plano v2](BIBLIOTECA-PLANO.md). Branch `docs/biblioteca-integrada-plano-20261224`, derivada da main integrada. Somente documentação, sem build ou mudanças em site/conteúdo/dependências/infraestrutura.
+[Biblioteca integrada, busca e transcrições: plano v3](BIBLIOTECA-PLANO.md). Branch `docs/biblioteca-integrada-plano-20261224`, derivada da main integrada. Somente documentação, sem build ou mudanças em site/conteúdo/dependências/infraestrutura.
 
-Próxima ação: discutir decisões da seção 9 e revisar o plano. Não implementar ou ativar automações antes desse alinhamento. Retorno definido em 02/02/2027, às terças; horário pendente. Plano v2: transcrições públicas após revisão, sem busca privada; conteúdo longo sem Shorts/chamadas, snippets curtos e player no site. Nenhuma alteração de aplicação.
+Próxima ação: discutir decisões da seção 9 e revisar o plano. Não implementar ou ativar automações antes desse alinhamento. Retorno definido em 02/02/2027, às terças, às 20h de Brasília. Plano v3: transcrições públicas após revisão, sem busca privada; conteúdo longo sem Shorts/chamadas, snippets curtos, player carregado inicialmente sem autoplay e transcrição legível na página. Acesso humano ao Studio confirmado; amostra ainda não recebida. Nenhuma alteração de aplicação.
 
 Este estado substitui indicações antigas de PR #6 aberto. Relatórios anteriores preservam verificações e contexto histórico, não são estado remoto atual.

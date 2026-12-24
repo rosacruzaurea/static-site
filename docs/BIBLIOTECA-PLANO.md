@@ -1,10 +1,10 @@
-# Biblioteca integrada: plano v2
+# Biblioteca integrada: plano v3
 
 24/12/2026. **Proposta para discussão, não implementação aprovada.** Nenhum importador, índice de busca ou nova página foi implementado nesta etapa. Este documento não autoriza infraestrutura, contratação, automação ou publicação em produção.
 
 ## 1. Objetivo e diagnóstico
 
-Uma biblioteca pesquisável de textos e vídeos da Escola, com assuntos, palestrantes, datas e links para o momento em que um tema é tratado. Escopo definido: conteúdo longo, sem Shorts nem chamadas; transcrições públicas após revisão e remoção de dados sensíveis; frases curtas nos resultados; reprodução dentro do site; sem busca privada nesta fase. Permanecem pendentes acesso às legendas, revisão final de publicação/privacidade, horário da agenda e detalhes de operação.
+Uma biblioteca pesquisável de textos e vídeos da Escola, com assuntos, palestrantes, datas e links para o momento em que um tema é tratado. Escopo definido: conteúdo longo, sem Shorts nem chamadas; transcrições públicas após revisão e remoção de dados sensíveis; frases curtas nos resultados; reprodução dentro do site; sem busca privada nesta fase. Carregamento inicial do player e transcrição legível na página foram escolhidos. Há disponibilidade humana de acesso ao Studio informada, ainda sem exportação testada. Permanecem a validação de uma amostra de legendas, verificações técnicas de publicação/privacidade e detalhes de operação.
 
 A base integrada no PR #6 contém 17 artigos e duas gravações destacadas em `content/site.json`. Isso não é o inventário do canal. A consulta inicial à aba de transmissões trouxe 30 gravações anteriores, não todos os vídeos/Shorts/playlists. A próxima etapa exige inventário paginado e reconciliação por ID.
 
@@ -15,7 +15,7 @@ O diferencial aqui é uma busca transversal e controlada do acervo da Escola: ar
 ## 2. Navegação, consolidação e datas
 
 - **Biblioteca:** listagem única com textos e gravações atuais, depois os vídeos públicos de conteúdo longo do canal confirmado. Excluir Shorts e chamadas independentemente da duração. Conteúdo ambíguo segue para triagem editorial; não definir um corte arbitrário de minutos para decidir o que é palestra. Filtros por formato, tema, palestrante, período e disponibilidade de busca na fala.
-- **Palestras ao vivo:** próximas transmissões e encontros em andamento. Retorno definido para **02/02/2027, terça-feira**, com palestras às terças-feiras; horário e fuso ainda não confirmados. Antes do retorno, aviso proposto: “Nossas palestras retornam em 2 de fevereiro de 2027, às terças-feiras.” A recorrência não cria títulos, links ou vídeos fictícios; listar somente agendamentos confirmados. Depois dessa data, retirar o aviso de retorno vencido e mostrar a programação efetiva ou a informação semanal. Gravação disponível entra no acervo pelo mesmo ID, sem duplicação.
+- **Palestras ao vivo:** próximas transmissões e encontros em andamento. Retorno definido para **02/02/2027, terça-feira**, com palestras às terças-feiras, sempre às **20h, horário de Brasília**. Representar o fuso por `America/Sao_Paulo`. Antes do retorno, aviso proposto: “Nossas palestras retornam em 2 de fevereiro de 2027. Encontros às terças-feiras, às 20h, horário de Brasília.” A recorrência não cria títulos, links ou vídeos fictícios; listar somente agendamentos confirmados. Depois dessa data, retirar o aviso de retorno vencido e mostrar a programação efetiva ou a informação semanal. Gravação disponível entra no acervo pelo mesmo ID, sem duplicação.
 - **Ingresso:** cadastro externo atual, sem nova coleta.
 - Biblioteca de Serviços e Conferências permanece fora desta busca. Seu conteúdo tem fluxo editorial próprio de livros e indexação no Pentagrama, conforme orientação recebida; este plano não audita essa indexação nem altera o site Pentagrama. Preservar a rota existente, sem nova indexação privada ou fusão de acervos.
 - Preservar URLs atuais de textos, categorias, tags e marcadores; qualquer substituição exige migração explícita.
@@ -87,7 +87,7 @@ Não reter consultas associadas a visitantes por padrão. Busca local reduz nece
 
 **Decisão:** assistir dentro do site. Proposta de página de exibição dedicada por vídeo, player proeminente próximo do início, descrição e datas; artigo futuro e transcrição abaixo. Se o artigo dominar a página e o vídeo se tornar acessório, ela pode não ser elegível como página de vídeo; preservar a jornada de assistir como principal [S5].
 
-Para associar o conteúdo falado à página do site, recomendar transcrição revisada no **HTML público**, acessível às pessoas, por exemplo em seção recolhível “Ler transcrição”, sem buscá-la apenas após clique. Manter o artigo editorial distinguível da transcrição. Esse formato visual ainda deve ser confirmado; não significa que já foi implementado.
+**Formato aprovado para o plano:** transcrição revisada no HTML público da própria página, acessível às pessoas em seção recolhível “Ler transcrição”, sem buscá-la apenas após clique. Manter artigo editorial e transcrição distinguíveis. A decisão não significa que já foi implementada.
 
 Só guardar SRT no GitHub ou um índice em JSON não garante que o Google associe todo o texto à página do vídeo. Arquivos podem ser descobertos separadamente; o alvo de SEO é a página do site, com conteúdo público legível, URL própria e canonical coerente. Não mostrar texto exclusivamente a robôs nem publicar conteúdo omitido em JSON-LD.
 
@@ -99,7 +99,7 @@ Incorporar um player cria comunicação do navegador com YouTube/Google: ao carr
 
 Recomendação: `youtube-nocookie.com` (modo de privacidade aprimorada), sem autoplay, mínimo de recursos externos, e política de privacidade atualizada. O YouTube documenta limites à personalização nesse modo [S10]; **não promete ausência de conexão, coleta ou tratamento de dados**. Verificar no navegador as requisições e armazenamento antes/depois de reproduzir, requisitos aplicáveis de transparência/consentimento e responsáveis pela política. Não declarar conformidade legal integral apenas pelo domínio nocookie.
 
-A opção mais restritiva é só inserir o player após uma ação/consentimento válido, mas ela pode limitar a descoberta de vídeo pelo Google: a documentação orienta não depender de clique para carregá-lo [S5]. Essa tensão exige decisão explícita após a revisão de privacidade. Não contornar consentimento ou criar comportamento especial só para robôs em nome do SEO.
+**Decisão de produto:** priorizar SEO e carregar o player junto com a página individual, sem exigir clique para inseri-lo. Carregamento automático não significa reprodução automática: manter autoplay desativado. Não carregar todos os players na listagem da biblioteca. Permanece a revisão dos requisitos aplicáveis de privacidade e transparência; a escolha não autoriza contornar eventual exigência legal de consentimento ou criar comportamento diferente só para robôs. A documentação do Google orienta não depender de clique para descobrir o vídeo [S5].
 
 O site atual bloqueia frames/serviços remotos por padrão. Na implementação, a CSP e a política de referências precisarão de ajuste mínimo para os domínios do player realmente necessários, preservando os demais controles. O YouTube exige identificação da origem por Referer e informa erro 153 quando ela falta [S10]; não resolver isso liberando origens indiscriminadamente. Testar vídeos sem permissão de incorporação/restritos, falha do player, link alternativo para YouTube e salto temporal.
 
@@ -131,15 +131,14 @@ Aceite mínimo: URLs antigas preservadas; nenhum palestrante/data/artigo inventa
 
 ## 9. Decisões registradas e pendências
 
-**Definido nesta versão:** conteúdo longo, sem Shorts/chamadas; transcrições públicas após limpeza e revisão; frases curtas nos resultados; sem busca privada; serviços/conferências fora deste índice e com fluxo próprio no Pentagrama; reprodução dentro do site; curadoria por instância editorial designada; retorno em 02/02/2027 e palestras às terças. Dados originais sensíveis não são autorizados para publicação por essa decisão.
+**Definido nesta versão:** conteúdo longo, sem Shorts/chamadas; transcrições públicas após limpeza e revisão; frases curtas nos resultados; sem busca privada; serviços/conferências fora deste índice e com fluxo próprio no Pentagrama; reprodução dentro do site; curadoria por instância editorial designada; retorno em 02/02/2027 e palestras às terças, às 20h de Brasília; player carregado inicialmente, sem autoplay; seção pública “Ler transcrição” aprovada. Dados originais sensíveis não são autorizados para publicação por essa decisão.
 
-**Para fechar o plano:**
+**Próximos pontos de validação:**
 
-1. Confirmar acesso de exportação às legendas do canal e quem entregará/revisará os arquivos. Sem credenciais em chat; usar conexão autorizada quando necessária. Teste pequeno antes do lote.
-2. Confirmar a proposta de transcrição pública legível na página, em seção recolhível, para servir à busca externa e à acessibilidade.
-3. Definir horário e fuso das terças; não reutilizar horário de ciclos antigos por inferência.
-4. Escolher carregamento inicial do player versus bloqueio até consentimento, após revisão dos dados enviados/política aplicável; prioridade SEO não elimina essa revisão.
-5. Validar na revisão editorial a regra de recência/data da palestra e fontes dos palestrantes. Atualização diária segue proposta, sem agendamento ativo.
+1. Receber uma amostra de legenda exportada por quem tem acesso ao YouTube Studio, com URL/ID do vídeo. A disponibilidade desse acesso foi confirmada pela equipe; a conexão da sessão, o formato exportado e a cobertura de legendas ainda não foram testados. Não pedir credenciais em chat.
+2. Validar formato, timestamps, qualidade do português e revisão de dados sensíveis antes de planejar o lote. A amostra não comprova a qualidade/cobertura do canal inteiro.
+3. Na etapa técnica autorizada, verificar o player escolhido, requisições/armazenamento e política de privacidade, sem reabrir por preferência a decisão de carregamento inicial.
+4. Validar na revisão editorial a regra de recência/data da palestra e fontes dos palestrantes. Atualização diária segue proposta, sem agendamento ativo.
 
 Revisão documental apenas. A aprovação destas decisões não equivale à implementação, merge do PR #8, autorização de produção ou alteração do Pentagrama/YouTube.
 
