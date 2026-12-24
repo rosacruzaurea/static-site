@@ -1,10 +1,10 @@
-# Biblioteca integrada: plano v1
+# Biblioteca integrada: plano v2
 
-24/12/2026. **Proposta para discussão, não implementação aprovada.** Nenhum importador, índice privado, serviço de busca ou nova página foi implementado nesta etapa. Este documento não autoriza infraestrutura, contratação, automação ou publicação em produção.
+24/12/2026. **Proposta para discussão, não implementação aprovada.** Nenhum importador, índice de busca ou nova página foi implementado nesta etapa. Este documento não autoriza infraestrutura, contratação, automação ou publicação em produção.
 
 ## 1. Objetivo e diagnóstico
 
-Uma biblioteca pesquisável de textos e vídeos da Escola, com assuntos, palestrantes, datas e links para o momento em que um tema é tratado. A direção é consistente; faltam decisões sobre universo do acervo, privacidade das transcrições, reprodução, datas e operação.
+Uma biblioteca pesquisável de textos e vídeos da Escola, com assuntos, palestrantes, datas e links para o momento em que um tema é tratado. Escopo definido: conteúdo longo, sem Shorts nem chamadas; transcrições públicas após revisão e remoção de dados sensíveis; frases curtas nos resultados; reprodução dentro do site; sem busca privada nesta fase. Permanecem pendentes acesso às legendas, revisão final de publicação/privacidade, horário da agenda e detalhes de operação.
 
 A base integrada no PR #6 contém 17 artigos e duas gravações destacadas em `content/site.json`. Isso não é o inventário do canal. A consulta inicial à aba de transmissões trouxe 30 gravações anteriores, não todos os vídeos/Shorts/playlists. A próxima etapa exige inventário paginado e reconciliação por ID.
 
@@ -14,10 +14,10 @@ O diferencial aqui é uma busca transversal e controlada do acervo da Escola: ar
 
 ## 2. Navegação, consolidação e datas
 
-- **Biblioteca:** listagem única com textos e gravações atuais, depois todos os vídeos do escopo público confirmado. Filtros por formato, tema, palestrante, período e disponibilidade de busca na fala.
-- **Palestras ao vivo:** próximas transmissões e encontros em andamento. A gravação disponível passa ao acervo pelo mesmo ID, sem duplicação. Se não houver próximo evento, informar retorno confirmado. Enquanto faltar a data, proposta sujeita a aceite: “A nova programação será divulgada em breve”. Não inferir retorno pela periodicidade anterior.
+- **Biblioteca:** listagem única com textos e gravações atuais, depois os vídeos públicos de conteúdo longo do canal confirmado. Excluir Shorts e chamadas independentemente da duração. Conteúdo ambíguo segue para triagem editorial; não definir um corte arbitrário de minutos para decidir o que é palestra. Filtros por formato, tema, palestrante, período e disponibilidade de busca na fala.
+- **Palestras ao vivo:** próximas transmissões e encontros em andamento. Retorno definido para **02/02/2027, terça-feira**, com palestras às terças-feiras; horário e fuso ainda não confirmados. Antes do retorno, aviso proposto: “Nossas palestras retornam em 2 de fevereiro de 2027, às terças-feiras.” A recorrência não cria títulos, links ou vídeos fictícios; listar somente agendamentos confirmados. Depois dessa data, retirar o aviso de retorno vencido e mostrar a programação efetiva ou a informação semanal. Gravação disponível entra no acervo pelo mesmo ID, sem duplicação.
 - **Ingresso:** cadastro externo atual, sem nova coleta.
-- Biblioteca de Serviços e Conferências tem escopo próprio e rota direta. Não fundir automaticamente esse acervo nem expor conteúdo restrito.
+- Biblioteca de Serviços e Conferências permanece fora desta busca. Seu conteúdo tem fluxo editorial próprio de livros e indexação no Pentagrama, conforme orientação recebida; este plano não audita essa indexação nem altera o site Pentagrama. Preservar a rota existente, sem nova indexação privada ou fusão de acervos.
 - Preservar URLs atuais de textos, categorias, tags e marcadores; qualquer substituição exige migração explícita.
 
 **Ordenação:** mais recentes primeiro, inclusive com filtros. Oferecer “mais antigos” e “relevância” como alternativas explícitas. Em busca, ordenar os melhores trechos dentro de cada vídeo, respeitando a ordenação escolhida para as entradas.
@@ -31,7 +31,7 @@ Uma entrada por `channelId + videoId`, com URL estável mesmo após mudança de 
 Campos públicos propostos:
 
 - Identificadores, URL do vídeo, URL local canônica, idioma, duração, formato, miniatura e playlists/séries.
-- Título e descrição originais preservados; título/resumo editorial em campos separados, com origem e revisão.
+- Título e descrição de origem, com procedência e revisão. Apenas a versão aprovada e sem dados sensíveis pode ser publicada; preservar originais necessários em área restrita, não no Git público. Título/resumo editorial em campos separados, sem sobrescrita automática da curadoria.
 - Datas distintas de realização, publicação, atualização e conferência, com fonte, precisão e fuso quando houver horário.
 - Palestrante(s) com ID estável, aliases confirmados e procedência. “Não informado” quando desconhecido; não identificar por rosto/voz nem confundir canal, autor do artigo e palestrante.
 - Tags originais disponíveis e tags editoriais separadas. Vocabulário controlado e aliases para evitar fragmentação; preservar termos originais. Sugestões automáticas passam por revisão, especialmente relações doutrinárias.
@@ -48,78 +48,100 @@ Não gerar artigos/transcrições nesta etapa. Artigos futuros seguem fontes, in
 - Termos e frases, sem distinção de acentos/maiúsculas; erros comuns e aliases controlados. Não presumir equivalência entre conceitos espirituais diferentes.
 - Filtros combináveis: formato, palestrante, assunto, intervalo de realização, intervalo de publicação, idioma, série e cobertura de transcrição. Datas por controles explícitos, em formato brasileiro, não apenas texto livre.
 - Resultados agrupados por entrada, indicando correspondência em título, descrição, artigo, tag, palestrante ou fala. Um vídeo com muitas ocorrências não domina toda a página.
-- Ocorrências com horário e “Assistir a partir deste ponto”. Trecho literal somente se aprovado; padrão mais restritivo: título público + timestamp + indicação de correspondência, sem transcrição literal.
-- Paginação, contagem, filtros visíveis/removíveis e estado vazio útil. Cobertura do acervo e indisponibilidade do serviço claramente sinalizadas. Navegação por teclado, leitor de tela e celular integram o aceite.
+- Ocorrências com horário e “Assistir a partir deste ponto”. Frase curta permitida, exclusivamente da transcrição revisada e liberada, com contexto suficiente para não alterar o sentido. Nunca retornar texto bruto ou trecho omitido por privacidade.
+- Paginação, contagem, filtros visíveis/removíveis e estado vazio útil. Cobertura do acervo e indisponibilidade do índice claramente sinalizadas. Navegação por teclado, leitor de tela e celular integram o aceite.
 
 Recomendação: começar por busca textual/frases com índice invertido ou FTS, previsível e testável. Avaliar busca semântica por assunto depois, com consultas reais e revisão de falsos positivos. Não incluir chatbot ou respostas doutrinárias geradas por consequência do pedido.
 
-## 5. Transcrições e arquitetura
+## 5. Transcrições públicas e busca estática
 
-**Índice textual enviado ao navegador é público, mesmo sem download na interface.** JSON, JavaScript, arquivos comprimidos e posições/termos podem revelar ou permitir reconstruir texto. `noindex`, `robots.txt` e origem privada não protegem o que o build publica.
+A exigência anterior de índice privado foi substituída: **transcrições revisadas podem ser públicas no GitHub e indexadas pelo Google**. Não usar backend privado nesta fase. O site pode ter catálogo, transcrições aprovadas e índice público de busca executado no navegador.
 
-### Recomendação sujeita a aprovação
+Proposta técnica: índice invertido público com metadados, termos e segmentos temporais; carregamento em partes e processamento fora da interface quando necessário. Escolher biblioteca e tamanho dos blocos somente após medir o inventário e o piloto. Não obrigar o celular a baixar todo o acervo para abrir a Biblioteca. Textos e fichas continuam acessíveis sem JavaScript; busca avançada depende de JS e deve informar falhas honestamente. Nenhuma dependência foi escolhida ou instalada agora.
 
-1. Site estático público: catálogo, fichas, descrições e artigos.
-2. Armazenamento privado de transcrições/versões, fora de `site/`, do repositório público, de artefatos e logs públicos.
-3. Serviço de busca em ambiente próprio aprovado, com índice privado. Retorna apenas campos públicos aprovados e timestamps pertinentes, nunca arquivo integral ou índice.
-4. Importação/indexação autenticadas; credenciais do YouTube e do armazenamento nunca no frontend.
+Publicar no GitHub significa aceitar cópias, forks, caches e indexação. Remover depois da versão atual não elimina histórico nem cópias externas. A remoção de dados sensíveis precisa ocorrer **antes do primeiro commit**, não antes do merge: branch e PR públicos já expõem arquivos.
 
-Pages continua servindo o estático; a busca privada precisa de serviço separado. Não instalá-lo na infraestrutura do assistente por conveniência. Provedor, custo, operação, backup e responsáveis dependem do volume/requisitos e de aprovação. Alternativa simples: ficar 100% estático e buscar só textos/metadados públicos; **não atende** busca na fala com transcrição privada.
+### Fluxo de revisão obrigatório antes da publicação
 
-Formato privado: `videoId`, idioma, origem/autorização, versão, revisão e segmentos `startMs`, `endMs`, `text`; falante apenas quando confirmado. Preferir SRT/VTT com tempos. Texto corrido não basta para localizar um momento confiável. Cortes/substituição do vídeo e correções exigem validar tempos e reindexar.
+1. Receber/exportar a transcrição bruta em área de trabalho restrita, fora do repositório público, artefatos, logs e anexos públicos. Retenção apenas necessária e autorizada.
+2. Revisar dados pessoais e sensíveis por contexto: contatos privados, endereços particulares, documentos, saúde, relatos pessoais identificáveis e identificação de participantes/perguntas quando não autorizada. Não tratar toda atribuição de palestrante ou referência histórica como dado a apagar; preservar o que for editorialmente aprovado para publicação.
+3. Fazer triagem automática como auxílio e revisão humana contextual. Busca por padrões não certifica anonimização; considerar identificadores indiretos e combinações de informações. Marcar omissões quando necessário, sem fabricar paráfrase ou fala.
+4. Conferir também títulos, descrições, nomes de arquivo, metadados, tags, capítulos, snippets, índice e diffs. Não publicar um original sensível apenas para preservar a descrição do YouTube.
+5. Submeter a versão exata à instância editorial designada; aprovação de texto, palestrantes, tags e omissões precisa corresponder à revisão que será publicada. Autorização editorial não substitui revisão técnica nem autoriza produção por si só.
+6. Somente a versão liberada alimenta Git público, HTML, downloads e busca. Testar negativamente que termos omitidos não aparecem em nenhum artefato. Registrar revisão/procedência sem replicar o dado removido em relatório público.
 
-Mesmo sem texto retornado, uma busca pública revela informação pela relação consulta/timestamp. Não prometer sigilo absoluto contra inferência. Se a exigência for confidencialidade estrita da fala, busca pública desse conteúdo é incompatível: limitar conteúdo pesquisável ou acesso.
+**Limite importante:** retirar dados da transcrição não os retira do áudio, imagem ou legenda do vídeo original. Se a omissão for necessária para proteger alguém, revisar também a elegibilidade do vídeo incorporado e dos links temporais. Pode ser necessário editar a origem ou suspender a entrada até decisão humana; este plano não autoriza editar o canal. Não prometer proteção integral pela limpeza do texto.
 
-Controles mínimos: resposta com campos explicitamente permitidos; nenhuma rota pública de transcrição/exportação/índice; limites de consulta/paginação/taxa; administração autenticada; segredos separados; texto/URLs tratados com segurança; exclusão de índice/cache ao retirar conteúdo. CORS e rate limit não são garantia de sigilo. Consultas sobre espiritualidade podem revelar interesses sensíveis: não reter texto de pesquisa associado a pessoas por padrão; definir política antes de analytics.
+### Legendas e alternativa de transcrição
 
-Se o serviço falhar, catálogo/páginas permanecem acessíveis e a busca na fala informa indisponibilidade, sem fingir cobertura completa.
+- Preferir legendas existentes: YouTube Studio permite baixar faixas dos próprios vídeos [S8]. A API `captions.download` permite solicitar SRT/VTT com a autorização necessária para editar legendas [S7]. Isso não confirma que todos os vídeos tenham legendas nem que a sessão possua esse acesso; testar amostra antes de planejar extração em lote.
+- A documentação do Studio confirma download, mas não garante formato específico em todas as interfaces. Se exportar SBV/VTT, converter para SRT preservando tempos, sem retranscrever desnecessariamente.
+- Sem faixa utilizável: recomendação **Whisper local**, modelo multilíngue em português, com saída SRT/VTT [S9]. Usar arquivos fornecidos pela equipe ou biblioteca de mídia conectada/autorizada, em máquina adequada e aprovada. Não instalar nem executar na infraestrutura do assistente por inferência. Não enviar originais sensíveis a transcrição em nuvem sem avaliação/autorização.
+- Correção humana necessária, especialmente vocabulário da Escola, nomes, silêncio, sobreposição de vozes e tempos. Não inferir a identidade do palestrante pela voz. Comparar amostra com o áudio autorizado antes de escolher modelo/escala.
 
-## 6. SEO e reprodução: decisões distintas
+Formato: `videoId`, idioma, origem, versão, revisão e segmentos `startMs`, `endMs`, `text`; falante somente quando confirmado. Preservar o arquivo aprovado SRT/VTT e gerar estrutura pública de busca a partir dele. Textos corridos sem tempos não bastam para localizar uma fala. Cortes no vídeo exigem realinhar segmentos; omissões textuais não devem deslocar todos os tempos seguintes.
 
-**Índice privado não é SEO público.** Google poderá indexar ficha, descrição, artigo, tags e capítulos públicos aprovados. Transcrição privada não entra em HTML, JSON-LD, sitemap ou conteúdo especial para robôs. Não prometer indexação externa do texto privado da fala.
+Não reter consultas associadas a visitantes por padrão. Busca local reduz necessidade de transmitir pesquisas a um servidor próprio, mas não elimina registros da hospedagem nem dados enviados ao player. Se o índice falhar, catálogo e fichas continuam acessíveis, com aviso de cobertura/indisponibilidade.
 
-Cada ficha terá título/descrição próprios, URL estável, links internos e compartilhamento. `Article` só com artigo publicado; `VideoObject` conforme conteúdo real e elegibilidade, sem promessa de rich results. Organização, autor do artigo e palestrante têm papéis separados.
+## 6. SEO, transcrição legível e player incorporado
 
-- **Link para YouTube:** mantém ausência de carregamento automático de terceiros. A página pode receber SEO textual, mas link não equivale a vídeo incorporado elegível aos recursos de vídeo do Google.
-- **Player incorporado:** melhora a jornada local e pode permitir página de exibição dedicada; exige revisão de privacidade, CSP e carregamento externo. Se o player só surgir após clique, Google pode não descobri-lo: sua documentação orienta não depender de ação do usuário [S5]. Não contornar consentimento mostrando experiência diferente ao robô.
+**Decisão:** assistir dentro do site. Proposta de página de exibição dedicada por vídeo, player proeminente próximo do início, descrição e datas; artigo futuro e transcrição abaixo. Se o artigo dominar a página e o vídeo se tornar acessório, ela pode não ser elegível como página de vídeo; preservar a jornada de assistir como principal [S5].
 
-Proposta inicial: manter link até decisão explícita. Se reprodução local/SEO de vídeo forem prioritários, desenhar página com vídeo proeminente e validar experiência real. Não prometer resultado de vídeo apenas por adicionar schema.
+Para associar o conteúdo falado à página do site, recomendar transcrição revisada no **HTML público**, acessível às pessoas, por exemplo em seção recolhível “Ler transcrição”, sem buscá-la apenas após clique. Manter o artigo editorial distinguível da transcrição. Esse formato visual ainda deve ser confirmado; não significa que já foi implementado.
 
-Capítulos públicos aprovados podem usar `Clip` quando página/player atenderem aos requisitos [S4]. Não adotar `SeekToAction` só por existir `t=` no YouTube: exige suporte de URL e condições de acesso do Google ao vídeo. Links internos de busca com timestamp continuam úteis independentemente desses recursos de SEO.
+Só guardar SRT no GitHub ou um índice em JSON não garante que o Google associe todo o texto à página do vídeo. Arquivos podem ser descobertos separadamente; o alvo de SEO é a página do site, com conteúdo público legível, URL própria e canonical coerente. Não mostrar texto exclusivamente a robôs nem publicar conteúdo omitido em JSON-LD.
 
-Prévia mantém `noindex`. Indexação real somente após publicação autorizada no domínio final e verificações de canonical, robots, sitemap, player e Search Console. Não gerar milhares de URLs indexáveis de busca/filtros ou páginas vazias de tags. Tags organizam assuntos; não garantem posição no Google.
+**Melhor desenho para elegibilidade de vídeo:** player incorporado no HTML renderizado sem exigir clique para inseri-lo, vídeo principal visível, miniatura estável, título/descrição específicos, `VideoObject`, sitemap pertinente e validação no domínio final [S4/S5]. Não usar autoplay. `Article` somente para artigo realmente publicado; organização, autor e palestrante em papéis corretos. Indexação e posição no Google nunca são garantidas.
+
+### Privacidade do visitante
+
+Incorporar um player cria comunicação do navegador com YouTube/Google: ao carregar recursos, podem ser transmitidos IP, dados técnicos e origem da página, além de mecanismos de armazenamento/cookies conforme comportamento do player. A escolha não afeta apenas dados pessoais dentro das palestras.
+
+Recomendação: `youtube-nocookie.com` (modo de privacidade aprimorada), sem autoplay, mínimo de recursos externos, e política de privacidade atualizada. O YouTube documenta limites à personalização nesse modo [S10]; **não promete ausência de conexão, coleta ou tratamento de dados**. Verificar no navegador as requisições e armazenamento antes/depois de reproduzir, requisitos aplicáveis de transparência/consentimento e responsáveis pela política. Não declarar conformidade legal integral apenas pelo domínio nocookie.
+
+A opção mais restritiva é só inserir o player após uma ação/consentimento válido, mas ela pode limitar a descoberta de vídeo pelo Google: a documentação orienta não depender de clique para carregá-lo [S5]. Essa tensão exige decisão explícita após a revisão de privacidade. Não contornar consentimento ou criar comportamento especial só para robôs em nome do SEO.
+
+O site atual bloqueia frames/serviços remotos por padrão. Na implementação, a CSP e a política de referências precisarão de ajuste mínimo para os domínios do player realmente necessários, preservando os demais controles. O YouTube exige identificação da origem por Referer e informa erro 153 quando ela falta [S10]; não resolver isso liberando origens indiscriminadamente. Testar vídeos sem permissão de incorporação/restritos, falha do player, link alternativo para YouTube e salto temporal.
+
+Capítulos públicos podem usar `Clip` quando página/player cumprirem requisitos. Não adotar `SeekToAction` só por existir `t=`; avaliar condições próprias. Links da busca usam segmentos aprovados e levam ao player no tempo correto, com fallback externo.
+
+Prévia mantém `noindex`. Indexação real só após publicação autorizada no domínio final e conferência de canonical, robots, sitemap, player e Search Console. Não gerar páginas vazias de tags ou milhares de URLs indexáveis de busca/filtros. Acesso público e mecanismo de busca são separados de autorização para indexar a prévia.
 
 ## 7. Inventário e manutenção
 
-- Confirmar canal por ID estável e escopo público. Paginar uploads pela API oficial, obter metadados e reconciliar IDs/duplicatas [S6]. Consultar futuras lives pela fonte apropriada; amostra de `streams` não comprova completude.
+- Confirmar canal por ID estável e escopo público de conteúdo longo, excluindo Shorts/chamadas. Paginar uploads pela API oficial, obter metadados e reconciliar IDs/duplicatas [S6]. Consultar futuras lives pela fonte apropriada; amostra de `streams` não comprova completude.
 - Relatar contagens: descobertos, elegíveis, excluídos com motivo, fichas criadas, artigos vinculados, transcrições recebidas e vídeos com busca temporal validada. Cobertura de catálogo é diferente de cobertura de fala.
-- API/credencial só em processo servidor autorizado; verificar cotas, custos e políticas atuais de atualização/retenção de metadados e miniaturas. Raspagem frágil não garante completude permanente.
+- API/credencial só em processo de importação autorizado, fora do navegador; verificar cotas, custos e políticas atuais de atualização/retenção de metadados e miniaturas. Raspagem frágil não garante completude permanente.
 - Legendas visíveis não significam download irrestrito na API: `captions.download` requer permissão de editar legendas [S7]. Planejar entrega autorizada de SRT/VTT ou conexão adequada. Não baixar áudio nem criar transcrições nesta etapa.
 - Sincronização idempotente por ID; campos de origem/editoriais separados. Alterar título/descrição no YouTube não sobrescreve artigo ou curadoria humana.
 - Privados, não listados, membros e removidos não entram automaticamente. Mudança de privacidade exige revisar ficha, busca, cache e SEO, sem manter cópia pública por inércia.
 - Sugestão: atualização diária de metadados, mais revisão antes de eventos, a confirmar. Falhas preservam último estado válido e geram aviso, não apagam o acervo. Nenhuma automação criada agora.
-- Definir publicação de fichas automática ou após revisão; transcrições não revisadas podem omitir termos/atribuir falas incorretamente. Estabelecer aceite editorial antes de indexá-las.
+- Confirmação/aprovação pela instância editorial designada, sem aprovação presumida por silêncio. A operação em lote depende de revisão e de política de atualização; transcrições não revisadas não entram no Git público ou índice.
 
 ## 8. Etapas e aceite
 
 1. **Plano:** resolver decisões abaixo, aprovar arquitetura, escopo e responsáveis. Sem implementação nesta etapa.
 2. **Inventário:** universo autorizado, relação com textos/gravações atuais, duplicatas, datas, palestrantes, tags e lacunas.
 3. **Piloto aprovado:** amostra com/sem artigo, com/sem transcrição, sem data conhecida, vários palestrantes, evento futuro e item retirado. Catálogo e busca antes da expansão.
-4. **Busca temporal:** fonte privada, índice/API e referência de consultas/tempos. Testar frases entre segmentos, acentos, aliases, filtros, datas, paginação e remoção.
+4. **Busca temporal:** transcrição pública revisada, índice estático e referência de consultas/tempos. Testar frases entre segmentos, acentos, aliases, filtros, datas, paginação e remoção.
 5. **Cobertura:** importar e verificar todo o universo acordado; medir desempenho real antes de otimizar/adotar semântica.
 6. **Revisão/publicação:** prévia e revisão editorial/técnica, segurança e SEO. Merge e produção sob autorização própria.
 
-Aceite mínimo: URLs antigas preservadas; nenhum palestrante/data/artigo inventado; cada ID elegível reconciliado; cobertura de fala explícita; salto temporal correspondente à passagem; resultados de texto levam ao conteúdo correto; nenhum índice/arquivo privado em build ou Git público; retirada efetiva; filtros/ordenação coerentes; falha honesta do serviço; testes negativos e de limites. Piloto não comprova cobertura total.
+Aceite mínimo: URLs antigas preservadas; nenhum palestrante/data/artigo inventado; cada ID elegível reconciliado; cobertura de fala explícita; salto temporal correspondente à passagem; resultados de texto levam ao conteúdo correto; ausência, no build, Git público e índice, de dados retirados na revisão, originais não revisados e segredos; player e fallback funcionais, sem autoplay; recuperação e retirada com limites de histórico/cache explícitos; retirada efetiva; filtros/ordenação coerentes; falha honesta do índice; testes negativos e de limites. Piloto não comprova cobertura total.
 
-## 9. Decisões para a próxima rodada
+## 9. Decisões registradas e pendências
 
-1. **Acervo:** somente `@rosacruzaurea`? Todos inclui Shorts, chamadas, entrevistas e transmissões completas? Recomendação: todos os públicos desse canal, separados por formato; privados/não listados fora por padrão.
-2. **Transcrições:** quem fornece/revisa, formato/idiomas? Proibição é de arquivo integral/download ou também de qualquer trecho no resultado? Recomendação inicial: arquivo/índice privados e sem texto literal no resultado até decisão.
-3. **Infraestrutura:** aceitar site estático + serviço privado de busca? Existe provedor, orçamento ou responsável previsto?
-4. **Reprodução/SEO:** YouTube externo ou player no site? Qual prioridade entre carregar terceiros só após clique e elegibilidade de vídeo no Google? SEO textual permanece possível.
-5. **Editorial:** confirmar regra de datas/recência; fonte dos palestrantes; quem valida tags/descrições/artigos. Manter original e resumo editorial separados.
-6. **Operação:** frequência e aprovação antes de publicar novas fichas. Nenhuma automação ativa por este plano.
-7. **Agenda:** data de retorno pendente; aceitar aviso provisório? Tratar no novo trabalho, não retroativamente no PR #6 integrado.
+**Definido nesta versão:** conteúdo longo, sem Shorts/chamadas; transcrições públicas após limpeza e revisão; frases curtas nos resultados; sem busca privada; serviços/conferências fora deste índice e com fluxo próprio no Pentagrama; reprodução dentro do site; curadoria por instância editorial designada; retorno em 02/02/2027 e palestras às terças. Dados originais sensíveis não são autorizados para publicação por essa decisão.
+
+**Para fechar o plano:**
+
+1. Confirmar acesso de exportação às legendas do canal e quem entregará/revisará os arquivos. Sem credenciais em chat; usar conexão autorizada quando necessária. Teste pequeno antes do lote.
+2. Confirmar a proposta de transcrição pública legível na página, em seção recolhível, para servir à busca externa e à acessibilidade.
+3. Definir horário e fuso das terças; não reutilizar horário de ciclos antigos por inferência.
+4. Escolher carregamento inicial do player versus bloqueio até consentimento, após revisão dos dados enviados/política aplicável; prioridade SEO não elimina essa revisão.
+5. Validar na revisão editorial a regra de recência/data da palestra e fontes dos palestrantes. Atualização diária segue proposta, sem agendamento ativo.
+
+Revisão documental apenas. A aprovação destas decisões não equivale à implementação, merge do PR #8, autorização de produção ou alteração do Pentagrama/YouTube.
 
 ## Fontes primárias consultadas em 24/12/2026
 
@@ -130,3 +152,7 @@ Aceite mínimo: URLs antigas preservadas; nenhum palestrante/data/artigo inventa
 - S5. [Google: SEO de vídeos](https://developers.google.com/search/docs/appearance/video). Página indexada não comprova vídeo indexado.
 - S6. [YouTube API: uploads do canal](https://developers.google.com/youtube/v3/guides/implementation/videos). Inventário completo ainda não executado.
 - S7. [YouTube API: download de legendas](https://developers.google.com/youtube/v3/docs/captions/download). Exige permissão adequada.
+
+- S8. [YouTube Studio: editar e baixar legendas](https://support.google.com/youtube/answer/2734705?hl=en). Download do próprio canal; formato da interface a conferir.
+- S9. [Whisper, projeto oficial](https://github.com/openai/whisper) e [opções de saída](https://github.com/openai/whisper/blob/main/whisper/transcribe.py). Reconhecimento multilíngue com formatos temporais, sujeito a erros; nenhum benchmark específico do acervo realizado.
+- S10. [YouTube: incorporação e modo de privacidade aprimorada](https://support.google.com/youtube/answer/171780?hl=en). Limites de personalização, timestamps e exigência de Referer; não é garantia de ausência de coleta.

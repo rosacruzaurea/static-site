@@ -1,7 +1,7 @@
 # Rosacruz Áurea · site estático
 
 [Estado atual: PR #6 integrado e próxima frente em planejamento](docs/ESTADO-ATUAL.md).
-[Biblioteca integrada: plano v1 para discussão, sem implementação](docs/BIBLIOTECA-PLANO.md).
+[Biblioteca integrada: plano v2 para discussão, sem implementação](docs/BIBLIOTECA-PLANO.md).
 
 [Ingresso: destino e limites do cadastro](docs/INGRESSO.md).
 
