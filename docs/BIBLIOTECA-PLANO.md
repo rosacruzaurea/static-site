@@ -89,6 +89,8 @@ Não reter consultas associadas a visitantes por padrão. Busca local reduz nece
 
 **Formato aprovado para o plano:** transcrição revisada no HTML público da própria página, acessível às pessoas em seção recolhível “Ler transcrição”, sem buscá-la apenas após clique. Manter artigo editorial e transcrição distinguíveis. A decisão não significa que já foi implementada.
 
+O painel nativo “Mostrar transcrição” do YouTube não tem integração documentada no player/API oficiais. É possível mostrar as legendas do próprio player (`cc_load_policy`/`cc_lang_pref`), mas o painel textual da página deve usar a transcrição exportada e revisada, com navegação temporal pelo player (`seekTo`) [S11]. Isso reaproveita as legendas existentes quando adequadas, sem exigir nova transcrição. A legenda nativa continua vindo do YouTube e não recebe automaticamente omissões/correções do texto local. Não acessar o conteúdo interno do iframe como método de extração.
+
 Só guardar SRT no GitHub ou um índice em JSON não garante que o Google associe todo o texto à página do vídeo. Arquivos podem ser descobertos separadamente; o alvo de SEO é a página do site, com conteúdo público legível, URL própria e canonical coerente. Não mostrar texto exclusivamente a robôs nem publicar conteúdo omitido em JSON-LD.
 
 **Melhor desenho para elegibilidade de vídeo:** player incorporado no HTML renderizado sem exigir clique para inseri-lo, vídeo principal visível, miniatura estável, título/descrição específicos, `VideoObject`, sitemap pertinente e validação no domínio final [S4/S5]. Não usar autoplay. `Article` somente para artigo realmente publicado; organização, autor e palestrante em papéis corretos. Indexação e posição no Google nunca são garantidas.
@@ -155,3 +157,5 @@ Revisão documental apenas. A aprovação destas decisões não equivale à impl
 - S8. [YouTube Studio: editar e baixar legendas](https://support.google.com/youtube/answer/2734705?hl=en). Download do próprio canal; formato da interface a conferir.
 - S9. [Whisper, projeto oficial](https://github.com/openai/whisper) e [opções de saída](https://github.com/openai/whisper/blob/main/whisper/transcribe.py). Reconhecimento multilíngue com formatos temporais, sujeito a erros; nenhum benchmark específico do acervo realizado.
 - S10. [YouTube: incorporação e modo de privacidade aprimorada](https://support.google.com/youtube/answer/171780?hl=en). Limites de personalização, timestamps e exigência de Referer; não é garantia de ausência de coleta.
+
+- S11. [Parâmetros do player](https://developers.google.com/youtube/player_parameters) e [IFrame Player API](https://developers.google.com/youtube/iframe_api_reference). Legendas e navegação temporal documentadas; sem interface documentada para incorporar o painel nativo de transcrição.
